@@ -1,0 +1,320 @@
+{
+ "chosen": {
+  "idx": [
+   1,
+   1,
+   0
+  ],
+  "size": "4",
+  "lr": 0.003,
+  "item": "10",
+  "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03",
+  "current": false,
+  "vals": [
+   4.711378738938858,
+   4.5395276835368445,
+   4.590670722031664,
+   5.28997903604659,
+   4.906823272714851,
+   4.934908269472995,
+   4.619647764326188,
+   4.807771531869412,
+   4.511763221628995,
+   4.546778139246064
+  ],
+  "median": 4.6655132516325235,
+  "fails": [],
+  "n_params_model": 813,
+  "n_fail": 0,
+  "median3": 4.590670722031664
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   2,
+   1
+  ],
+  "size": "8",
+  "lr": 0.01,
+  "item": "100",
+  "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02",
+  "current": false,
+  "vals": [
+   4.215147754129659,
+   5.002605237415129,
+   4.413355925531815
+  ],
+  "median": 4.413355925531815,
+  "fails": [],
+  "n_params_model": 1253
+ },
+ "ext_idx": [
+  [
+   4,
+   2,
+   1
+  ],
+  [
+   3,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     2,
+     1
+    ],
+    "size": "8",
+    "lr": 0.01,
+    "item": "100",
+    "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02",
+    "current": false,
+    "vals": [
+     4.215147754129659,
+     5.002605237415129,
+     4.413355925531815,
+     4.6271717005474216,
+     4.8688939478533815,
+     5.007802222727438,
+     5.498690497135797,
+     5.388464135446481,
+     4.5767780501752835,
+     5.366180798262829
+    ],
+    "median": 4.935749592634256,
+    "fails": [],
+    "n_params_model": 1253,
+    "n_fail": 0,
+    "median3": 4.413355925531815
+   },
+   {
+    "idx": [
+     2,
+     0,
+     1
+    ],
+    "size": "6",
+    "lr": 0.001,
+    "item": "100",
+    "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-6_g_max-100_vzero_lr1e-03",
+    "current": false,
+    "vals": [
+     4.738304969707025,
+     4.467967951315997,
+     4.398903956833385,
+     4.912015421868888,
+     4.698970853790095,
+     4.4563170720146665,
+     4.674475146226004,
+     4.89648266273333,
+     5.010599309113255,
+     4.713854028485386
+    ],
+    "median": 4.70641244113774,
+    "fails": [],
+    "n_params_model": 1033,
+    "n_fail": 0,
+    "median3": 4.467967951315997
+   },
+   {
+    "idx": [
+     0,
+     1,
+     1
+    ],
+    "size": "2",
+    "lr": 0.003,
+    "item": "100",
+    "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03",
+    "current": false,
+    "vals": [
+     4.605085406177247,
+     4.527748193963649,
+     4.427261605726704,
+     4.83219750504949,
+     4.7044103189801705,
+     4.534816317522473,
+     4.705371050257063,
+     4.767755373047443,
+     4.668785352549983,
+     4.6655667087075345
+    ],
+    "median": 4.667176030628759,
+    "fails": [],
+    "n_params_model": 593,
+    "n_fail": 0,
+    "median3": 4.527748193963649
+   },
+   {
+    "idx": [
+     1,
+     1,
+     0
+    ],
+    "size": "4",
+    "lr": 0.003,
+    "item": "10",
+    "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03",
+    "current": false,
+    "vals": [
+     4.711378738938858,
+     4.5395276835368445,
+     4.590670722031664,
+     5.28997903604659,
+     4.906823272714851,
+     4.934908269472995,
+     4.619647764326188,
+     4.807771531869412,
+     4.511763221628995,
+     4.546778139246064
+    ],
+    "median": 4.6655132516325235,
+    "fails": [],
+    "n_params_model": 813,
+    "n_fail": 0,
+    "median3": 4.590670722031664
+   },
+   {
+    "idx": [
+     1,
+     1,
+     1
+    ],
+    "size": "4",
+    "lr": 0.003,
+    "item": "100",
+    "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-100_vzero_lr3e-03",
+    "current": true,
+    "vals": [
+     4.611341051205643,
+     4.781798410783769,
+     4.591732055487349,
+     5.075136974528525,
+     4.7911114212055415,
+     5.130033571454195,
+     4.753248506708342,
+     4.691918742700781,
+     4.723751132172804,
+     4.88314262835802
+    ],
+    "median": 4.767523458746055,
+    "fails": [],
+    "n_params_model": 813,
+    "n_fail": 0,
+    "median3": 4.611341051205643
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s0",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s1",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s2",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s3",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s4",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s5",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s6",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s7",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s8",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s9",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s10",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s11",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s12",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s13",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s14",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s15",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s16",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s17",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s18",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s19",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s20",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s21",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s22",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s23",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s24",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s25",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s26",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s27",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s28",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v/s0"
+   ],
+   "test_rmse_med": 4.721517608571249,
+   "last_test_rmse_med": 4.810891436557139,
+   "val_rmse_med": 4.277044602881267
+  }
+ },
+ "report_pre": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s0",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s1",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s2",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s3",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s4",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s5",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s6",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s7",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s8",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s9",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s10",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s11",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s12",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s13",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s14",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s15",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s16",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s17",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s18",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s19",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s20",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s21",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s22",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s23",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s24",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s25",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s26",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s27",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s28",
+   "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02_E67v/s0"
+   ],
+   "test_rmse_med": 5.1547399336302675,
+   "last_test_rmse_med": 5.286856020546018,
+   "val_rmse_med": 4.386560493701414
+  },
+  "idx": [
+   3,
+   2,
+   1
+  ],
+  "cond": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-8_g_max-100_vzero_lr1e-02"
+ }
+}

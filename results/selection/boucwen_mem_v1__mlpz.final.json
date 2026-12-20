@@ -1,0 +1,251 @@
+{
+ "chosen": {
+  "idx": [
+   3,
+   1,
+   1
+  ],
+  "size": "64",
+  "lr": 0.001,
+  "item": "2",
+  "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03",
+  "current": false,
+  "vals": [
+   3.7824199835529156e-05,
+   9.11759038969541e-06,
+   8.842442777922657e-06,
+   3.725335423491055e-05,
+   3.836774490865371e-05,
+   3.819695019527196e-05,
+   9.048447764482709e-06,
+   8.98847852591163e-06,
+   8.87722027951897e-06,
+   9.136614127469892e-06
+  ],
+  "median": 9.12710225858265e-06,
+  "fails": [],
+  "n_params_model": 13257,
+  "n_fail": 0,
+  "median3": 9.11759038969541e-06
+ },
+ "chosen_stage1": {
+  "idx": [
+   2,
+   2,
+   1
+  ],
+  "size": "32",
+  "lr": 0.003,
+  "item": "2",
+  "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-32_lr3e-03",
+  "current": false,
+  "vals": [
+   8.860209183718507e-06,
+   3.6744611282714116e-05,
+   9.072473553806823e-06
+  ],
+  "median": 9.072473553806823e-06,
+  "fails": [],
+  "n_params_model": 3561
+ },
+ "ext_idx": [
+  [
+   2,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     2,
+     2,
+     1
+    ],
+    "size": "32",
+    "lr": 0.003,
+    "item": "2",
+    "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-32_lr3e-03",
+    "current": false,
+    "vals": [
+     8.860209183718507e-06,
+     3.6744611282714116e-05,
+     9.072473553806823e-06,
+     9.493521554170724e-06,
+     3.5654621535639824e-05,
+     3.624929659085429e-05,
+     9.155819202134802e-06,
+     9.494298367754004e-06,
+     9.132422794481342e-06,
+     9.080947274873923e-06
+    ],
+    "median": 9.324670378152764e-06,
+    "fails": [],
+    "n_params_model": 3561,
+    "n_fail": 0,
+    "median3": 9.072473553806823e-06
+   },
+   {
+    "idx": [
+     3,
+     1,
+     0
+    ],
+    "size": "64",
+    "lr": 0.001,
+    "item": "1",
+    "cond": "phhyst_mlpz_n_path-1_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03",
+    "current": false,
+    "vals": [
+     3.7817928793130135e-05,
+     9.117459037225378e-06,
+     8.71731741715249e-06,
+     3.761854272355401e-05,
+     3.831855675803591e-05,
+     3.819329816810163e-05,
+     9.20102183459861e-06,
+     8.948919251323893e-06,
+     9.863017675809493e-06,
+     9.093654849559714e-06
+    ],
+    "median": 9.53201975520405e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.117459037225378e-06
+   },
+   {
+    "idx": [
+     3,
+     1,
+     1
+    ],
+    "size": "64",
+    "lr": 0.001,
+    "item": "2",
+    "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03",
+    "current": false,
+    "vals": [
+     3.7824199835529156e-05,
+     9.11759038969541e-06,
+     8.842442777922657e-06,
+     3.725335423491055e-05,
+     3.836774490865371e-05,
+     3.819695019527196e-05,
+     9.048447764482709e-06,
+     8.98847852591163e-06,
+     8.87722027951897e-06,
+     9.136614127469892e-06
+    ],
+    "median": 9.12710225858265e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.11759038969541e-06
+   },
+   {
+    "idx": [
+     3,
+     0,
+     1
+    ],
+    "size": "64",
+    "lr": 0.0003,
+    "item": "2",
+    "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-04",
+    "current": false,
+    "vals": [
+     4.4518911261304956e-05,
+     9.312729443577337e-06,
+     8.831644654115848e-06,
+     9.454364623969035e-06,
+     4.131222172372493e-05,
+     4.301080365235036e-05,
+     9.217395945409448e-06,
+     9.111251925827238e-06,
+     9.26889107987679e-06,
+     9.184707272266536e-06
+    ],
+    "median": 9.290810261727063e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.312729443577337e-06
+   },
+   {
+    "idx": [
+     3,
+     0,
+     0
+    ],
+    "size": "64",
+    "lr": 0.0003,
+    "item": "1",
+    "cond": "phhyst_mlpz_n_path-1_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-04",
+    "current": false,
+    "vals": [
+     4.4514270896229345e-05,
+     9.32740392771723e-06,
+     8.858467503505684e-06,
+     9.59900265475263e-06,
+     4.129684931958452e-05,
+     4.296988303247404e-05,
+     9.193558297226353e-06,
+     9.066485351096598e-06,
+     9.27228958444843e-06,
+     9.181500838397521e-06
+    ],
+    "median": 9.29984675608283e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.32740392771723e-06
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s0",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s1",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s2",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s3",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s4",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s5",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s6",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s7",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s8",
+   "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s9"
+  ],
+  "stats": {
+   "n": 10,
+   "n_ok": 10,
+   "dirs_head": [
+    "runs_e67/boucwen_mem_v1/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03_E67cont/s0"
+   ],
+   "best_val_rmse_med": 9.112296267812775e-06,
+   "test_amp50_rmse_med": 3.221326582065889e-05,
+   "test_amp70_rmse_med": 0.00014616939930789404,
+   "test_arrow_extrap_rmse_med": 9.298305112947103e-05,
+   "test_arrow_noextrap_part_rmse_med": 6.516636697447823e-06,
+   "test_arrow_rmse_med": 6.529480735310602e-05,
+   "test_interp_rmse_med": 5.012193459474566e-06,
+   "test_lowfreq_rmse_med": 0.00012372568378880668,
+   "test_step_rmse_med": 0.0013349309073469287,
+   "test_stop_rmse_med": 8.618389484132201e-05
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "run": "runs/mrdamper/mr_boucwen/s0",
+ "args": {
+  "data": "mrdamper",
+  "model": "mr_boucwen",
+  "model_kw": "{}",
+  "seed": 0,
+  "n_fit": 1600,
+  "T": 200,
+  "batch": 16,
+  "iters": 3000,
+  "lr": 0.003,
+  "refresh": 25,
+  "eval_every": 50,
+  "rounds": 20,
+  "max_iter": 20,
+  "tag": "",
+  "force": false,
+  "resume": true,
+  "sign": -1.0
+ },
+ "n_params": 8
+}

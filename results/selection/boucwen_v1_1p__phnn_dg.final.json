@@ -1,0 +1,246 @@
+{
+ "chosen": {
+  "idx": [
+   3,
+   1,
+   0
+  ],
+  "size": "(6, 32)",
+  "lr": 0.001,
+  "item": "0.3",
+  "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03",
+  "current": false,
+  "vals": [
+   1.1340543183274e-05,
+   1.0114135788072633e-05,
+   1.2297058227684687e-05,
+   1.1117146250080001e-05,
+   1.2243125798720834e-05,
+   1.0183802888947667e-05,
+   1.2325578878100956e-05,
+   1.0383237507675076e-05,
+   1.0998380475360772e-05,
+   1.126785272307538e-05
+  ],
+  "median": 1.1192499486577691e-05,
+  "fails": [],
+  "n_params_model": 9047,
+  "n_fail": 0,
+  "median3": 1.1340543183274e-05
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   1,
+   0
+  ],
+  "size": "(6, 32)",
+  "lr": 0.001,
+  "item": "0.3",
+  "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03",
+  "current": false,
+  "vals": [
+   1.1340543183274e-05,
+   1.0114135788072633e-05,
+   1.2297058227684687e-05
+  ],
+  "median": 1.1340543183274e-05,
+  "fails": [],
+  "n_params_model": 9047
+ },
+ "ext_idx": [
+  [
+   4,
+   1,
+   0
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     1,
+     0
+    ],
+    "size": "(6, 32)",
+    "lr": 0.001,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03",
+    "current": false,
+    "vals": [
+     1.1340543183274e-05,
+     1.0114135788072633e-05,
+     1.2297058227684687e-05,
+     1.1117146250080001e-05,
+     1.2243125798720834e-05,
+     1.0183802888947667e-05,
+     1.2325578878100956e-05,
+     1.0383237507675076e-05,
+     1.0998380475360772e-05,
+     1.126785272307538e-05
+    ],
+    "median": 1.1192499486577691e-05,
+    "fails": [],
+    "n_params_model": 9047,
+    "n_fail": 0,
+    "median3": 1.1340543183274e-05
+   },
+   {
+    "idx": [
+     3,
+     0,
+     0
+    ],
+    "size": "(6, 32)",
+    "lr": 0.0003,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr3e-04",
+    "current": false,
+    "vals": [
+     1.1432697415492442e-05,
+     1.1082301902375824e-05,
+     1.227495582521754e-05,
+     1.2122566675874426e-05,
+     1.1050099084509746e-05,
+     1.1829877496600005e-05,
+     1.1847749523617127e-05,
+     1.0641677535662074e-05,
+     1.1719837814059912e-05,
+     1.2655402499921781e-05
+    ],
+    "median": 1.1774857655329957e-05,
+    "fails": [],
+    "n_params_model": 9047,
+    "n_fail": 0,
+    "median3": 1.1432697415492442e-05
+   },
+   {
+    "idx": [
+     2,
+     1,
+     0
+    ],
+    "size": "(4, 24)",
+    "lr": 0.001,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-4_width-24_dt-0.3_lr1e-03",
+    "current": false,
+    "vals": [
+     1.1909941576682714e-05,
+     1.1350963812426123e-05,
+     1.144304885501413e-05,
+     1.5648126986599428e-05,
+     1.1587473234082214e-05,
+     1.2327554445408524e-05,
+     1.3680213645127629e-05,
+     1.0760459457602026e-05,
+     1.149849618519603e-05,
+     1.3897123540307014e-05
+    ],
+    "median": 1.1748707405382465e-05,
+    "fails": [],
+    "n_params_model": 4555,
+    "n_fail": 0,
+    "median3": 1.144304885501413e-05
+   },
+   {
+    "idx": [
+     3,
+     2,
+     0
+    ],
+    "size": "(6, 32)",
+    "lr": 0.003,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr3e-03",
+    "current": false,
+    "vals": [
+     1.45482355621376e-05,
+     1.1794762151449381e-05,
+     1.0724551641367838e-05,
+     1.1031395505611712e-05,
+     1.3760451168367786e-05,
+     1.2645212503349054e-05,
+     1.2803701024197922e-05,
+     1.082467832433043e-05,
+     1.4352676212042084e-05,
+     1.734055100387463e-05
+    ],
+    "median": 1.2724456763773487e-05,
+    "fails": [],
+    "n_params_model": 9047,
+    "n_fail": 0,
+    "median3": 1.1794762151449381e-05
+   },
+   {
+    "idx": [
+     2,
+     2,
+     0
+    ],
+    "size": "(4, 24)",
+    "lr": 0.003,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-4_width-24_dt-0.3_lr3e-03",
+    "current": false,
+    "vals": [
+     1.2853777950323066e-05,
+     1.1268404086318612e-05,
+     1.1903347774498838e-05,
+     1.712250977268502e-05,
+     1.126252579738754e-05,
+     1.3225401079686012e-05,
+     1.1720725415492791e-05,
+     1.2234649959236599e-05,
+     1.25131764550973e-05,
+     1.5144678012291457e-05
+    ],
+    "median": 1.2373913207166948e-05,
+    "fails": [],
+    "n_params_model": 4555,
+    "n_fail": 0,
+    "median3": 1.1903347774498838e-05
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s0",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s1",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s2",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s3",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s4",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s5",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s6",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s7",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s8",
+   "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s9"
+  ],
+  "stats": {
+   "n": 10,
+   "n_ok": 10,
+   "dirs_head": [
+    "runs_e67/boucwen_v1_1p/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s0"
+   ],
+   "best_val_rmse_med": 1.1118576233643271e-05,
+   "test_interp_rmse_med": 7.404216337135901e-06,
+   "test_sinesweep_rmse_med": 7.741202681452848e-06,
+   "lit_multisine_rmse_med": 7.286377809376689e-06,
+   "lit_sinesweep_rmse_med": 7.215924067793386e-06
+  }
+ }
+}

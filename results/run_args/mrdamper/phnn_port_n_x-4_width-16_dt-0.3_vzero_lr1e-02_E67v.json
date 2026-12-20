@@ -1,0 +1,31 @@
+{
+ "run": "runs_e67/mrdamper/phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v/s0",
+ "args": {
+  "data": "mrdamper",
+  "model": "phnn_port",
+  "model_kw": "{\"n_x\":4,\"width\":16,\"dt\":0.3}",
+  "seed": 0,
+  "n_fit": 1600,
+  "fit_start": 50,
+  "T": 200,
+  "batch": 16,
+  "iters": 3000,
+  "lr": 0.01,
+  "refresh": 25,
+  "eval_every": 50,
+  "rounds": 20,
+  "max_iter": 20,
+  "vel_center": "zero",
+  "tag": "_vzero_lr1e-02_E67v",
+  "out_root": "runs_e67",
+  "wd": 0.0,
+  "compile": false,
+  "force": false,
+  "resume": false,
+  "select": "val",
+  "resume_from": null,
+  "resume_log": null,
+  "sign": -1.0
+ },
+ "n_params": 2041
+}

@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite the article in preferred-citation."
+title: "Code and results for \"Discrete-Time Passive Neural Hysteresis Models With Rest-State Retention and Relaxation\""
+type: software
+version: "1.0.0"
+date-released: "2026-12-19"
+authors:
+  - family-names: Sakai
+    given-names: Tomohiro
+    affiliation: "Graduate School of Systems Design, Tokyo Metropolitan University"
+    orcid: "https://orcid.org/0009-0003-4552-0309"
+  - family-names: Oshio
+    given-names: Reon
+    affiliation: "Graduate School of Systems Design, Tokyo Metropolitan University"
+  - family-names: Suzuki
+    given-names: Yukihisa
+    affiliation: "Graduate School of Systems Design, Tokyo Metropolitan University"
+repository-code: "https://github.com/TMU-EMC-Lab/remanet"
+keywords:
+  - Bouc-Wen model
+  - discrete gradient
+  - hysteresis
+  - magnetorheological damper
+  - neural networks
+  - passivity
+  - port-Hamiltonian systems
+  - system identification
+license: MIT
+preferred-citation:
+  type: article
+  title: "Discrete-Time Passive Neural Hysteresis Models With Rest-State Retention and Relaxation"
+  authors:
+    - family-names: Sakai
+      given-names: Tomohiro
+      affiliation: "Graduate School of Systems Design, Tokyo Metropolitan University"
+      orcid: "https://orcid.org/0009-0003-4552-0309"
+    - family-names: Oshio
+      given-names: Reon
+      affiliation: "Graduate School of Systems Design, Tokyo Metropolitan University"
+    - family-names: Suzuki
+      given-names: Yukihisa
+      affiliation: "Graduate School of Systems Design, Tokyo Metropolitan University"
+  journal: "IEEE Access"
+  status: submitted
+  year: 2026

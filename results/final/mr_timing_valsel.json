@@ -1,0 +1,167 @@
+{
+ "conditions": "1 スレッド，float64，推論はバッチ 1・勾配なし，torch.compile（dynamic=False）は 1 標本の関数に，compile の時間は除く，交互に測った 3 回の中央値",
+ "models": {
+  "e67v_rema": {
+   "label": "RemaNet（検証誤差で選んだ設定，形 1）",
+   "run": "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v/s0",
+   "n_params": 593,
+   "best": "compile",
+   "us_per_step": 80.59594054632134,
+   "us_by_variant": {
+    "old_eager": 2388.0919513978524,
+    "eager": 1202.5262406678771,
+    "compile": 80.59594054632134
+   },
+   "ops_variant": "eager",
+   "ops": {
+    "matmul_flops": 3283.0,
+    "elementwise_elems": 908.0,
+    "compute_ops": 259.0,
+    "all_ops": 313.0,
+    "flopcounter": 3104.0
+   }
+  },
+  "e67v_rema_none": {
+   "label": "RemaNet の緩和なし（検証誤差で選んだ主の設定）",
+   "run": "runs_e67/mrdamper/hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl/s0",
+   "n_params": 495,
+   "best": "compile",
+   "us_per_step": 74.62458672796737,
+   "us_by_variant": {
+    "old_eager": 2341.5936982228814,
+    "eager": 1178.2220827756812,
+    "compile": 74.62458672796737
+   },
+   "ops_variant": "eager",
+   "ops": {
+    "matmul_flops": 3105.0,
+    "elementwise_elems": 882.0,
+    "compute_ops": 250.0,
+    "all_ops": 301.0,
+    "flopcounter": 2944.0
+   }
+  },
+  "e67v_phnn_rk4": {
+   "label": "pH NN（RK4，検証誤差で選んだ設定，形 1）",
+   "run": "runs_e67/mrdamper/phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v/s0",
+   "n_params": 2041,
+   "best": "compile_analytic",
+   "us_per_step": 146.28532440296476,
+   "us_by_variant": {
+    "old_eager": 2198.8286846510323,
+    "eager": 1818.893372982732,
+    "eager_analytic": 1176.7819688835632,
+    "compile_analytic": 146.28532440296476,
+    "compile": 1342.6488420305063
+   },
+   "ops_variant": "eager_analytic",
+   "ops": {
+    "matmul_flops": 18876.0,
+    "elementwise_elems": 1179.0,
+    "compute_ops": 189.0,
+    "all_ops": 343.0,
+    "flopcounter": 18216.0
+   }
+  },
+  "e67v_phnn_dg": {
+   "label": "pH NN（離散勾配，検証誤差で選んだ設定，形 1）",
+   "run": "runs_e67/mrdamper/phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v/s0",
+   "n_params": 846,
+   "best": "compile",
+   "us_per_step": 194.1304539430649,
+   "us_by_variant": {
+    "old_eager": 2407.837282093287,
+    "eager": 2382.813650496127,
+    "compile": 194.1304539430649
+   },
+   "ops_variant": "eager",
+   "ops": {
+    "matmul_flops": 13232.0,
+    "elementwise_elems": 1549.0,
+    "compute_ops": 441.0,
+    "all_ops": 688.0,
+    "flopcounter": 12508.0
+   }
+  },
+  "e67v_ren": {
+   "label": "受動 REN（検証誤差で選んだ設定，形 1）",
+   "run": "runs_e67/mrdamper/ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v/s0",
+   "n_params": 9637,
+   "best": "compile_nosimd",
+   "us_per_step": 138.80399059771503,
+   "us_by_variant": {
+    "old_eager": 1367.723863123655,
+    "eager": 1314.5846246855365,
+    "compile_nosimd": 138.80399059771503,
+    "eager_func": 1409.921778760431,
+    "compile_func": 2459.6711597531803
+   },
+   "ops_variant": "eager",
+   "ops": {
+    "matmul_flops": 5011.0,
+    "elementwise_elems": 2212.0,
+    "compute_ops": 136.0,
+    "all_ops": 714.0,
+    "flopcounter": 4930.0
+   }
+  },
+  "e67v_dmlp": {
+   "label": "DMLP（検証誤差で選んだ設定，形 1）",
+   "run": "runs_e67/mrdamper/dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v/s0",
+   "n_params": 5942,
+   "best": "eager",
+   "us_per_step": 48.97603542081081,
+   "us_by_variant": {
+    "old_eager": 105.3851617914876,
+    "eager": 48.97603542081081,
+    "compile": 57.28880392781971
+   },
+   "ops_variant": "eager",
+   "ops": {
+    "matmul_flops": 2632.0,
+    "elementwise_elems": 132.0,
+    "compute_ops": 13.0,
+    "all_ops": 20.0,
+    "flopcounter": 2632.0
+   }
+  },
+  "e67v_subnet": {
+   "label": "SUBNET（検証誤差で選んだ設定，L-BFGS あり，形 1）",
+   "run": "runs_e67/mrdamper/subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs/s0",
+   "n_params": 2878,
+   "best": "compile",
+   "us_per_step": 88.83924833273984,
+   "us_by_variant": {
+    "eager": 139.9533572402059,
+    "compile": 88.83924833273984
+   },
+   "ops_variant": "eager",
+   "ops": {
+    "matmul_flops": 5614.0,
+    "elementwise_elems": 139.0,
+    "compute_ops": 18.0,
+    "all_ops": 33.0,
+    "flopcounter": 5472.0
+   }
+  },
+  "floor": {
+   "label": "下限の目安（ほぼ計算しない関数）",
+   "run": null,
+   "n_params": null,
+   "best": "eager",
+   "us_per_step": 12.496529026188556,
+   "us_by_variant": {
+    "eager": 12.496529026188556,
+    "compile": 22.46154948672965
+   },
+   "ops_variant": null,
+   "ops": {
+    "matmul_flops": null,
+    "elementwise_elems": null,
+    "compute_ops": null,
+    "all_ops": null,
+    "flopcounter": null
+   }
+  }
+ }
+}

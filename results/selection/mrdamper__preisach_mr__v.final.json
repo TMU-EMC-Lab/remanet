@@ -1,0 +1,258 @@
+{
+ "chosen": {
+  "idx": [
+   1,
+   1,
+   0
+  ],
+  "size": "16",
+  "lr": 0.003,
+  "item": "学習の平均",
+  "cond": "preisach_port_n_levels-16_vmean_lr3e-03",
+  "current": true,
+  "vals": [
+   18.12048571511694,
+   17.970566620303885,
+   17.86701379869073,
+   18.959629500168315,
+   17.89967792509781,
+   17.97567744931564,
+   18.081703005420344,
+   17.942253725310998,
+   18.947372023657543,
+   18.046162125453524
+  ],
+  "median": 18.01091978738458,
+  "fails": [],
+  "n_params_model": 479,
+  "n_fail": 0,
+  "median3": 17.970566620303885
+ },
+ "chosen_stage1": {
+  "idx": [
+   1,
+   1,
+   0
+  ],
+  "size": "16",
+  "lr": 0.003,
+  "item": "学習の平均",
+  "cond": "preisach_port_n_levels-16_vmean_lr3e-03",
+  "current": true,
+  "vals": [
+   18.12048571511694,
+   17.970566620303885,
+   17.86701379869073
+  ],
+  "median": 17.970566620303885,
+  "fails": [],
+  "n_params_model": 479
+ },
+ "ext_idx": [],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     1,
+     1,
+     0
+    ],
+    "size": "16",
+    "lr": 0.003,
+    "item": "学習の平均",
+    "cond": "preisach_port_n_levels-16_vmean_lr3e-03",
+    "current": true,
+    "vals": [
+     18.12048571511694,
+     17.970566620303885,
+     17.86701379869073,
+     18.959629500168315,
+     17.89967792509781,
+     17.97567744931564,
+     18.081703005420344,
+     17.942253725310998,
+     18.947372023657543,
+     18.046162125453524
+    ],
+    "median": 18.01091978738458,
+    "fails": [],
+    "n_params_model": 479,
+    "n_fail": 0,
+    "median3": 17.970566620303885
+   },
+   {
+    "idx": [
+     1,
+     0,
+     0
+    ],
+    "size": "16",
+    "lr": 0.001,
+    "item": "学習の平均",
+    "cond": "preisach_port_n_levels-16_vmean_lr1e-03",
+    "current": false,
+    "vals": [
+     17.94730490963004,
+     18.085005317330854,
+     18.01947453476413,
+     18.269480275316482,
+     18.199991400628438,
+     17.99973394275201,
+     17.915877650795323,
+     17.914402973813775,
+     18.716166968200852,
+     18.076859088771677
+    ],
+    "median": 18.048166811767903,
+    "fails": [],
+    "n_params_model": 479,
+    "n_fail": 0,
+    "median3": 18.01947453476413
+   },
+   {
+    "idx": [
+     2,
+     1,
+     0
+    ],
+    "size": "24",
+    "lr": 0.003,
+    "item": "学習の平均",
+    "cond": "preisach_port_n_levels-24_vmean_lr3e-03",
+    "current": false,
+    "vals": [
+     18.120470322329595,
+     18.23179478511728,
+     18.16270818580033,
+     18.368826043683445,
+     19.32178027917831,
+     18.034652147915658,
+     17.957765239209873,
+     18.086615248288922,
+     18.041145331496327,
+     18.052517683183073
+    ],
+    "median": 18.10354278530926,
+    "fails": [],
+    "n_params_model": 643,
+    "n_fail": 0,
+    "median3": 18.16270818580033
+   },
+   {
+    "idx": [
+     0,
+     1,
+     0
+    ],
+    "size": "8",
+    "lr": 0.003,
+    "item": "学習の平均",
+    "cond": "preisach_port_n_levels-8_vmean_lr3e-03",
+    "current": false,
+    "vals": [
+     18.267437085465406,
+     19.369006456003348,
+     18.246451265487803,
+     18.43029024046267,
+     18.555008195520088,
+     18.60387485578375,
+     16.973999618000935,
+     18.499760631669645,
+     18.300519705076482,
+     19.237311120360577
+    ],
+    "median": 18.465025436066156,
+    "fails": [],
+    "n_params_model": 379,
+    "n_fail": 0,
+    "median3": 18.267437085465406
+   },
+   {
+    "idx": [
+     0,
+     0,
+     0
+    ],
+    "size": "8",
+    "lr": 0.001,
+    "item": "学習の平均",
+    "cond": "preisach_port_n_levels-8_vmean_lr1e-03",
+    "current": false,
+    "vals": [
+     18.504636301944927,
+     18.648654616813893,
+     18.478868193816812,
+     18.549364341728847,
+     18.47973043002917,
+     18.441279199129976,
+     18.769116158715875,
+     19.079601942503412,
+     18.677430126222298,
+     18.404372995266026
+    ],
+    "median": 18.527000321836887,
+    "fails": [],
+    "n_params_model": 379,
+    "n_fail": 0,
+    "median3": 18.504636301944927
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s0",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s1",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s2",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s3",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s4",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s5",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s6",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s7",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s8",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s9",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s10",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s11",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s12",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s13",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s14",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s15",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s16",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s17",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s18",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s19",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s20",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s21",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s22",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s23",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s24",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s25",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s26",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s27",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s28",
+   "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s0"
+   ],
+   "test_rmse_med": 17.981203990191375,
+   "last_test_rmse_med": 26.888304324623046,
+   "val_rmse_med": 12.480077841395069
+  }
+ }
+}

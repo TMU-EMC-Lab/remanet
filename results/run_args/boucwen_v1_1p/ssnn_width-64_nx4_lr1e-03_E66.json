@@ -1,0 +1,57 @@
+{
+ "run": "runs_e66/boucwen_v1_1p/ssnn_width-64_nx4_lr1e-03_E66/s0",
+ "args": {
+  "data": "boucwen_v1_1p",
+  "model": "ssnn",
+  "model_kw": "{\"width\":64}",
+  "n_x": 4,
+  "n_lag": 50,
+  "T": 100,
+  "batch": 128,
+  "device": "cpu",
+  "lr": 0.001,
+  "epochs": 100,
+  "iters_per_epoch": 100,
+  "seed": 0,
+  "out": null,
+  "tag": "",
+  "force": false,
+  "double": true,
+  "compile": false,
+  "chunks": 1,
+  "wd": 0.0,
+  "init": null,
+  "stacked": {
+   "n": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "lrs": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "device": "cuda:0",
+   "graph": true,
+   "device_name": "NVIDIA Tesla P100-PCIE-16GB",
+   "fuse": false,
+   "var": null
+  }
+ }
+}

@@ -1,0 +1,820 @@
+{
+ "source": "runs_e67/_timing/mr_train/train_mr.json",
+ "timing": {
+  "kind": "train_mr",
+  "inductor_mode": "noinplace",
+  "env": {
+   "torch": "2.5.1+cpu",
+   "python": "3.11.15",
+   "cpu": "AMD EPYC 7763 64-Core Processor",
+   "torch_threads": 1,
+   "interop_threads": 1,
+   "affinity": [
+    37
+   ],
+   "nice": 10,
+   "env": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "TORCHINDUCTOR_COMPILE_THREADS": "1",
+    "CXX": "${CXX:-g++}"
+   },
+   "git": "",
+   "default_dtype": "torch.float64",
+   "load1_start": 3.59,
+   "inductor": {
+    "allow_buffer_reuse": true,
+    "inplace_buffers": false,
+    "cpp.simdlen": null,
+    "fx_graph_cache": true
+   },
+   "load1_end": 5.02,
+   "wall_s": 506.130291223526
+  },
+  "conditions": "1 スレッド，float64（SUBNET は float32 も），torch.compile（dynamic=False），compile の時間は除く，交互に測った 3 回の中央値",
+  "run_rema": "runs_e67/mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v/s0",
+  "run_subnet_default": "runs_e67/mrdamper/subnet_deepsi_nx6_h32_na20_lr3e-03_E67v/s0",
+  "run_subnet_ft": "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v/s0",
+  "variants": {
+   "rema_trainpy": {
+    "label": "RemaNet：学習に用いた形（mrdamper.py --compile，_parts を compile）",
+    "warmup_s": 93.76799952285364,
+    "graphs": 2,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.003997937004627872,
+     0.004098913477108371
+    ],
+    "s_per_iter_reps": [
+     0.14000457245856524,
+     0.21993396393954753,
+     0.13810555813834072
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.06565511561930179,
+      0.07332589281722904,
+      0.0010235640220344067
+     ],
+     [
+      0.13725824002176523,
+      0.08159568570554257,
+      0.0010800382122397422
+     ],
+     [
+      0.0650090773589909,
+      0.07213067328557372,
+      0.000965807493776083
+     ]
+    ],
+    "load1_reps": [
+     3.17,
+     3.17,
+     3.2
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.14000457245856524,
+    "fwd_bwd_opt": [
+     0.06565511561930179,
+     0.07332589281722904,
+     0.0010235640220344067
+    ]
+   },
+   "rema_eager": {
+    "label": "RemaNet：eager（参考）",
+    "warmup_s": 2.0838186438195407,
+    "graphs": 0,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.003997937004627874,
+     0.0040989134771083685
+    ],
+    "s_per_iter_reps": [
+     0.9471094362437725,
+     0.9712434239685536,
+     1.0109068935737013
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.32566016148775817,
+      0.6200864534825087,
+      0.0013628212735056877
+     ],
+     [
+      0.33515539607033135,
+      0.6347891809418797,
+      0.0012988469563424588
+     ],
+     [
+      0.38952848566696047,
+      0.6199949025176466,
+      0.0013835053890943528
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.17,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.9712434239685536,
+    "fwd_bwd_opt": [
+     0.33515539607033135,
+     0.6200864534825087,
+     0.0013628212735056877
+    ]
+   },
+   "subnet_default_eager_fp64": {
+    "label": "SUBNET，既定の形（eager，fp64，256 × 50）",
+    "warmup_s": 0.11094387900084257,
+    "graphs": 0,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.004123202807218973,
+     0.1999898713239598
+    ],
+    "s_per_iter_reps": [
+     0.03899570526555181,
+     0.039221565797925,
+     0.04252974363043904
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.019085076916962863,
+      0.018999531492590906,
+      0.0009110968559980393
+     ],
+     [
+      0.01909736292436719,
+      0.019196605775505304,
+      0.0009275970980525017
+     ],
+     [
+      0.020456305984407664,
+      0.02105468576774001,
+      0.0010187518782913685
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.23,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.039221565797925,
+    "fwd_bwd_opt": [
+     0.01909736292436719,
+     0.019196605775505304,
+     0.0009275970980525017
+    ]
+   },
+   "subnet_default_module_fp64": {
+    "label": "SUBNET，既定の形（module，fp64，256 × 50）",
+    "warmup_s": 34.475519572384655,
+    "graphs": 3,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.004123202807218974,
+     0.1999898713239598
+    ],
+    "s_per_iter_reps": [
+     0.033057065401226285,
+     0.034748587664216755,
+     0.037396883498877286
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.015314329881221056,
+      0.016846234630793332,
+      0.0008965008892118931
+     ],
+     [
+      0.016019028797745704,
+      0.017803765926510097,
+      0.0009257929399609566
+     ],
+     [
+      0.016610348224639894,
+      0.019755883049219845,
+      0.0010306522250175475
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.23,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.034748587664216755,
+    "fwd_bwd_opt": [
+     0.016019028797745704,
+     0.017803765926510097,
+     0.0009257929399609566
+    ]
+   },
+   "subnet_default_eager_fp32": {
+    "label": "SUBNET，既定の形（eager，fp32，256 × 50）",
+    "warmup_s": 0.05349519895389676,
+    "graphs": 0,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.004123202059417963,
+     0.1999897062778473
+    ],
+    "s_per_iter_reps": [
+     0.026024342514574528,
+     0.026236886531114577,
+     0.026017230469733477
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.012040385603904724,
+      0.013042003568261861,
+      0.0009419533424079418
+     ],
+     [
+      0.012082434259355068,
+      0.0131980468519032,
+      0.0009564054198563099
+     ],
+     [
+      0.01200706334784627,
+      0.01306504150852561,
+      0.0009451256133615971
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.22,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.026024342514574528,
+    "fwd_bwd_opt": [
+     0.012040385603904724,
+     0.01306504150852561,
+     0.0009451256133615971
+    ]
+   },
+   "subnet_default_module_fp32": {
+    "label": "SUBNET，既定の形（module，fp32，256 × 50）",
+    "warmup_s": 33.551019832957536,
+    "graphs": 3,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.004123202059417963,
+     0.19998972117900848
+    ],
+    "s_per_iter_reps": [
+     0.022039345279335976,
+     0.021910009998828174,
+     0.0219573306851089
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.010157810896635056,
+      0.010950611345469952,
+      0.0009309230372309685
+     ],
+     [
+      0.010071826819330453,
+      0.010904816165566444,
+      0.0009333670139312744
+     ],
+     [
+      0.01007334804162383,
+      0.01095745163038373,
+      0.0009265310131013393
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.22,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.0219573306851089,
+    "fwd_bwd_opt": [
+     0.01007334804162383,
+     0.010950611345469952,
+     0.0009309230372309685
+    ]
+   },
+   "subnet_ft_eager_fp64": {
+    "label": "SUBNET，同時刻の入力あり（eager，fp64，256 × 50）",
+    "warmup_s": 0.16330785304307938,
+    "graphs": 0,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.0022246813203692472,
+     0.19715960971237909
+    ],
+    "s_per_iter_reps": [
+     0.07462566122412681,
+     0.08025547647848726,
+     0.08034292738884688
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.0349423692561686,
+      0.038550462760031226,
+      0.0011328292079269887
+     ],
+     [
+      0.03703976785764098,
+      0.04206325141713023,
+      0.0011524572037160397
+     ],
+     [
+      0.037158943619579075,
+      0.04203375242650509,
+      0.0011502313427627087
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.22,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.08025547647848726,
+    "fwd_bwd_opt": [
+     0.03703976785764098,
+     0.04203375242650509,
+     0.0011502313427627087
+    ]
+   },
+   "subnet_ft_module_fp64": {
+    "label": "SUBNET，同時刻の入力あり（module，fp64，256 × 50）",
+    "warmup_s": 30.05351837305352,
+    "graphs": 3,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.0022246813203692477,
+     0.19715960971237909
+    ],
+    "s_per_iter_reps": [
+     0.06299406569451094,
+     0.0669438460841775,
+     0.06693360051140189
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.02482232078909874,
+      0.03710711440071464,
+      0.0010646305046975613
+     ],
+     [
+      0.026511164847761393,
+      0.0393610829487443,
+      0.0010715982876718043
+     ],
+     [
+      0.026490560825914146,
+      0.039375900942832234,
+      0.0010671387426555157
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.22,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.06693360051140189,
+    "fwd_bwd_opt": [
+     0.026490560825914146,
+     0.0393610829487443,
+     0.0010671387426555157
+    ]
+   },
+   "subnet_ft_eager_fp32": {
+    "label": "SUBNET，同時刻の入力あり（eager，fp32，256 × 50）",
+    "warmup_s": 0.09439906198531389,
+    "graphs": 0,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.002224681433290243,
+     0.19715961813926697
+    ],
+    "s_per_iter_reps": [
+     0.0426288727670908,
+     0.046124106645584105,
+     0.04604318812489509
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.019871460739523172,
+      0.021691977605223657,
+      0.0010654344223439693
+     ],
+     [
+      0.021396173164248466,
+      0.02357650240883231,
+      0.0011514310725033283
+     ],
+     [
+      0.021181219071149827,
+      0.02369008744135499,
+      0.0011718816123902798
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.22,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.04604318812489509,
+    "fwd_bwd_opt": [
+     0.021181219071149827,
+     0.02357650240883231,
+     0.0011514310725033283
+    ]
+   },
+   "subnet_ft_module_fp32": {
+    "label": "SUBNET，同時刻の入力あり（module，fp32，256 × 50）",
+    "warmup_s": 29.686992859002203,
+    "graphs": 3,
+    "graph_breaks": 0,
+    "loss_first": [
+     0.002224681433290243,
+     0.197159543633461
+    ],
+    "s_per_iter_reps": [
+     0.0354265202768147,
+     0.03819080106914043,
+     0.03817973723635078
+    ],
+    "fwd_bwd_opt_reps": [
+     [
+      0.014470509439706802,
+      0.019900634419173002,
+      0.0010553764179348946
+     ],
+     [
+      0.01525677489116788,
+      0.02180664101615548,
+      0.001127385161817074
+     ],
+     [
+      0.015272581111639738,
+      0.021782927121967076,
+      0.0011242290027439594
+     ]
+    ],
+    "load1_reps": [
+     3.18,
+     3.22,
+     3.22
+    ],
+    "n_iter_per_rep": 5,
+    "s_per_iter": 0.03817973723635078,
+    "fwd_bwd_opt": [
+     0.01525677489116788,
+     0.021782927121967076,
+     0.0011242290027439594
+    ]
+   }
+  },
+  "lbfgs": {
+   "rema": {
+    "label": "RemaNet（学習に用いた形，_parts を compile）",
+    "rounds": [
+     {
+      "s": 101.06333430297673,
+      "n_eval": 22,
+      "loss": 0.010927265486722015
+     },
+     {
+      "s": 26.256595687009394,
+      "n_eval": 24,
+      "loss": 0.010156364885897563
+     },
+     {
+      "s": 25.57520778197795,
+      "n_eval": 23,
+      "loss": 0.008651291995363058
+     },
+     {
+      "s": 23.395648605190217,
+      "n_eval": 21,
+      "loss": 0.00779900297499954
+     }
+    ],
+    "s_per_round_median": 25.57520778197795,
+    "s_per_eval_median": 1.1119655557381718,
+    "note": "1 巡目（compile を含む）を除いた巡の中央値"
+   },
+   "subnet_default": {
+    "label": "subnet_default（eager，fp64）",
+    "rounds": [
+     {
+      "s": 8.179826713167131,
+      "n_eval": 22,
+      "loss": 0.005415122938960357
+     },
+     {
+      "s": 8.02565263165161,
+      "n_eval": 21,
+      "loss": 0.003381778833176717
+     },
+     {
+      "s": 8.758774779271334,
+      "n_eval": 22,
+      "loss": 0.003301043611008341
+     },
+     {
+      "s": 7.922241180203855,
+      "n_eval": 21,
+      "loss": 0.0032242757392820444
+     }
+    ],
+    "s_per_round_median": 8.02565263165161,
+    "s_per_eval_median": 0.38217393484055284,
+    "note": "1 巡目（compile を含む）を除いた巡の中央値"
+   },
+   "subnet_ft": {
+    "label": "subnet_ft（eager，fp64）",
+    "rounds": [
+     {
+      "s": 8.527635573875159,
+      "n_eval": 22,
+      "loss": 0.0023692570038788413
+     },
+     {
+      "s": 8.197541101370007,
+      "n_eval": 21,
+      "loss": 0.002138802627190839
+     },
+     {
+      "s": 9.211591303814203,
+      "n_eval": 22,
+      "loss": 0.0020676205528234464
+     },
+     {
+      "s": 8.609761306084692,
+      "n_eval": 22,
+      "loss": 0.002021383214772775
+     }
+    ],
+    "s_per_round_median": 8.609761306084692,
+    "s_per_eval_median": 0.3913527866402133,
+    "note": "1 巡目（compile を含む）を除いた巡の中央値"
+   }
+  },
+  "rema_shape": {
+   "batch": 16,
+   "T": 200,
+   "sample_steps": 3200,
+   "refresh": 25,
+   "lr": 0.003,
+   "n_params": 593
+  },
+  "subnet_shape": {
+   "subnet_default": {
+    "batch": 256,
+    "T": 50,
+    "nb": 20,
+    "na": 20,
+    "nx": 6,
+    "hidden": 32,
+    "feedthrough": false,
+    "lr": 0.003,
+    "n_params": 5690
+   },
+   "subnet_ft": {
+    "batch": 256,
+    "T": 50,
+    "nb": 20,
+    "na": 20,
+    "nx": 10,
+    "hidden": 64,
+    "feedthrough": true,
+    "lr": 0.003,
+    "n_params": 18547
+   }
+  },
+  "rema_refresh_s_reps": [
+   0.14541827188804746,
+   0.1398658170364797,
+   0.14290039660409093
+  ],
+  "rema_refresh_s": 0.14290039660409093,
+  "rema_refresh_per_iter_s": 0.005716015864163637,
+  "ratio_rema_trainpy_over_subnet": {
+   "subnet_default_eager_fp64": 3.569581418036404,
+   "subnet_default_module_fp64": 4.029072312563037,
+   "subnet_default_eager_fp32": 5.3797544502866055,
+   "subnet_default_module_fp32": 6.376210955073606,
+   "subnet_ft_eager_fp64": 1.744486215792313,
+   "subnet_ft_module_fp64": 2.091693430337966,
+   "subnet_ft_eager_fp32": 3.0407228117825786,
+   "subnet_ft_module_fp32": 3.666986275779484
+  },
+  "ratio_rema_eager_over_subnet": {
+   "subnet_default_eager_fp64": 24.762994648722994,
+   "subnet_default_module_fp64": 27.950587038353685,
+   "subnet_default_eager_fp32": 37.32057489731484,
+   "subnet_default_module_fp32": 44.2332193242066,
+   "subnet_ft_eager_fp64": 12.101895927674152,
+   "subnet_ft_module_fp64": 14.510551002005426,
+   "subnet_ft_eager_fp32": 21.094182734131998,
+   "subnet_ft_module_fp32": 25.43871420476505
+  },
+  "ratio_lbfgs_rema_over_subnet": {
+   "subnet_default": {
+    "per_round": 3.1866826233064605,
+    "per_eval": 2.9095797864972033
+   },
+   "subnet_ft": {
+    "per_round": 2.9704897583982306,
+    "per_eval": 2.8413380297722206
+   }
+  }
+ },
+ "wall_clock": {
+  "mr_rema": {
+   "label": "MR：RemaNet（Adam 3000 反復 ＋ L-BFGS 20 巡，1 つの run）",
+   "total": {
+    "cond": "mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 1966.979728937149,
+    "min_s": 1587.7722299098969,
+    "max_s": 4738.921518802643,
+    "hosts": {
+     "io": 8,
+     "serverD": 17,
+     "serverE": 5
+    }
+   },
+   "adam": {
+    "cond": "mrdamper/hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 1073.4316082000732,
+    "min_s": 816.1957159042358,
+    "max_s": 2538.769234418869,
+    "hosts": {
+     "io": 8,
+     "serverD": 17,
+     "serverE": 5
+    }
+   }
+  },
+  "mr_subnet_default": {
+   "label": "MR：SUBNET の既定の形（deepSI の Adam 3000 反復 ＋ L-BFGS 20 巡）",
+   "total": {
+    "cond": "mrdamper/subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 301.41084253787994,
+    "min_s": 254.94671058654785,
+    "max_s": 669.2196099758148,
+    "hosts": {
+     "serverD": 23,
+     "serverE": 6,
+     "io": 1
+    }
+   },
+   "adam": {
+    "cond": "mrdamper/subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 98.4341881275177,
+    "min_s": 83.63906502723694,
+    "max_s": 208.3446729183197,
+    "hosts": {
+     "serverD": 23,
+     "serverE": 6,
+     "io": 1
+    }
+   },
+   "lbfgs": {
+    "cond": "mrdamper/subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 203.51048302650452,
+    "min_s": 165.60445833206177,
+    "max_s": 460.8749370574951,
+    "hosts": {
+     "serverD": 23,
+     "serverE": 6,
+     "io": 1
+    }
+   }
+  },
+  "mr_subnet_ft": {
+   "label": "MR：同時刻の入力を加えた SUBNET（同上）",
+   "total": {
+    "cond": "mrdamper/subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 468.060462474823,
+    "min_s": 415.4531800746918,
+    "max_s": 493.0569951534271,
+    "hosts": {
+     "serverA": 30
+    }
+   },
+   "adam": {
+    "cond": "mrdamper/subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 244.98103594779968,
+    "min_s": 193.5096480846405,
+    "max_s": 250.91781759262085,
+    "hosts": {
+     "serverA": 30
+    }
+   },
+   "lbfgs": {
+    "cond": "mrdamper/subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs",
+    "n_seeds": 30,
+    "n_with_time": 30,
+    "median_s": 232.18335270881653,
+    "min_s": 215.5879843235016,
+    "max_s": 249.5034475326538,
+    "hosts": {
+     "serverA": 30
+    }
+   }
+  },
+  "bw_rema": {
+   "label": "ベンチマーク（1 周期）：RemaNet（Adam 100 エポック → 続き 150 エポック → L-BFGS 30 巡）",
+   "adam1": {
+    "cond": "boucwen_v1_1p/phhyst_n_path-2_dg_iters-2_energy_fix-True_sym-True_input_interp-quadratic_relax-path_g_max-10_switch-sq_switch_eps-0.01_n_hyst-1_width-8_lr3e-03_E67",
+    "n_seeds": 10,
+    "n_with_time": 10,
+    "median_s": 10476.811430692673,
+    "min_s": 10476.811430692673,
+    "max_s": 10476.811430692673,
+    "hosts": {
+     "serverA": 10
+    }
+   },
+   "adam2": {
+    "cond": "boucwen_v1_1p/phhyst_n_path-2_dg_iters-2_energy_fix-True_sym-True_input_interp-quadratic_relax-path_g_max-10_switch-sq_switch_eps-0.01_n_hyst-1_width-8_lr3e-03_E67cont",
+    "n_seeds": 10,
+    "n_with_time": 10,
+    "median_s": 14627.839362859726,
+    "min_s": 14627.839362859726,
+    "max_s": 14627.839362859726,
+    "hosts": {
+     "serverA": 10
+    }
+   },
+   "lbfgs": {
+    "cond": "boucwen_v1_1p/phhyst_n_path-2_dg_iters-2_energy_fix-True_sym-True_input_interp-quadratic_relax-path_g_max-10_switch-sq_switch_eps-0.01_n_hyst-1_width-8_lr3e-03_E67cont_lbfgs",
+    "n_seeds": 10,
+    "n_with_time": 10,
+    "median_s": 86944.74159705639,
+    "min_s": 84392.5779941082,
+    "max_s": 89396.29809308052,
+    "hosts": {
+     "記録なし": 10
+    }
+   }
+  },
+  "bw_subnet": {
+   "label": "ベンチマーク（1 周期）：SUBNET（deepSI の Adam 150000 反復 → L-BFGS 30 巡）",
+   "adam": {
+    "cond": "boucwen_v1_1p/subnet_deepsi_nx10_h64_na20_lr3e-04_E67",
+    "n_seeds": 10,
+    "n_with_time": 10,
+    "median_s": 9865.953158855438,
+    "min_s": 3550.921350479126,
+    "max_s": 14022.498373746872,
+    "hosts": {
+     "serverD": 4,
+     "io": 3,
+     "serverA": 2,
+     "serverC": 1
+    }
+   },
+   "lbfgs": {
+    "cond": "boucwen_v1_1p/subnet_deepsi_nx10_h64_na20_lr3e-04_E67_lbfgs",
+    "n_seeds": 10,
+    "n_with_time": 10,
+    "median_s": 1092.9886481761932,
+    "min_s": 1059.5162682533264,
+    "max_s": 1124.8247673511505,
+    "hosts": {
+     "記録なし": 10
+    }
+   }
+  }
+ },
+ "bw_reference": {
+  "prop_trainpy_s": 1.0935611659660935,
+  "ratio_prop_trainpy_over_subnet": {
+   "subnet_module_256x50": 16.861177873681658,
+   "subnet_eager_256x50": 14.12299765369995,
+   "subnet_whole_256x50": 19.955692249072268,
+   "subnet_module_128x100": 13.467239459254332,
+   "subnet_eager_128x100": 11.511493350569625
+  }
+ }
+}

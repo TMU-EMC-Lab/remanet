@@ -1,0 +1,204 @@
+{
+ "tol_rel": 1e-09,
+ "scales": [
+  1,
+  3,
+  10
+ ],
+ "n_per": 200,
+ "time_s": 3951.876775741577,
+ "summary": {
+  "osc_dg|n_path 1|scale 1": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1023600,
+   "viol_rel_max": -3.927037234625734e-05,
+   "n_nonfinite": 0
+  },
+  "osc_dg|n_path 1|scale 3": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1023600,
+   "viol_rel_max": -3.9906495743484174e-05,
+   "n_nonfinite": 0
+  },
+  "osc_dg|n_path 1|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1023600,
+   "viol_rel_max": -1.771943286652801e-08,
+   "n_nonfinite": 0
+  },
+  "osc_dg|n_path 2|scale 1": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1023600,
+   "viol_rel_max": -3.9366176459459534e-05,
+   "n_nonfinite": 0
+  },
+  "osc_dg|n_path 2|scale 3": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1023600,
+   "viol_rel_max": -3.9830416574659184e-05,
+   "n_nonfinite": 0
+  },
+  "osc_dg|n_path 2|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1023600,
+   "viol_rel_max": -2.3071314951927754e-07,
+   "n_nonfinite": 0
+  },
+  "osc_verlet|n_path 1|scale 1": {
+   "n_models": 50,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 255900,
+   "viol_rel_max": -7.9030597773706e-05,
+   "n_nonfinite": 0
+  },
+  "osc_verlet|n_path 1|scale 3": {
+   "n_models": 50,
+   "n_models_viol": 14,
+   "n_viol": 469,
+   "n_rows": 255900,
+   "viol_rel_max": 0.11070373213243706,
+   "n_nonfinite": 0
+  },
+  "osc_verlet|n_path 1|scale 10": {
+   "n_models": 50,
+   "n_models_viol": 41,
+   "n_viol": 22986,
+   "n_rows": 202367,
+   "viol_rel_max": 1.7841885652290634,
+   "n_nonfinite": 15
+  },
+  "osc_verlet|n_path 2|scale 1": {
+   "n_models": 50,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 255900,
+   "viol_rel_max": -7.92644841198286e-05,
+   "n_nonfinite": 0
+  },
+  "osc_verlet|n_path 2|scale 3": {
+   "n_models": 50,
+   "n_models_viol": 14,
+   "n_viol": 463,
+   "n_rows": 255900,
+   "viol_rel_max": 0.10957053004658707,
+   "n_nonfinite": 0
+  },
+  "osc_verlet|n_path 2|scale 10": {
+   "n_models": 50,
+   "n_models_viol": 41,
+   "n_viol": 21914,
+   "n_rows": 198921,
+   "viol_rel_max": 1.481969355174575,
+   "n_nonfinite": 15
+  },
+  "port|n_path 1|scale 1": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port|n_path 1|scale 3": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port|n_path 1|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 10,
+   "n_rows": 1024000,
+   "viol_rel_max": 3.252549035713933e-05,
+   "n_nonfinite": 0
+  },
+  "port|n_path 2|scale 1": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port|n_path 2|scale 3": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port|n_path 2|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 10,
+   "n_rows": 1024000,
+   "viol_rel_max": 3.252549035713933e-05,
+   "n_nonfinite": 0
+  },
+  "port_spring|n_path 1|scale 1": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port_spring|n_path 1|scale 3": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port_spring|n_path 1|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 11,
+   "n_rows": 1024000,
+   "viol_rel_max": 1.0297458016066087e-05,
+   "n_nonfinite": 0
+  },
+  "port_spring|n_path 2|scale 1": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port_spring|n_path 2|scale 3": {
+   "n_models": 200,
+   "n_models_viol": 0,
+   "n_viol": 0,
+   "n_rows": 1024000,
+   "viol_rel_max": 0.0,
+   "n_nonfinite": 0
+  },
+  "port_spring|n_path 2|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 11,
+   "n_rows": 1024000,
+   "viol_rel_max": 1.0297458016066087e-05,
+   "n_nonfinite": 0
+  }
+ }
+}

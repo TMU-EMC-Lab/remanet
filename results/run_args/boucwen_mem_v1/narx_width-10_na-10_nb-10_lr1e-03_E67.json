@@ -1,0 +1,57 @@
+{
+ "run": "runs_e67/boucwen_mem_v1/narx_width-10_na-10_nb-10_lr1e-03_E67/s0",
+ "args": {
+  "data": "boucwen_mem_v1",
+  "model": "narx",
+  "model_kw": "{\"width\":10,\"na\":10,\"nb\":10}",
+  "n_x": 2,
+  "n_lag": 50,
+  "T": 100,
+  "batch": 128,
+  "device": "cpu",
+  "lr": 0.001,
+  "epochs": 100,
+  "iters_per_epoch": 100,
+  "seed": 0,
+  "out": null,
+  "tag": "",
+  "force": false,
+  "double": true,
+  "compile": false,
+  "chunks": 1,
+  "wd": 0.0,
+  "init": null,
+  "stacked": {
+   "n": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "lrs": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "device": "cuda:0",
+   "graph": true,
+   "device_name": "NVIDIA Tesla V100S-PCIE-32GB",
+   "fuse": true,
+   "var": null
+  }
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "chosen": {
+  "idx": [
+   2,
+   2,
+   1
+  ],
+  "size": "(16, 64)",
+  "lr": 0.003,
+  "item": "tanh",
+  "cond": "ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03",
+  "current": false,
+  "vals": [
+   2.895726433007027e-05,
+   2.8107090728706903e-05,
+   2.780026932471094e-05,
+   3.10755284571744e-05,
+   2.9688819918772855e-05,
+   3.087554336301323e-05,
+   2.951717089366214e-05,
+   3.077546946988916e-05,
+   2.7526488497172082e-05,
+   3.104266428250619e-05
+  ],
+  "median": 2.9602995406217497e-05,
+  "fails": [],
+  "n_params_model": 9637,
+  "n_fail": 0,
+  "median3": 2.8107090728706903e-05
+ },
+ "chosen_stage1": {
+  "idx": [
+   2,
+   2,
+   1
+  ],
+  "size": "(16, 64)",
+  "lr": 0.003,
+  "item": "tanh",
+  "cond": "ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03",
+  "current": false,
+  "vals": [
+   2.895726433007027e-05,
+   2.8107090728706903e-05,
+   2.780026932471094e-05
+  ],
+  "median": 2.8107090728706903e-05,
+  "fails": [],
+  "n_params_model": 9637
+ },
+ "ext_idx": [
+  [
+   2,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     2,
+     2,
+     1
+    ],
+    "size": "(16, 64)",
+    "lr": 0.003,
+    "item": "tanh",
+    "cond": "ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03",
+    "current": false,
+    "vals": [
+     2.895726433007027e-05,
+     2.8107090728706903e-05,
+     2.780026932471094e-05,
+     3.10755284571744e-05,
+     2.9688819918772855e-05,
+     3.087554336301323e-05,
+     2.951717089366214e-05,
+     3.077546946988916e-05,
+     2.7526488497172082e-05,
+     3.104266428250619e-05
+    ],
+    "median": 2.9602995406217497e-05,
+    "fails": [],
+    "n_params_model": 9637,
+    "n_fail": 0,
+    "median3": 2.8107090728706903e-05
+   },
+   {
+    "idx": [
+     3,
+     2,
+     1
+    ],
+    "size": "(32, 128)",
+    "lr": 0.003,
+    "item": "tanh",
+    "cond": "ren_passive_vel_n_x-32_n_v-128_act-tanh_lr3e-03",
+    "current": false,
+    "vals": [
+     2.9302836510511835e-05,
+     2.8888909150778473e-05,
+     3.334014469900679e-05,
+     3.1513019898642184e-05,
+     3.336028304827386e-05,
+     3.05109913757898e-05,
+     3.354851677652832e-05,
+     3.507437300306567e-05,
+     3.0573720435945845e-05,
+     3.041916153143624e-05
+    ],
+    "median": 3.1043370167294014e-05,
+    "fails": [],
+    "n_params_model": 38213,
+    "n_fail": 0,
+    "median3": 2.9302836510511835e-05
+   },
+   {
+    "idx": [
+     3,
+     1,
+     1
+    ],
+    "size": "(32, 128)",
+    "lr": 0.001,
+    "item": "tanh",
+    "cond": "ren_passive_vel_n_x-32_n_v-128_act-tanh_lr1e-03",
+    "current": false,
+    "vals": [
+     3.58804644544451e-05,
+     2.7704611467855164e-05,
+     2.950081751046649e-05,
+     3.0414749596151935e-05,
+     2.7987359652706903e-05,
+     2.932279763352738e-05,
+     3.107789066360537e-05,
+     3.065664979715489e-05,
+     4.305597964306901e-05,
+     3.1506853911735646e-05
+    ],
+    "median": 3.053569969665341e-05,
+    "fails": [],
+    "n_params_model": 38213,
+    "n_fail": 0,
+    "median3": 2.950081751046649e-05
+   },
+   {
+    "idx": [
+     1,
+     2,
+     1
+    ],
+    "size": "(8, 32)",
+    "lr": 0.003,
+    "item": "tanh",
+    "cond": "ren_passive_vel_n_x-8_n_v-32_act-tanh_lr3e-03",
+    "current": false,
+    "vals": [
+     3.0858433930225006e-05,
+     4.267014867654866e-05,
+     2.8855635842896548e-05,
+     3.0306772282111305e-05,
+     2.931522274341104e-05,
+     3.296941414903253e-05,
+     3.276826244068828e-05,
+     2.844257176538008e-05,
+     3.154347531855539e-05,
+     3.599470337037603e-05
+    ],
+    "median": 3.12009546243902e-05,
+    "fails": [],
+    "n_params_model": 2453,
+    "n_fail": 0,
+    "median3": 3.0858433930225006e-05
+   },
+   {
+    "idx": [
+     2,
+     1,
+     1
+    ],
+    "size": "(16, 64)",
+    "lr": 0.001,
+    "item": "tanh",
+    "cond": "ren_passive_vel_n_x-16_n_v-64_act-tanh_lr1e-03",
+    "current": false,
+    "vals": [
+     2.9175637387074487e-05,
+     3.3556807640884545e-05,
+     3.1430290429469166e-05,
+     4.6778547785194434e-05,
+     3.429867409758894e-05,
+     3.3794659593623144e-05,
+     3.3663583248638045e-05,
+     3.104659623394857e-05,
+     3.6077545637495297e-05,
+     3.224074677003924e-05
+    ],
+    "median": 3.36101954447613e-05,
+    "fails": [],
+    "n_params_model": 9637,
+    "n_fail": 0,
+    "median3": 3.1430290429469166e-05
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s0",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s1",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s2",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s3",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s4",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s5",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s6",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s7",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s8",
+   "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s9"
+  ],
+  "stats": {
+   "n": 10,
+   "n_ok": 10,
+   "dirs_head": [
+    "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s0"
+   ],
+   "best_val_rmse_med": 2.8754927598238288e-05,
+   "test_interp_rmse_med": 3.376142655455427e-05,
+   "test_sinesweep_rmse_med": 2.1293292584185078e-05,
+   "lit_multisine_rmse_med": 5.083517060029883e-05,
+   "lit_sinesweep_rmse_med": 2.0970531703221732e-05
+  }
+ }
+}

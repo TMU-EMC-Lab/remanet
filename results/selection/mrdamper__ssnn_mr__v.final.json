@@ -1,0 +1,320 @@
+{
+ "chosen": {
+  "idx": [
+   2,
+   2,
+   1
+  ],
+  "size": "(4, 32)",
+  "lr": 0.01,
+  "item": "なし",
+  "cond": "ssnn_n_x-4_width-32_lin_init-False_lr1e-02",
+  "current": false,
+  "vals": [
+   4.049762113227042,
+   5.882416721445982,
+   4.369706281260193,
+   4.924953201010439,
+   4.528245075885045,
+   5.312720201255218,
+   3.540287702576922,
+   5.0087957740197275,
+   4.1288802873188075,
+   4.764201356582228
+  ],
+  "median": 4.646223216233636,
+  "fails": [],
+  "n_params_model": 574,
+  "n_fail": 0,
+  "median3": 4.369706281260193
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   0,
+   1
+  ],
+  "size": "(6, 64)",
+  "lr": 0.001,
+  "item": "なし",
+  "cond": "ssnn_n_x-6_width-64_lin_init-False_lr1e-03",
+  "current": false,
+  "vals": [
+   4.228043292712318,
+   5.4169187286403995,
+   4.173591297624712
+  ],
+  "median": 4.228043292712318,
+  "fails": [],
+  "n_params_model": 1528
+ },
+ "ext_idx": [
+  [
+   4,
+   0,
+   1
+  ],
+  [
+   3,
+   -1,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     0,
+     1
+    ],
+    "size": "(6, 64)",
+    "lr": 0.001,
+    "item": "なし",
+    "cond": "ssnn_n_x-6_width-64_lin_init-False_lr1e-03",
+    "current": false,
+    "vals": [
+     4.228043292712318,
+     5.4169187286403995,
+     4.173591297624712,
+     6.796939524015735,
+     5.086159244189962,
+     5.4826911036703585,
+     6.771238835198086,
+     5.410527504467778,
+     5.339456333165403,
+     8.316251444689067
+    ],
+    "median": 5.413723116554088,
+    "fails": [],
+    "n_params_model": 1528,
+    "n_fail": 0,
+    "median3": 4.228043292712318
+   },
+   {
+    "idx": [
+     2,
+     2,
+     1
+    ],
+    "size": "(4, 32)",
+    "lr": 0.01,
+    "item": "なし",
+    "cond": "ssnn_n_x-4_width-32_lin_init-False_lr1e-02",
+    "current": false,
+    "vals": [
+     4.049762113227042,
+     5.882416721445982,
+     4.369706281260193,
+     4.924953201010439,
+     4.528245075885045,
+     5.312720201255218,
+     3.540287702576922,
+     5.0087957740197275,
+     4.1288802873188075,
+     4.764201356582228
+    ],
+    "median": 4.646223216233636,
+    "fails": [],
+    "n_params_model": 574,
+    "n_fail": 0,
+    "median3": 4.369706281260193
+   },
+   {
+    "idx": [
+     1,
+     2,
+     0
+    ],
+    "size": "(4, 15)",
+    "lr": 0.01,
+    "item": "あり",
+    "cond": "ssnn_n_x-4_width-15_lr1e-02",
+    "current": false,
+    "vals": [
+     5.522822754925568,
+     4.301262253106524,
+     4.381154069617544,
+     5.984951211386601,
+     5.392503851726497,
+     5.816842509775145,
+     5.013537755332031,
+     4.807212846596096,
+     4.695995777340884,
+     4.5045467774348555
+    ],
+    "median": 4.910375300964064,
+    "fails": [],
+    "n_params_model": 285,
+    "n_fail": 0,
+    "median3": 4.381154069617544
+   },
+   {
+    "idx": [
+     2,
+     2,
+     0
+    ],
+    "size": "(4, 32)",
+    "lr": 0.01,
+    "item": "あり",
+    "cond": "ssnn_n_x-4_width-32_lr1e-02",
+    "current": false,
+    "vals": [
+     4.850124841120655,
+     4.6585536207175,
+     4.73086960385317,
+     5.136416129255391,
+     6.5326060781251,
+     5.561608380885701,
+     4.513414557582065,
+     4.524902917962465,
+     5.113703264673361,
+     4.602606547142624
+    ],
+    "median": 4.790497222486913,
+    "fails": [],
+    "n_params_model": 574,
+    "n_fail": 0,
+    "median3": 4.73086960385317
+   },
+   {
+    "idx": [
+     3,
+     2,
+     0
+    ],
+    "size": "(6, 64)",
+    "lr": 0.01,
+    "item": "あり",
+    "cond": "ssnn_n_x-6_width-64_lr1e-02",
+    "current": false,
+    "vals": [
+     4.738385008522349,
+     4.6118116111560585,
+     6.378503953378895,
+     4.625948019949266,
+     5.291354877363482,
+     4.7248291833139096,
+     4.609716227458713,
+     5.269899614296164,
+     4.763825887036564,
+     5.0518305417093154
+    ],
+    "median": 4.751105447779457,
+    "fails": [],
+    "n_params_model": 1528,
+    "n_fail": 0,
+    "median3": 4.738385008522349
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s0",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s1",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s2",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s3",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s4",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s5",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s6",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s7",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s8",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s9",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s10",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s11",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s12",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s13",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s14",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s15",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s16",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s17",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s18",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s19",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s20",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s21",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s22",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s23",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s24",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s25",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s26",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s27",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s28",
+   "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v/s0"
+   ],
+   "test_rmse_med": 4.774850646581336,
+   "last_test_rmse_med": 5.018128458609205,
+   "val_rmse_med": 3.1578607554441644
+  }
+ },
+ "report_pre": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s0",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s1",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s2",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s3",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s4",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s5",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s6",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s7",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s8",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s9",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s10",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s11",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s12",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s13",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s14",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s15",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s16",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s17",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s18",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s19",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s20",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s21",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s22",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s23",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s24",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s25",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s26",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s27",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s28",
+   "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/ssnn_n_x-6_width-64_lin_init-False_lr1e-03_E67v/s0"
+   ],
+   "test_rmse_med": 4.999136038735317,
+   "last_test_rmse_med": 4.955616098306097,
+   "val_rmse_med": 3.3225536285567623
+  },
+  "idx": [
+   3,
+   0,
+   1
+  ],
+  "cond": "ssnn_n_x-6_width-64_lin_init-False_lr1e-03"
+ }
+}

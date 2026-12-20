@@ -1,0 +1,57 @@
+{
+ "run": "runs_e67/boucwen_mem_v1/pi_osc_nonneg-True_conservative-dg_dg_iters-2_energy_fix-True_input_interp-quadratic_n_ops-64_n_path-2_lr3e-04_E67cont/s0",
+ "args": {
+  "data": "boucwen_mem_v1",
+  "model": "pi_osc",
+  "model_kw": "{\"nonneg\":true,\"conservative\":\"dg\",\"dg_iters\":2,\"energy_fix\":true,\"input_interp\":\"quadratic\",\"n_ops\":64,\"n_path\":2}",
+  "n_x": 2,
+  "n_lag": 50,
+  "T": 100,
+  "batch": 128,
+  "device": "cpu",
+  "lr": 0.0003,
+  "epochs": 150,
+  "iters_per_epoch": 100,
+  "seed": 0,
+  "out": null,
+  "tag": "",
+  "force": false,
+  "double": true,
+  "compile": true,
+  "chunks": 1,
+  "wd": 0.0,
+  "init": "runs_e67/boucwen_mem_v1/pi_osc_nonneg-True_conservative-dg_dg_iters-2_energy_fix-True_input_interp-quadratic_n_ops-64_n_path-2_lr3e-04_E67/s0",
+  "stacked": {
+   "n": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "lrs": [
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003,
+    0.0003
+   ],
+   "device": "cuda:0",
+   "graph": true,
+   "device_name": "NVIDIA A100-PCIE-40GB",
+   "fuse": true,
+   "var": null
+  }
+ }
+}

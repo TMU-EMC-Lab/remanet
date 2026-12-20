@@ -1,0 +1,269 @@
+{
+ "chosen": {
+  "idx": [
+   0,
+   2,
+   1
+  ],
+  "size": "5",
+  "lr": 0.01,
+  "item": "10",
+  "cond": "narx_width-5_na-10_nb-10_lr1e-02",
+  "current": false,
+  "vals": [
+   4.710706699264769,
+   4.868287518434468,
+   5.152041398579202,
+   4.870866234813725,
+   5.2822451039898795,
+   5.542585602481352,
+   5.1385962440969415,
+   4.777277735515267,
+   5.1115982924503625,
+   4.8552614065387205
+  ],
+  "median": 4.991232263632044,
+  "fails": [],
+  "n_params_model": 137,
+  "n_fail": 0,
+  "median3": 4.868287518434468
+ },
+ "chosen_stage1": {
+  "idx": [
+   0,
+   2,
+   1
+  ],
+  "size": "5",
+  "lr": 0.01,
+  "item": "10",
+  "cond": "narx_width-5_na-10_nb-10_lr1e-02",
+  "current": false,
+  "vals": [
+   4.710706699264769,
+   4.868287518434468,
+   5.152041398579202
+  ],
+  "median": 4.868287518434468,
+  "fails": [],
+  "n_params_model": 137
+ },
+ "ext_idx": [
+  [
+   -1,
+   2,
+   1
+  ],
+  [
+   0,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     0,
+     2,
+     1
+    ],
+    "size": "5",
+    "lr": 0.01,
+    "item": "10",
+    "cond": "narx_width-5_na-10_nb-10_lr1e-02",
+    "current": false,
+    "vals": [
+     4.710706699264769,
+     4.868287518434468,
+     5.152041398579202,
+     4.870866234813725,
+     5.2822451039898795,
+     5.542585602481352,
+     5.1385962440969415,
+     4.777277735515267,
+     5.1115982924503625,
+     4.8552614065387205
+    ],
+    "median": 4.991232263632044,
+    "fails": [],
+    "n_params_model": 137,
+    "n_fail": 0,
+    "median3": 4.868287518434468
+   },
+   {
+    "idx": [
+     0,
+     1,
+     1
+    ],
+    "size": "5",
+    "lr": 0.003,
+    "item": "10",
+    "cond": "narx_width-5_na-10_nb-10_lr3e-03",
+    "current": false,
+    "vals": [
+     4.7456323002306116,
+     5.000191073254192,
+     5.283363542792009,
+     5.140394646243902,
+     4.950647161723794,
+     6.058973837685364,
+     5.802196506021267,
+     4.993494616910054,
+     5.853343722363436,
+     4.669251247258167
+    ],
+    "median": 5.070292859749047,
+    "fails": [],
+    "n_params_model": 137,
+    "n_fail": 0,
+    "median3": 5.000191073254192
+   },
+   {
+    "idx": [
+     1,
+     0,
+     1
+    ],
+    "size": "10",
+    "lr": 0.001,
+    "item": "10",
+    "cond": "narx_width-10_na-10_nb-10_lr1e-03",
+    "current": false,
+    "vals": [
+     6.621790255174706,
+     4.815132747028248,
+     5.053763516660811,
+     5.2266285065501235,
+     5.651339836559612,
+     7.573429089779371,
+     5.647131137569659,
+     6.32086353961437,
+     5.930514505590203,
+     5.417999872437319
+    ],
+    "median": 5.649235487064635,
+    "fails": [],
+    "n_params_model": 252,
+    "n_fail": 0,
+    "median3": 5.053763516660811
+   },
+   {
+    "idx": [
+     1,
+     1,
+     1
+    ],
+    "size": "10",
+    "lr": 0.003,
+    "item": "10",
+    "cond": "narx_width-10_na-10_nb-10_lr3e-03",
+    "current": false,
+    "vals": [
+     5.011255046202677,
+     5.448815319281818,
+     5.153070629683715,
+     5.209986748413815,
+     5.06378834906582,
+     5.759425281261269,
+     5.128974649744518,
+     5.599995174969745,
+     5.611487011232695,
+     5.248652428297108
+    ],
+    "median": 5.2293195883554615,
+    "fails": [],
+    "n_params_model": 252,
+    "n_fail": 0,
+    "median3": 5.153070629683715
+   },
+   {
+    "idx": [
+     0,
+     3,
+     1
+    ],
+    "size": "5",
+    "lr": 0.03,
+    "item": "10",
+    "cond": "narx_width-5_na-10_nb-10_lr3e-02",
+    "current": false,
+    "vals": [
+     4.977202841968628,
+     5.326908917969943,
+     5.395772462599559,
+     5.1214790263839856,
+     5.431217109755121,
+     4.968039692977004,
+     5.124513823100837,
+     5.342795381192812,
+     5.354788891689334,
+     4.094265094527515
+    ],
+    "median": 5.2257113705353895,
+    "fails": [],
+    "n_params_model": 137,
+    "n_fail": 0,
+    "median3": 5.326908917969943
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s0",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s1",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s2",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s3",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s4",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s5",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s6",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s7",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s8",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s9",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s10",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s11",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s12",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s13",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s14",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s15",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s16",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s17",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s18",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s19",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s20",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s21",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s22",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s23",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s24",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s25",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s26",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s27",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s28",
+   "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/narx_width-5_na-10_nb-10_lr1e-02_E67v/s0"
+   ],
+   "test_rmse_med": 5.005784945267429,
+   "last_test_rmse_med": 4.993757482066227,
+   "val_rmse_med": 3.6711460394904916
+  }
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "chosen": {
+  "idx": [
+   3,
+   2,
+   0
+  ],
+  "size": "64",
+  "lr": 0.003,
+  "item": "1",
+  "cond": "pi_osc_input_interp-quadratic_n_ops-64_lr3e-03",
+  "current": false,
+  "vals": [
+   0.0001564552902456231,
+   0.00016095930860182282,
+   0.00019700703912223883,
+   0.00016064212827224443,
+   0.00017918748850817584,
+   0.00015963540503846846,
+   0.00017178756748007678,
+   0.00016015979223024521,
+   0.00016284599269014108,
+   0.00016559539004173563
+  ],
+  "median": 0.00016190265064598195,
+  "fails": [],
+  "n_params_model": 806,
+  "n_fail": 0,
+  "median3": 0.00016095930860182282
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   2,
+   1
+  ],
+  "size": "64",
+  "lr": 0.003,
+  "item": "2",
+  "cond": "pi_osc_input_interp-quadratic_n_ops-64_n_path-2_lr3e-03",
+  "current": false,
+  "vals": [
+   0.0001507405082367399,
+   0.0001584830943825818,
+   0.00019774865958228018
+  ],
+  "median": 0.0001584830943825818,
+  "fails": [],
+  "n_params_model": 806
+ },
+ "ext_idx": [
+  [
+   4,
+   2,
+   1
+  ],
+  [
+   3,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     2,
+     1
+    ],
+    "size": "64",
+    "lr": 0.003,
+    "item": "2",
+    "cond": "pi_osc_input_interp-quadratic_n_ops-64_n_path-2_lr3e-03",
+    "current": false,
+    "vals": [
+     0.0001507405082367399,
+     0.0001584830943825818,
+     0.00019774865958228018,
+     0.0001627311056244254,
+     0.00017809395304354387,
+     0.00015755394423158233,
+     0.00017300421510480315,
+     0.00015997332321989144,
+     0.0001630498074358985,
+     0.00016553490808013068
+    ],
+    "median": 0.00016289045653016193,
+    "fails": [],
+    "n_params_model": 806,
+    "n_fail": 0,
+    "median3": 0.0001584830943825818
+   },
+   {
+    "idx": [
+     3,
+     2,
+     0
+    ],
+    "size": "64",
+    "lr": 0.003,
+    "item": "1",
+    "cond": "pi_osc_input_interp-quadratic_n_ops-64_lr3e-03",
+    "current": false,
+    "vals": [
+     0.0001564552902456231,
+     0.00016095930860182282,
+     0.00019700703912223883,
+     0.00016064212827224443,
+     0.00017918748850817584,
+     0.00015963540503846846,
+     0.00017178756748007678,
+     0.00016015979223024521,
+     0.00016284599269014108,
+     0.00016559539004173563
+    ],
+    "median": 0.00016190265064598195,
+    "fails": [],
+    "n_params_model": 806,
+    "n_fail": 0,
+    "median3": 0.00016095930860182282
+   },
+   {
+    "idx": [
+     2,
+     2,
+     1
+    ],
+    "size": "32",
+    "lr": 0.003,
+    "item": "2",
+    "cond": "pi_osc_input_interp-quadratic_n_ops-32_n_path-2_lr3e-03",
+    "current": false,
+    "vals": [
+     0.00016105410558074935,
+     0.00016201681577912116,
+     0.00017791374753506684,
+     0.0001609591179033127,
+     0.00017468822377781352,
+     0.0001629340783292763,
+     0.00016542185888719342,
+     0.0001788816479032513,
+     0.00016743353423887515,
+     0.0001677464181672578
+    ],
+    "median": 0.00016642769656303427,
+    "fails": [],
+    "n_params_model": 742,
+    "n_fail": 0,
+    "median3": 0.00016201681577912116
+   },
+   {
+    "idx": [
+     2,
+     2,
+     0
+    ],
+    "size": "32",
+    "lr": 0.003,
+    "item": "1",
+    "cond": "pi_osc_input_interp-quadratic_n_ops-32_lr3e-03",
+    "current": false,
+    "vals": [
+     0.00016109411924276505,
+     0.00016213397845729253,
+     0.00017818503938836624,
+     0.00016040108334768253,
+     0.0001712276971880493,
+     0.00015945547714796193,
+     0.000166105510521324,
+     0.00015667704181940607,
+     0.00016730488247306718,
+     0.00016714373523859228
+    ],
+    "median": 0.00016411974448930826,
+    "fails": [],
+    "n_params_model": 742,
+    "n_fail": 0,
+    "median3": 0.00016213397845729253
+   },
+   {
+    "idx": [
+     3,
+     0,
+     0
+    ],
+    "size": "64",
+    "lr": 0.0003,
+    "item": "1",
+    "cond": "pi_osc_input_interp-quadratic_n_ops-64_lr3e-04",
+    "current": false,
+    "vals": [
+     0.00015993099789040453,
+     0.00016370666080145864,
+     0.00021797729326925562,
+     0.00017862575878074176,
+     0.00016189026212592154,
+     0.0001619714291173612,
+     0.00018278051082966094,
+     0.00016406900585551318,
+     0.00016184661024202214,
+     0.00017119773625907543
+    ],
+    "median": 0.0001638878333284859,
+    "fails": [],
+    "n_params_model": 806,
+    "n_fail": 0,
+    "median3": 0.00016370666080145864
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s0",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s1",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s2",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s3",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s4",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s5",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s6",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s7",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s8",
+   "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s9"
+  ],
+  "stats": {
+   "n": 10,
+   "n_ok": 10,
+   "dirs_head": [
+    "runs_e67/boucwen_mem_v1/pi_osc_input_interp-quadratic_n_ops-64_lr3e-03_E67cont/s0"
+   ],
+   "best_val_rmse_med": 0.00016805535882212473,
+   "test_amp50_rmse_med": 0.0003468196542510218,
+   "test_amp70_rmse_med": 0.000550495148231467,
+   "test_arrow_extrap_rmse_med": 0.0004700000414317359,
+   "test_arrow_noextrap_part_rmse_med": 0.0001712536301851048,
+   "test_arrow_rmse_med": 0.00035139705432743685,
+   "test_interp_rmse_med": 0.0001912086603410633,
+   "test_lowfreq_rmse_med": 0.000151112093386909,
+   "test_step_rmse_med": 0.001576427844099129,
+   "test_stop_rmse_med": 0.00014989403305448485
+  }
+ }
+}

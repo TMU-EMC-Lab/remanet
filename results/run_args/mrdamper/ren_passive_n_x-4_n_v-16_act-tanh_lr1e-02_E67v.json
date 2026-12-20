@@ -1,0 +1,31 @@
+{
+ "run": "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s0",
+ "args": {
+  "data": "mrdamper",
+  "model": "ren_passive",
+  "model_kw": "{\"n_x\":4,\"n_v\":16,\"act\":\"tanh\"}",
+  "seed": 0,
+  "n_fit": 1600,
+  "fit_start": 50,
+  "T": 200,
+  "batch": 16,
+  "iters": 3000,
+  "lr": 0.01,
+  "refresh": 25,
+  "eval_every": 50,
+  "rounds": 20,
+  "max_iter": 20,
+  "vel_center": "mean",
+  "tag": "_lr1e-02_E67v",
+  "out_root": "runs_e67",
+  "wd": 0.0,
+  "compile": false,
+  "force": false,
+  "resume": false,
+  "select": "val",
+  "resume_from": null,
+  "resume_log": null,
+  "sign": -1.0
+ },
+ "n_params": 637
+}

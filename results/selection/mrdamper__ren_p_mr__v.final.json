@@ -1,0 +1,264 @@
+{
+ "chosen": {
+  "idx": [
+   1,
+   2,
+   1
+  ],
+  "size": "(4, 16)",
+  "lr": 0.01,
+  "item": "tanh",
+  "cond": "ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02",
+  "current": false,
+  "vals": [
+   4.577239778494601,
+   5.494405296858425,
+   4.625113127789286,
+   5.100531442881857,
+   4.584873494960429,
+   4.773998621692461,
+   4.640373723964574,
+   5.204582247083239,
+   4.83612978553355,
+   4.740952969732653
+  ],
+  "median": 4.757475795712557,
+  "fails": [],
+  "n_params_model": 637,
+  "n_fail": 0,
+  "median3": 4.625113127789286
+ },
+ "chosen_stage1": {
+  "idx": [
+   1,
+   2,
+   1
+  ],
+  "size": "(4, 16)",
+  "lr": 0.01,
+  "item": "tanh",
+  "cond": "ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02",
+  "current": false,
+  "vals": [
+   4.577239778494601,
+   5.494405296858425,
+   4.625113127789286
+  ],
+  "median": 4.625113127789286,
+  "fails": [],
+  "n_params_model": 637
+ },
+ "ext_idx": [
+  [
+   1,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     1,
+     2,
+     1
+    ],
+    "size": "(4, 16)",
+    "lr": 0.01,
+    "item": "tanh",
+    "cond": "ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02",
+    "current": false,
+    "vals": [
+     4.577239778494601,
+     5.494405296858425,
+     4.625113127789286,
+     5.100531442881857,
+     4.584873494960429,
+     4.773998621692461,
+     4.640373723964574,
+     5.204582247083239,
+     4.83612978553355,
+     4.740952969732653
+    ],
+    "median": 4.757475795712557,
+    "fails": [],
+    "n_params_model": 637,
+    "n_fail": 0,
+    "median3": 4.625113127789286
+   },
+   {
+    "idx": [
+     1,
+     1,
+     1
+    ],
+    "size": "(4, 16)",
+    "lr": 0.003,
+    "item": "tanh",
+    "cond": "ren_passive_n_x-4_n_v-16_act-tanh_lr3e-03",
+    "current": false,
+    "vals": [
+     4.504018022890984,
+     4.641880692195955,
+     5.116052462107551,
+     4.879311358120672,
+     5.3786214220133335,
+     5.1130998103811915,
+     5.423166520172148,
+     4.77170953230229,
+     4.765181528964033,
+     4.627994626068534
+    ],
+    "median": 4.825510445211481,
+    "fails": [],
+    "n_params_model": 637,
+    "n_fail": 0,
+    "median3": 4.641880692195955
+   },
+   {
+    "idx": [
+     2,
+     2,
+     1
+    ],
+    "size": "(8, 32)",
+    "lr": 0.01,
+    "item": "tanh",
+    "cond": "ren_passive_n_x-8_n_v-32_act-tanh_lr1e-02",
+    "current": false,
+    "vals": [
+     4.715003961182217,
+     4.7166771816752115,
+     4.831741992194033,
+     5.118910307250487,
+     4.913071355973723,
+     5.3839552228935466,
+     5.316077454636494,
+     5.340968002533635,
+     5.316706297710468,
+     4.903980349975109
+    ],
+    "median": 5.015990831612105,
+    "fails": [],
+    "n_params_model": 2453,
+    "n_fail": 0,
+    "median3": 4.7166771816752115
+   },
+   {
+    "idx": [
+     1,
+     3,
+     1
+    ],
+    "size": "(4, 16)",
+    "lr": 0.03,
+    "item": "tanh",
+    "cond": "ren_passive_n_x-4_n_v-16_act-tanh_lr3e-02",
+    "current": false,
+    "vals": [
+     5.3572725401814125,
+     4.8418414908659555,
+     5.282261540044759,
+     4.911220837087065,
+     4.820051673129214,
+     4.9181375022947815,
+     4.768218840836087,
+     5.048074778741592,
+     4.946400137886428,
+     4.644491555420494
+    ],
+    "median": 4.914679169690923,
+    "fails": [],
+    "n_params_model": 637,
+    "n_fail": 0,
+    "median3": 5.282261540044759
+   },
+   {
+    "idx": [
+     1,
+     0,
+     1
+    ],
+    "size": "(4, 16)",
+    "lr": 0.001,
+    "item": "tanh",
+    "cond": "ren_passive_n_x-4_n_v-16_act-tanh_lr1e-03",
+    "current": false,
+    "vals": [
+     4.89929384095369,
+     5.319588470086021,
+     5.435479976216721,
+     4.948951859216678,
+     5.333856414049746,
+     4.736132912934016,
+     5.489019531819173,
+     5.02588065581588,
+     4.823178995628571,
+     4.885709144317536
+    ],
+    "median": 4.987416257516279,
+    "fails": [],
+    "n_params_model": 637,
+    "n_fail": 0,
+    "median3": 5.319588470086021
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s0",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s1",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s2",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s3",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s4",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s5",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s6",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s7",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s8",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s9",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s10",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s11",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s12",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s13",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s14",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s15",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s16",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s17",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s18",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s19",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s20",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s21",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s22",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s23",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s24",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s25",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s26",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s27",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s28",
+   "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v/s0"
+   ],
+   "test_rmse_med": 4.863942822938591,
+   "last_test_rmse_med": 4.895350173101987,
+   "val_rmse_med": 3.993817693734498
+  }
+ }
+}

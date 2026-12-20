@@ -1,0 +1,251 @@
+{
+ "chosen": {
+  "idx": [
+   3,
+   1,
+   0
+  ],
+  "size": "(6, 32)",
+  "lr": 0.001,
+  "item": "0.3",
+  "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03",
+  "current": false,
+  "vals": [
+   1.1641985115016553e-05,
+   1.1405400940893689e-05,
+   1.6837782916985262e-05,
+   1.659803978719315e-05,
+   1.4902233378615782e-05,
+   1.2089618773376208e-05,
+   1.13250038313721e-05,
+   1.2165597005818114e-05,
+   1.1664036489734039e-05,
+   1.1311628042651684e-05
+  ],
+  "median": 1.1876827631555123e-05,
+  "fails": [],
+  "n_params_model": 9047,
+  "n_fail": 0,
+  "median3": 1.1641985115016553e-05
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   1,
+   0
+  ],
+  "size": "(6, 32)",
+  "lr": 0.001,
+  "item": "0.3",
+  "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03",
+  "current": false,
+  "vals": [
+   1.1641985115016553e-05,
+   1.1405400940893689e-05,
+   1.6837782916985262e-05
+  ],
+  "median": 1.1641985115016553e-05,
+  "fails": [],
+  "n_params_model": 9047
+ },
+ "ext_idx": [
+  [
+   4,
+   1,
+   0
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     1,
+     0
+    ],
+    "size": "(6, 32)",
+    "lr": 0.001,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03",
+    "current": false,
+    "vals": [
+     1.1641985115016553e-05,
+     1.1405400940893689e-05,
+     1.6837782916985262e-05,
+     1.659803978719315e-05,
+     1.4902233378615782e-05,
+     1.2089618773376208e-05,
+     1.13250038313721e-05,
+     1.2165597005818114e-05,
+     1.1664036489734039e-05,
+     1.1311628042651684e-05
+    ],
+    "median": 1.1876827631555123e-05,
+    "fails": [],
+    "n_params_model": 9047,
+    "n_fail": 0,
+    "median3": 1.1641985115016553e-05
+   },
+   {
+    "idx": [
+     1,
+     2,
+     1
+    ],
+    "size": "(3, 16)",
+    "lr": 0.003,
+    "item": "1.0",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-3_width-16_dt-1.0_lr3e-03",
+    "current": false,
+    "vals": [
+     1.3476250036639725e-05,
+     1.1858309181357544e-05,
+     1.1447838231516356e-05,
+     1.3094672252452678e-05,
+     1.2361233667585658e-05,
+     1.1701186110980587e-05,
+     1.2746417482058077e-05,
+     1.2750992662895391e-05,
+     1.3435141570082442e-05,
+     1.3357373686762626e-05
+    ],
+    "median": 1.2748705072476734e-05,
+    "fails": [],
+    "n_params_model": 2075,
+    "n_fail": 0,
+    "median3": 1.1858309181357544e-05
+   },
+   {
+    "idx": [
+     1,
+     2,
+     0
+    ],
+    "size": "(3, 16)",
+    "lr": 0.003,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-3_width-16_dt-0.3_lr3e-03",
+    "current": false,
+    "vals": [
+     1.210167630928613e-05,
+     1.1835558453930764e-05,
+     1.205946775143026e-05,
+     1.2042277779071601e-05,
+     1.1637898036821276e-05,
+     1.1393525040875242e-05,
+     1.230554167221591e-05,
+     1.1551233521701925e-05,
+     1.2319405064947013e-05,
+     1.3273699077678813e-05
+    ],
+    "median": 1.205087276525093e-05,
+    "fails": [],
+    "n_params_model": 2075,
+    "n_fail": 0,
+    "median3": 1.205946775143026e-05
+   },
+   {
+    "idx": [
+     2,
+     2,
+     0
+    ],
+    "size": "(4, 24)",
+    "lr": 0.003,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-4_width-24_dt-0.3_lr3e-03",
+    "current": false,
+    "vals": [
+     1.5929486119339084e-05,
+     1.2413139708128207e-05,
+     1.2329375422030523e-05,
+     1.3235012361175825e-05,
+     1.1378011833895627e-05,
+     1.0700717558769711e-05,
+     1.4205389143600092e-05,
+     1.1548557005014434e-05,
+     1.1438104005836329e-05,
+     1.3187066788706077e-05
+    ],
+    "median": 1.2371257565079366e-05,
+    "fails": [],
+    "n_params_model": 4555,
+    "n_fail": 0,
+    "median3": 1.2413139708128207e-05
+   },
+   {
+    "idx": [
+     2,
+     1,
+     0
+    ],
+    "size": "(4, 24)",
+    "lr": 0.001,
+    "item": "0.3",
+    "cond": "phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-4_width-24_dt-0.3_lr1e-03",
+    "current": false,
+    "vals": [
+     1.258984082548134e-05,
+     1.4470660541766277e-05,
+     1.1384661434137414e-05,
+     1.2899788800542845e-05,
+     1.1470518171275465e-05,
+     1.2766301748860568e-05,
+     1.7687957894881652e-05,
+     1.167033978220092e-05,
+     1.2424893783288388e-05,
+     1.4748840330374104e-05
+    ],
+    "median": 1.2678071287170953e-05,
+    "fails": [],
+    "n_params_model": 4555,
+    "n_fail": 0,
+    "median3": 1.258984082548134e-05
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s0",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s1",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s2",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s3",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s4",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s5",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s6",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s7",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s8",
+   "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s9"
+  ],
+  "stats": {
+   "n": 10,
+   "n_ok": 10,
+   "dirs_head": [
+    "runs_e67/boucwen_mem_v1/phnn_dg_input_interp-linear_dg_iters-5_energy_fix-True_n_x-6_width-32_dt-0.3_lr1e-03_E67cont/s0"
+   ],
+   "best_val_rmse_med": 1.2701771291101522e-05,
+   "test_amp50_rmse_med": 5.727622741808969e-05,
+   "test_amp70_rmse_med": 0.000314692945200166,
+   "test_arrow_extrap_rmse_med": 0.00027080305147701277,
+   "test_arrow_noextrap_part_rmse_med": 1.652190936878411e-05,
+   "test_arrow_rmse_med": 0.00019017646897699197,
+   "test_interp_rmse_med": 1.3084654131491698e-05,
+   "test_lowfreq_rmse_med": 0.000510257634184398,
+   "test_step_rmse_med": 0.0008970270020625657,
+   "test_stop_rmse_med": 0.00010666719125193832
+  }
+ }
+}

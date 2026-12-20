@@ -1,0 +1,31 @@
+{
+ "run": "runs_e67/mrdamper/preisach_port_n_levels-16_vmean_lr3e-03_E67v/s0",
+ "args": {
+  "data": "mrdamper",
+  "model": "preisach_port",
+  "model_kw": "{\"n_levels\":16}",
+  "seed": 0,
+  "n_fit": 1600,
+  "fit_start": 50,
+  "T": 200,
+  "batch": 16,
+  "iters": 3000,
+  "lr": 0.003,
+  "refresh": 25,
+  "eval_every": 50,
+  "rounds": 20,
+  "max_iter": 20,
+  "vel_center": "mean",
+  "tag": "_vmean_lr3e-03_E67v",
+  "out_root": "runs_e67",
+  "wd": 0.0,
+  "compile": false,
+  "force": false,
+  "resume": false,
+  "select": "val",
+  "resume_from": null,
+  "resume_log": null,
+  "sign": -1.0
+ },
+ "n_params": 479
+}

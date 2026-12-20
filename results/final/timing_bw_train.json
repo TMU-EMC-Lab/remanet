@@ -1,0 +1,66 @@
+{
+ "infer_us": {
+  "prop_none": {
+   "eager": 19177.130768184725,
+   "compile": 411.36390331075745
+  },
+  "prop_path": {
+   "eager": 19815.208312138566,
+   "compile": 457.39339765304976
+  },
+  "subnet": {
+   "eager": 140.21440642864036,
+   "compile": 91.46392937964265
+  },
+  "floor": {
+   "eager": 13.326350995157554,
+   "compile": 24.014487479462332
+  }
+ },
+ "call_us": 24.014487479462332,
+ "relax_none_us": 411.36390331075745,
+ "relax_path_us": 457.39339765304976,
+ "relax_increase": 0.11189483076136653,
+ "train_s_per_iter": {
+  "prop_trainpy": 1.0935611659660935,
+  "prop_sample": 1.473410322982818,
+  "prop_eager": 8.667577653191984,
+  "subnet_module_256x50": 0.06485674809664488,
+  "subnet_eager_256x50": 0.07743123611435294,
+  "subnet_whole_256x50": 0.05479946034029126,
+  "subnet_module_128x100": 0.0812015832401812,
+  "subnet_eager_128x100": 0.09499733289703727
+ },
+ "ratio_prop_sample_over_subnet": {
+  "subnet_module_256x50": 22.7179185855456,
+  "subnet_eager_256x50": 19.028629748423985,
+  "subnet_whole_256x50": 26.88731447049478,
+  "subnet_module_128x100": 18.145093533764083,
+  "subnet_eager_128x100": 15.51001778733906
+ },
+ "ratio_prop_trainpy_over_subnet": {
+  "subnet_module_256x50": 16.861177873681658,
+  "subnet_eager_256x50": 14.12299765369995,
+  "subnet_whole_256x50": 19.955692249072268,
+  "subnet_module_128x100": 13.467239459254332,
+  "subnet_eager_128x100": 11.511493350569625
+ },
+ "run_prop": "runs_e67/boucwen_v1_1p/phhyst_n_path-2_dg_iters-2_energy_fix-True_sym-True_input_interp-quadratic_relax-path_g_max-10_switch-sq_switch_eps-0.01_n_hyst-1_width-8_lr3e-03_E67cont/s0",
+ "run_subnet": "runs/boucwen_v1_1p/subnet_deepsi_default_150k/s0",
+ "prop_shape": {
+  "batch": 128,
+  "T": 100,
+  "n_lag": 50,
+  "sample_steps": 12800
+ },
+ "manuscript_18x": {
+  "prop": "prop_sample",
+  "subnet": "subnet_module_128x100",
+  "ratio": 18.145093533764083
+ },
+ "manuscript_23x": {
+  "prop": "prop_sample",
+  "subnet": "subnet_module_256x50",
+  "ratio": 22.7179185855456
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "source": "serverA runs_e67/_memconn_linear/runs/phhyst…width-16_lr3e-03_E67cont_lbfgs/s*.json（記憶の系の RemaNet，サンプルでの接続，1 次の補間，12-01）",
+ "n_rows": 60,
+ "n_notconv_rows": 2,
+ "notconv": [
+  {
+   "seed": 2,
+   "k2": 3.0,
+   "m2": 3.0,
+   "A": 4.0,
+   "n_iter_not_converged": 1,
+   "iter_resid_max": 1.837488211586802e-08,
+   "residual_ratio": 0.9868789399704391,
+   "diverged": false,
+   "n_samples_struct_excess": 0
+  },
+  {
+   "seed": 7,
+   "k2": 3.0,
+   "m2": 3.0,
+   "A": 2.0,
+   "n_iter_not_converged": 1,
+   "iter_resid_max": 5.8541924474742046e-08,
+   "residual_ratio": 0.9849548024610372,
+   "diverged": false,
+   "n_samples_struct_excess": 0
+  }
+ ],
+ "residual_ratio_median_all": 0.9898,
+ "residual_ratio_median_without_notconv": 0.9912,
+ "quadratic_for_reference": {
+  "n_notconv_rows": 4,
+  "iter_resid_max": 6.415410286342293e-08,
+  "median_all": 0.9851,
+  "median_without": 0.985
+ }
+}

@@ -1,0 +1,9 @@
+# Main environment (Python 3.11). Versions of the environment that trained and evaluated most models.
+# On a CPU-only machine, install torch 2.1.2 from the CPU index instead of the CUDA 11.8 wheels.
+torch==2.1.2
+numpy==1.26.4
+scipy==1.11.4
+matplotlib==3.11.0
+# only for the dissipative-projection model of Okamoto and Kojima (oscsysid/ddm_port.py; their code is not included)
+torchdiffeq==0.2.5
+omegaconf==2.4.0

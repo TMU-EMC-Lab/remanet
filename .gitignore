@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv*/
+
+# OS
+.DS_Store
+
+# Datasets, external dependencies, training runs, and build artifacts
+data/*/
+runs/
+runs_e67/
+external/
+tmp/

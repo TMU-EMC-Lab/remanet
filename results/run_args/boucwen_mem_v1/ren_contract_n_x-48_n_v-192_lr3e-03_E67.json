@@ -1,0 +1,25 @@
+{
+ "run": "runs_e67/boucwen_mem_v1/ren_contract_n_x-48_n_v-192_lr3e-03_E67/s0",
+ "args": {
+  "data": "boucwen_mem_v1",
+  "model": "ren_contract",
+  "model_kw": "{\"n_x\":48,\"n_v\":192}",
+  "n_x": 2,
+  "n_lag": 50,
+  "T": 100,
+  "batch": 128,
+  "device": "cpu",
+  "lr": 0.003,
+  "epochs": 100,
+  "iters_per_epoch": 100,
+  "seed": 0,
+  "out": "runs_e67/boucwen_mem_v1/ren_contract_n_x-48_n_v-192_lr3e-03_E67/s0",
+  "tag": "",
+  "force": false,
+  "double": true,
+  "compile": false,
+  "chunks": 1,
+  "wd": 0.0,
+  "init": null
+ }
+}

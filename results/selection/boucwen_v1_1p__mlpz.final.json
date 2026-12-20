@@ -1,0 +1,251 @@
+{
+ "chosen": {
+  "idx": [
+   3,
+   2,
+   1
+  ],
+  "size": "64",
+  "lr": 0.003,
+  "item": "2",
+  "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03",
+  "current": false,
+  "vals": [
+   9.014728864611536e-06,
+   9.189655069590102e-06,
+   8.817643593869617e-06,
+   9.03879480253839e-06,
+   1.0902204704502366e-05,
+   9.337749437578142e-06,
+   1.102759925391248e-05,
+   9.232712326234065e-06,
+   9.256398458151188e-06,
+   9.378265287807005e-06
+  ],
+  "median": 9.244555392192626e-06,
+  "fails": [],
+  "n_params_model": 13257,
+  "n_fail": 0,
+  "median3": 9.014728864611536e-06
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   2,
+   1
+  ],
+  "size": "64",
+  "lr": 0.003,
+  "item": "2",
+  "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03",
+  "current": false,
+  "vals": [
+   9.014728864611536e-06,
+   9.189655069590102e-06,
+   8.817643593869617e-06
+  ],
+  "median": 9.014728864611536e-06,
+  "fails": [],
+  "n_params_model": 13257
+ },
+ "ext_idx": [
+  [
+   4,
+   2,
+   1
+  ],
+  [
+   3,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     2,
+     1
+    ],
+    "size": "64",
+    "lr": 0.003,
+    "item": "2",
+    "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03",
+    "current": false,
+    "vals": [
+     9.014728864611536e-06,
+     9.189655069590102e-06,
+     8.817643593869617e-06,
+     9.03879480253839e-06,
+     1.0902204704502366e-05,
+     9.337749437578142e-06,
+     1.102759925391248e-05,
+     9.232712326234065e-06,
+     9.256398458151188e-06,
+     9.378265287807005e-06
+    ],
+    "median": 9.244555392192626e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.014728864611536e-06
+   },
+   {
+    "idx": [
+     3,
+     2,
+     0
+    ],
+    "size": "64",
+    "lr": 0.003,
+    "item": "1",
+    "cond": "phhyst_mlpz_n_path-1_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03",
+    "current": false,
+    "vals": [
+     9.113832504218798e-06,
+     9.127729709306567e-06,
+     8.868690513788947e-06,
+     8.939883468455186e-06,
+     1.0557479051997524e-05,
+     9.540349907544498e-06,
+     9.932122695009337e-06,
+     9.285584515310428e-06,
+     9.293667863578227e-06,
+     9.304889542003758e-06
+    ],
+    "median": 9.289626189444327e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.113832504218798e-06
+   },
+   {
+    "idx": [
+     4,
+     2,
+     1
+    ],
+    "size": "128",
+    "lr": 0.003,
+    "item": "2",
+    "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-128_lr3e-03",
+    "current": false,
+    "vals": [
+     1.01696415235762e-05,
+     8.996117068725362e-06,
+     9.264756306603443e-06,
+     9.768288536467948e-06,
+     9.527476243748419e-06,
+     8.945361759785526e-05,
+     9.47401009501942e-06,
+     9.582482168148443e-06,
+     1.022512688931075e-05,
+     0.00011785317303777923
+    ],
+    "median": 9.675385352308195e-06,
+    "fails": [],
+    "n_params_model": 51081,
+    "n_fail": 0,
+    "median3": 9.264756306603443e-06
+   },
+   {
+    "idx": [
+     3,
+     1,
+     0
+    ],
+    "size": "64",
+    "lr": 0.001,
+    "item": "1",
+    "cond": "phhyst_mlpz_n_path-1_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03",
+    "current": false,
+    "vals": [
+     9.380798920630023e-06,
+     9.39891420883643e-06,
+     8.803324507960654e-06,
+     1.0792391196040218e-05,
+     9.562455491924517e-06,
+     1.0390390706913924e-05,
+     1.0134810643249442e-05,
+     1.1000394718525714e-05,
+     9.362768340949498e-06,
+     9.295538624205008e-06
+    ],
+    "median": 9.480684850380474e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.380798920630023e-06
+   },
+   {
+    "idx": [
+     3,
+     1,
+     1
+    ],
+    "size": "64",
+    "lr": 0.001,
+    "item": "2",
+    "cond": "phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr1e-03",
+    "current": false,
+    "vals": [
+     9.433641560565835e-06,
+     9.462776245968156e-06,
+     8.784543026953704e-06,
+     1.094025375947118e-05,
+     9.522948232171542e-06,
+     1.0530099699246623e-05,
+     1.0379988252513401e-05,
+     1.0927881799127441e-05,
+     9.36107722280307e-06,
+     9.293997211086433e-06
+    ],
+    "median": 9.49286223906985e-06,
+    "fails": [],
+    "n_params_model": 13257,
+    "n_fail": 0,
+    "median3": 9.433641560565835e-06
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s0",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s1",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s2",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s3",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s4",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s5",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s6",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s7",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s8",
+   "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s9"
+  ],
+  "stats": {
+   "n": 10,
+   "n_ok": 10,
+   "dirs_head": [
+    "runs_e67/boucwen_v1_1p/phhyst_mlpz_n_path-2_conservative-verlet_sym-True_input_interp-quadratic_width-64_lr3e-03_E67cont/s0"
+   ],
+   "best_val_rmse_med": 9.284372061335579e-06,
+   "test_interp_rmse_med": 5.707514505158697e-06,
+   "test_sinesweep_rmse_med": 4.6232958191465575e-06,
+   "lit_multisine_rmse_med": 5.6014336077985665e-06,
+   "lit_sinesweep_rmse_med": 4.591484682473112e-06
+  }
+ }
+}

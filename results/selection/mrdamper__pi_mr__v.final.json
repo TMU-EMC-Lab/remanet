@@ -1,0 +1,315 @@
+{
+ "chosen": {
+  "idx": [
+   3,
+   1,
+   1
+  ],
+  "size": "64",
+  "lr": 0.003,
+  "item": "物理の 0",
+  "cond": "pi_port_n_ops-64_vzero_lr3e-03",
+  "current": false,
+  "vals": [
+   8.045225276563547,
+   11.044443508323178,
+   8.218624175093215,
+   7.954120693797375,
+   8.054774068334114,
+   8.044034162313189,
+   8.246278263709389,
+   8.246740771743747,
+   8.006438269146756,
+   8.002242547484542
+  ],
+  "median": 8.04999967244883,
+  "fails": [],
+  "n_params_model": 469,
+  "n_fail": 0,
+  "median3": 8.218624175093215
+ },
+ "chosen_stage1": {
+  "idx": [
+   2,
+   2,
+   1
+  ],
+  "size": "32",
+  "lr": 0.01,
+  "item": "物理の 0",
+  "cond": "pi_port_n_ops-32_vzero_lr1e-02",
+  "current": false,
+  "vals": [
+   8.11514446460182,
+   8.083995373563697,
+   8.633473911483563
+  ],
+  "median": 8.11514446460182,
+  "fails": [],
+  "n_params_model": 405
+ },
+ "ext_idx": [
+  [
+   2,
+   3,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     2,
+     2,
+     1
+    ],
+    "size": "32",
+    "lr": 0.01,
+    "item": "物理の 0",
+    "cond": "pi_port_n_ops-32_vzero_lr1e-02",
+    "current": false,
+    "vals": [
+     8.11514446460182,
+     8.083995373563697,
+     8.633473911483563,
+     8.041171743719488,
+     8.252982871430381,
+     8.239281616814932,
+     8.266337172150006,
+     8.252040047383977,
+     8.343925767117495,
+     8.097997858716742
+    ],
+    "median": 8.245660832099453,
+    "fails": [],
+    "n_params_model": 405,
+    "n_fail": 0,
+    "median3": 8.11514446460182
+   },
+   {
+    "idx": [
+     3,
+     2,
+     1
+    ],
+    "size": "64",
+    "lr": 0.01,
+    "item": "物理の 0",
+    "cond": "pi_port_n_ops-64_vzero_lr1e-02",
+    "current": false,
+    "vals": [
+     8.157402328286892,
+     8.162918043769414,
+     8.00575798695001,
+     8.095688259498468,
+     8.126006567081156,
+     8.26040620257085,
+     8.393699347305647,
+     8.180251881012719,
+     8.21378313394643,
+     7.961471330057828
+    ],
+    "median": 8.160160186028154,
+    "fails": [],
+    "n_params_model": 469,
+    "n_fail": 0,
+    "median3": 8.157402328286892
+   },
+   {
+    "idx": [
+     3,
+     1,
+     1
+    ],
+    "size": "64",
+    "lr": 0.003,
+    "item": "物理の 0",
+    "cond": "pi_port_n_ops-64_vzero_lr3e-03",
+    "current": false,
+    "vals": [
+     8.045225276563547,
+     11.044443508323178,
+     8.218624175093215,
+     7.954120693797375,
+     8.054774068334114,
+     8.044034162313189,
+     8.246278263709389,
+     8.246740771743747,
+     8.006438269146756,
+     8.002242547484542
+    ],
+    "median": 8.04999967244883,
+    "fails": [],
+    "n_params_model": 469,
+    "n_fail": 0,
+    "median3": 8.218624175093215
+   },
+   {
+    "idx": [
+     2,
+     3,
+     1
+    ],
+    "size": "32",
+    "lr": 0.03,
+    "item": "物理の 0",
+    "cond": "pi_port_n_ops-32_vzero_lr3e-02",
+    "current": false,
+    "vals": [
+     8.279391838818288,
+     8.226402107654515,
+     8.417392030561725,
+     8.310853521425953,
+     8.195605801065598,
+     8.326719736536026,
+     8.125440872506257,
+     8.235918939732358,
+     8.678623865899116,
+     8.056279605891522
+    ],
+    "median": 8.257655389275323,
+    "fails": [],
+    "n_params_model": 405,
+    "n_fail": 0,
+    "median3": 8.279391838818288
+   },
+   {
+    "idx": [
+     0,
+     2,
+     1
+    ],
+    "size": "8",
+    "lr": 0.01,
+    "item": "物理の 0",
+    "cond": "pi_port_n_ops-8_vzero_lr1e-02",
+    "current": false,
+    "vals": [
+     8.341024548774357,
+     8.272608242898107,
+     8.492643741443898,
+     8.021181346704191,
+     8.175499711787273,
+     8.394980282401953,
+     8.096773603529078,
+     8.367277508597759,
+     8.353806983534305,
+     8.37501012564219
+    ],
+    "median": 8.347415766154331,
+    "fails": [],
+    "n_params_model": 357,
+    "n_fail": 0,
+    "median3": 8.341024548774357
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s0",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s1",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s2",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s3",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s4",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s5",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s6",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s7",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s8",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s9",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s10",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s11",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s12",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s13",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s14",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s15",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s16",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s17",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s18",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s19",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s20",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s21",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s22",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s23",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s24",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s25",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s26",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s27",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s28",
+   "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/pi_port_n_ops-64_vzero_lr3e-03_E67v/s0"
+   ],
+   "test_rmse_med": 8.254724835756438,
+   "last_test_rmse_med": 8.855986745057724,
+   "val_rmse_med": 6.716591286490273
+  }
+ },
+ "report_pre": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s0",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s1",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s2",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s3",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s4",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s5",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s6",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s7",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s8",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s9",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s10",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s11",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s12",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s13",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s14",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s15",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s16",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s17",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s18",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s19",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s20",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s21",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s22",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s23",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s24",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s25",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s26",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s27",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s28",
+   "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/pi_port_n_ops-32_vzero_lr1e-02_E67v/s0"
+   ],
+   "test_rmse_med": 8.206114976231987,
+   "last_test_rmse_med": 8.88765468818392,
+   "val_rmse_med": 6.597376136875056
+  },
+  "idx": [
+   2,
+   2,
+   1
+  ],
+  "cond": "pi_port_n_ops-32_vzero_lr1e-02"
+ }
+}

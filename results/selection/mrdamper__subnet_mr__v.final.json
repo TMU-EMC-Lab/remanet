@@ -1,0 +1,315 @@
+{
+ "chosen": {
+  "idx": [
+   2,
+   1,
+   1
+  ],
+  "size": "(10, 64)",
+  "lr": 0.001,
+  "item": "50",
+  "cond": "subnet_deepsi_nx10_h64_na50_lr1e-03",
+  "current": false,
+  "vals": [
+   5.842063389202061,
+   4.6132227138228235,
+   4.4155035272193235,
+   4.688954246330164,
+   4.296627086139981,
+   5.185039368807487,
+   6.457138818031076,
+   4.556055678876253,
+   4.810111094740017,
+   4.394200630192405
+  ],
+  "median": 4.651088480076494,
+  "fails": [],
+  "n_params_model": 10638,
+  "n_fail": 0,
+  "median3": 4.6132227138228235
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   1,
+   1
+  ],
+  "size": "(16, 128)",
+  "lr": 0.001,
+  "item": "50",
+  "cond": "subnet_deepsi_nx16_h128_na50_lr1e-03",
+  "current": false,
+  "vals": [
+   4.348877870228908,
+   5.267695491255007,
+   4.332834866467972
+  ],
+  "median": 4.348877870228908,
+  "fails": [],
+  "n_params_model": 40002
+ },
+ "ext_idx": [
+  [
+   4,
+   1,
+   1
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     1,
+     1
+    ],
+    "size": "(16, 128)",
+    "lr": 0.001,
+    "item": "50",
+    "cond": "subnet_deepsi_nx16_h128_na50_lr1e-03",
+    "current": false,
+    "vals": [
+     4.348877870228908,
+     5.267695491255007,
+     4.332834866467972,
+     5.015927637026486,
+     4.74014846951642,
+     4.4441220368810725,
+     5.0068012482389515,
+     5.095284283261212,
+     4.778991359460397,
+     5.353903711214308
+    ],
+    "median": 4.892896303849675,
+    "fails": [],
+    "n_params_model": 40002,
+    "n_fail": 0,
+    "median3": 4.348877870228908
+   },
+   {
+    "idx": [
+     2,
+     1,
+     0
+    ],
+    "size": "(10, 64)",
+    "lr": 0.001,
+    "item": "20",
+    "cond": "subnet_deepsi_nx10_h64_na20_lr1e-03",
+    "current": true,
+    "vals": [
+     5.185258517032897,
+     4.5226360415373925,
+     4.261373683495631,
+     4.892077148995849,
+     4.459365934958614,
+     5.438195607882852,
+     6.127925907607354,
+     4.899518392847515,
+     4.657851408512396,
+     4.789510626021355
+    ],
+    "median": 4.840793887508601,
+    "fails": [],
+    "n_params_model": 10638,
+    "n_fail": 0,
+    "median3": 4.5226360415373925
+   },
+   {
+    "idx": [
+     2,
+     1,
+     1
+    ],
+    "size": "(10, 64)",
+    "lr": 0.001,
+    "item": "50",
+    "cond": "subnet_deepsi_nx10_h64_na50_lr1e-03",
+    "current": false,
+    "vals": [
+     5.842063389202061,
+     4.6132227138228235,
+     4.4155035272193235,
+     4.688954246330164,
+     4.296627086139981,
+     5.185039368807487,
+     6.457138818031076,
+     4.556055678876253,
+     4.810111094740017,
+     4.394200630192405
+    ],
+    "median": 4.651088480076494,
+    "fails": [],
+    "n_params_model": 10638,
+    "n_fail": 0,
+    "median3": 4.6132227138228235
+   },
+   {
+    "idx": [
+     3,
+     1,
+     0
+    ],
+    "size": "(16, 128)",
+    "lr": 0.001,
+    "item": "20",
+    "cond": "subnet_deepsi_nx16_h128_na20_lr1e-03",
+    "current": false,
+    "vals": [
+     4.728884334951692,
+     7.804639595530374,
+     4.664395516695076,
+     4.5046713525824025,
+     6.962959358792536,
+     4.51626164628868,
+     5.434263053343983,
+     4.716765350992323,
+     5.554509835188777,
+     5.294259265442525
+    ],
+    "median": 5.011571800197109,
+    "fails": [],
+    "n_params_model": 40002,
+    "n_fail": 0,
+    "median3": 4.728884334951692
+   },
+   {
+    "idx": [
+     2,
+     2,
+     0
+    ],
+    "size": "(10, 64)",
+    "lr": 0.003,
+    "item": "20",
+    "cond": "subnet_deepsi_nx10_h64_na20_lr3e-03",
+    "current": false,
+    "vals": [
+     5.211168779020759,
+     4.405257454775282,
+     4.7695756430321925,
+     4.703290333855157,
+     4.924646563229076,
+     4.865323894387981,
+     4.523314429920888,
+     5.1502355617713205,
+     5.211831272402314,
+     5.514134237693829
+    ],
+    "median": 4.894985228808528,
+    "fails": [],
+    "n_params_model": 10638,
+    "n_fail": 0,
+    "median3": 4.7695756430321925
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s0",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s1",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s2",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s3",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s4",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s5",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s6",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s7",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s8",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s9",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s10",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s11",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s12",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s13",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s14",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s15",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s16",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s17",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s18",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s19",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s20",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s21",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s22",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s23",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s24",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s25",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s26",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s27",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s28",
+   "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/subnet_deepsi_nx10_h64_na50_lr1e-03_E67v/s0"
+   ],
+   "test_rmse_med": 4.932885972412886,
+   "last_test_rmse_med": 4.860707931083128,
+   "val_rmse_med": 4.006453096554283
+  }
+ },
+ "report_pre": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s0",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s1",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s2",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s3",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s4",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s5",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s6",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s7",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s8",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s9",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s10",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s11",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s12",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s13",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s14",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s15",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s16",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s17",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s18",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s19",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s20",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s21",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s22",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s23",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s24",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s25",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s26",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s27",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s28",
+   "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s29"
+  ],
+  "stats": {
+   "n": 30,
+   "n_ok": 30,
+   "dirs_head": [
+    "runs_e67/mrdamper/subnet_deepsi_nx16_h128_na50_lr1e-03_E67v/s0"
+   ],
+   "test_rmse_med": 4.819544634810827,
+   "last_test_rmse_med": 4.768906281544041,
+   "val_rmse_med": 3.7549778714141704
+  },
+  "idx": [
+   3,
+   1,
+   1
+  ],
+  "cond": "subnet_deepsi_nx16_h128_na50_lr1e-03"
+ }
+}

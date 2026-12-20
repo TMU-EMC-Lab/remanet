@@ -1,0 +1,25 @@
+{
+ "run": "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s0",
+ "args": {
+  "data": "boucwen_v1_1p",
+  "model": "ren_passive_vel",
+  "model_kw": "{\"n_x\":16,\"n_v\":64,\"act\":\"tanh\"}",
+  "n_x": 2,
+  "n_lag": 50,
+  "T": 100,
+  "batch": 128,
+  "device": "cpu",
+  "lr": 0.003,
+  "epochs": 150,
+  "iters_per_epoch": 100,
+  "seed": 0,
+  "out": "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67cont/s0",
+  "tag": "",
+  "force": false,
+  "double": true,
+  "compile": false,
+  "chunks": 1,
+  "wd": 0.0,
+  "init": "runs_e67/boucwen_v1_1p/ren_passive_vel_n_x-16_n_v-64_act-tanh_lr3e-03_E67/s0"
+ }
+}

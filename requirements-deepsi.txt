@@ -1,0 +1,6 @@
+# Environment for SUBNET (official deepSI). Python 3.11, CPU.
+deepSI==0.4.4
+torch==2.5.1
+numpy==2.2.6
+scipy==1.16.3
+nonlinear_benchmarks==0.1.2

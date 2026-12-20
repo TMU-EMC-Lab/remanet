@@ -1,0 +1,256 @@
+{
+ "chosen": {
+  "idx": [
+   3,
+   2,
+   0
+  ],
+  "size": "(6, 32)",
+  "lr": 0.003,
+  "item": "0.3",
+  "cond": "phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03",
+  "current": false,
+  "vals": [
+   1.023892334832357e-05,
+   9.85645672246545e-06,
+   1.1239448541436122e-05,
+   1.0031310169990784e-05,
+   9.87381726587803e-06,
+   9.7399079028253e-06,
+   1.113845690552619e-05,
+   9.953301516669074e-06,
+   1.0203912992777407e-05,
+   1.0082733175305531e-05
+  ],
+  "median": 1.0057021672648158e-05,
+  "fails": [],
+  "n_params_model": 9047,
+  "n_fail": 0,
+  "median3": 1.023892334832357e-05
+ },
+ "chosen_stage1": {
+  "idx": [
+   3,
+   2,
+   0
+  ],
+  "size": "(6, 32)",
+  "lr": 0.003,
+  "item": "0.3",
+  "cond": "phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03",
+  "current": false,
+  "vals": [
+   1.023892334832357e-05,
+   9.85645672246545e-06,
+   1.1239448541436122e-05
+  ],
+  "median": 1.023892334832357e-05,
+  "fails": [],
+  "n_params_model": 9047
+ },
+ "ext_idx": [
+  [
+   4,
+   2,
+   0
+  ],
+  [
+   3,
+   3,
+   0
+  ]
+ ],
+ "narrow": {
+  "rows": [
+   {
+    "idx": [
+     3,
+     2,
+     0
+    ],
+    "size": "(6, 32)",
+    "lr": 0.003,
+    "item": "0.3",
+    "cond": "phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03",
+    "current": false,
+    "vals": [
+     1.023892334832357e-05,
+     9.85645672246545e-06,
+     1.1239448541436122e-05,
+     1.0031310169990784e-05,
+     9.87381726587803e-06,
+     9.7399079028253e-06,
+     1.113845690552619e-05,
+     9.953301516669074e-06,
+     1.0203912992777407e-05,
+     1.0082733175305531e-05
+    ],
+    "median": 1.0057021672648158e-05,
+    "fails": [],
+    "n_params_model": 9047,
+    "n_fail": 0,
+    "median3": 1.023892334832357e-05
+   },
+   {
+    "idx": [
+     2,
+     2,
+     0
+    ],
+    "size": "(4, 24)",
+    "lr": 0.003,
+    "item": "0.3",
+    "cond": "phnn_input_interp-linear_n_x-4_width-24_dt-0.3_lr3e-03",
+    "current": false,
+    "vals": [
+     1.0621084649742467e-05,
+     1.0777602988754728e-05,
+     9.789384920884445e-06,
+     1.0188079159463979e-05,
+     1.0141236416801856e-05,
+     1.0275750677358532e-05,
+     1.0623459998058788e-05,
+     1.0434231205526547e-05,
+     1.0508072672366146e-05,
+     9.919717513530962e-06
+    ],
+    "median": 1.035499094144254e-05,
+    "fails": [],
+    "n_params_model": 4555,
+    "n_fail": 0,
+    "median3": 1.0621084649742467e-05
+   },
+   {
+    "idx": [
+     1,
+     2,
+     0
+    ],
+    "size": "(3, 16)",
+    "lr": 0.003,
+    "item": "0.3",
+    "cond": "phnn_input_interp-linear_n_x-3_width-16_dt-0.3_lr3e-03",
+    "current": false,
+    "vals": [
+     1.0827240484535958e-05,
+     1.0786576815875215e-05,
+     1.0271190184049468e-05,
+     1.0585586499230522e-05,
+     1.0315903550519791e-05,
+     1.0119244923658028e-05,
+     1.1030479380619318e-05,
+     1.0999990575089156e-05,
+     1.0779492489732863e-05,
+     1.1719625909727208e-05
+    ],
+    "median": 1.0783034652804038e-05,
+    "fails": [],
+    "n_params_model": 2075,
+    "n_fail": 0,
+    "median3": 1.0786576815875215e-05
+   },
+   {
+    "idx": [
+     3,
+     1,
+     0
+    ],
+    "size": "(6, 32)",
+    "lr": 0.001,
+    "item": "0.3",
+    "cond": "phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr1e-03",
+    "current": false,
+    "vals": [
+     1.148408860963736e-05,
+     1.0107911767301587e-05,
+     1.0892348112247704e-05,
+     1.1360229498534454e-05,
+     1.204335371247068e-05,
+     1.0695629305924842e-05,
+     1.1274724002670384e-05,
+     1.170583440936426e-05,
+     1.1297099396480893e-05,
+     1.109594179304517e-05
+    ],
+    "median": 1.1285911699575638e-05,
+    "fails": [],
+    "n_params_model": 9047,
+    "n_fail": 0,
+    "median3": 1.0892348112247704e-05
+   },
+   {
+    "idx": [
+     1,
+     2,
+     1
+    ],
+    "size": "(3, 16)",
+    "lr": 0.003,
+    "item": "1.0",
+    "cond": "phnn_input_interp-linear_n_x-3_width-16_dt-1.0_lr3e-03",
+    "current": false,
+    "vals": [
+     1.2316537560268861e-05,
+     1.1538202622447306e-05,
+     1.0278132760904167e-05,
+     1.153126880525798e-05,
+     1.2171623829752459e-05,
+     1.0185771435111801e-05,
+     1.1451690876690878e-05,
+     1.0431910721258604e-05,
+     1.0810465480224986e-05,
+     1.1719443234241347e-05
+    ],
+    "median": 1.1491479840974428e-05,
+    "fails": [],
+    "n_params_model": 2075,
+    "n_fail": 0,
+    "median3": 1.1538202622447306e-05
+   }
+  ],
+  "seeds": [
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109
+  ]
+ },
+ "report": {
+  "source": "E67",
+  "dirs": [
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s0",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s1",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s2",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s3",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s4",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s5",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s6",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s7",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s8",
+   "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s9"
+  ],
+  "stats": {
+   "n": 10,
+   "n_ok": 10,
+   "dirs_head": [
+    "runs_e67/boucwen_mem_v1/phnn_input_interp-linear_n_x-6_width-32_dt-0.3_lr3e-03_E67cont/s0"
+   ],
+   "best_val_rmse_med": 1.038658589564086e-05,
+   "test_amp50_rmse_med": 2.5904534430938433e-05,
+   "test_amp70_rmse_med": 0.00012055265996466357,
+   "test_arrow_extrap_rmse_med": 7.850708982161889e-05,
+   "test_arrow_noextrap_part_rmse_med": 1.1037287492647604e-05,
+   "test_arrow_rmse_med": 5.549708463687974e-05,
+   "test_interp_rmse_med": 8.027772381605158e-06,
+   "test_lowfreq_rmse_med": 0.00039197965086738335,
+   "test_step_rmse_med": 0.0007594624948059191,
+   "test_stop_rmse_med": 8.405873466871348e-05
+  }
+ }
+}

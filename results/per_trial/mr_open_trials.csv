@@ -1,0 +1,1281 @@
+model_en,model_key,selection,run_cond,seed,test_rmse_N,val_rmse_N
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,0,4.690441291866772,3.6623179994449013
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,1,4.738925569033176,3.583036863497718
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,2,4.546134188200466,4.213673797565496
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,3,4.535708311634992,4.272520402637777
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,4,4.546411732586226,4.375943288105916
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,5,4.6029665835256095,4.499873638434905
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,6,4.673734274302098,3.8345321602120306
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,7,5.774822741141805,5.020143035968901
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,8,4.601768759302507,4.420472327927019
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,9,4.701753790022826,3.6530793834685094
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,10,4.627928675806568,4.007369503139493
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,11,4.5136533477951755,3.7684655097828235
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,12,4.637873265621466,4.359722505606536
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,13,4.4815022666124245,4.4844405776257386
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,14,4.757968514549543,3.619740422856379
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,15,4.5037561081529995,3.84356716497977
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,16,4.532346572474949,3.837861773769299
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,17,4.668526212890068,3.6844823544881997
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,18,4.655720202362746,3.858126900299794
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,19,4.726563858537115,4.249918597661116
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,20,4.634204043798006,4.46019199205717
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,21,4.397549869163885,4.71064007907474
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,22,4.966292732937382,4.0987563341995665
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,23,4.572030120858492,4.174777091203704
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,24,4.491539908274456,4.311190087044156
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,25,4.714544244627045,4.4135980375340695
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,26,5.028311371489518,4.543560546320553
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,27,4.673155500752351,3.815221960792569
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,28,4.680831191530989,4.000329775748698
+RemaNet,rema_mr_sq_e001,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v,29,4.848546960232398,4.368200309787028
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,0,4.634110002948996,4.553893986204827
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,1,4.633146813465389,4.271851912628152
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,2,4.575115181475135,3.6780789044289017
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,3,5.462777706710305,5.382647268735159
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,4,4.6689975090293645,4.54274477417992
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,5,4.872180997784332,4.123684525119575
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,6,5.05327502164394,4.532275434545733
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,7,4.655546949204154,3.719229864957865
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,8,5.017472143754064,4.541820029494253
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,9,4.724919617309564,3.9431768824314903
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,10,4.3045169723851515,3.706226491835843
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,11,4.625982325687553,4.36873321760899
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,12,5.028630168210075,3.8880479705288162
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,13,4.862374865810111,4.426026354351091
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,14,4.55698728003616,4.362084975544782
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,15,4.7839954957079245,3.904879396247745
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,16,4.578891099542908,4.004529685392092
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,17,4.566558916940933,4.575414160973148
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,18,4.68401364224266,3.790851593950916
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,19,4.7131425688940976,4.092982696832103
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,20,4.791555077750408,4.227447073261434
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,21,4.982270346527213,4.445004077178908
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,22,4.775996846681565,3.964662274455457
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,23,4.7181155998329345,4.953262653262314
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,24,4.879508366179888,4.137806543525848
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,25,4.748017683068807,3.961086056331685
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,26,4.696851869549639,4.639382230675182
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,27,4.798500411965268,4.674810164415861
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,28,4.759244442541084,4.282237293134383
+RemaNet,rema_mr_sq_e001,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v,29,4.533055010007145,4.896441369090603
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,0,4.87147040801107,3.6844941333314343
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,1,5.308883613955434,4.536006821943752
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,2,5.137804039233342,4.327914561385373
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,3,4.644343350893764,3.668707211204814
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,4,4.786708451341053,3.7233139830296653
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,5,5.4092630696173565,4.516850564329164
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,6,4.792334448725879,3.7062212537875947
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,7,4.6262976242294895,3.711217729673941
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,8,5.689155579801378,4.412463397924701
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,9,4.620193096182664,3.6257579130829227
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,10,4.430678101693518,3.8523226006668683
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,11,5.250668653622433,4.517156265105801
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,12,5.1764502595783215,4.3857483618997595
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,13,5.305322406253691,4.476103716701816
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,14,4.96181468621712,3.7169415458828015
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,15,5.2264949282705,4.394579533429066
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,16,5.337558515138916,4.313427924595387
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,17,4.620202048737851,3.714691817471715
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,18,4.75324338023843,3.7776442462505995
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,19,5.385832553373891,4.428985150138078
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,20,4.8216190708027655,3.61977863247397
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,21,5.113187571304768,4.458704976161832
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,22,5.261591972985912,4.3398359539350855
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,23,5.647593588638847,4.730780698068191
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,24,5.404150070700651,4.5342446071470075
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,25,4.620420109994793,3.7028433096694866
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,26,5.138660878168718,4.484677173647205
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,27,5.628530657013379,4.397547837431082
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,28,4.730301923150004,3.672391048858756
+Passive REN,ren_p_mr,val,ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v,29,4.764096245648878,3.665151304787904
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,0,5.359941230051184,4.7086578556261784
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,1,4.978706165022403,4.038195852634335
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,2,4.902315316729179,3.7131849549504685
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,3,4.706066410977942,3.992465263497635
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,4,4.892699505444577,3.654904851349747
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,5,4.447493955842494,3.9139550979153817
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,6,4.338176733772333,3.7395512006832194
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,7,5.091398283345706,3.928881656139348
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,8,4.57778758234853,4.006370492288641
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,9,4.710598214536976,4.021608195311207
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,10,5.359299507846752,4.658093621762811
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,11,4.833494778317127,4.3195615086282
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,12,4.37784101547269,3.7850930510087077
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,13,4.837270991413529,3.9951701239713606
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,14,5.453588156452472,4.691287894904594
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,15,5.574259251556436,4.787958929815631
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,16,4.73532243600018,4.0200267519525745
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,17,5.029024955288005,3.762580780755057
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,18,4.835683337912268,3.891478500826496
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,19,4.694095912017227,3.8385222850057192
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,20,4.796958790380011,4.093064793475703
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,21,5.095507160377539,4.227565655954212
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,22,5.098463370108004,3.884927564535516
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,23,4.890614654463652,3.932071221400862
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,24,4.332953478460238,3.8837152230499297
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,25,4.903395196766841,4.37842334129552
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,26,4.752687143687368,3.8730343553759066
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,27,4.746438573072438,3.7275771913950226
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,28,5.294151082361639,4.57896276557527
+Passive REN,ren_p_mr,test,ren_passive_n_x-4_n_v-16_act-tanh_lr1e-02_E67v,29,5.39471874600965,4.7173322107829705
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,0,6.45176637817782,4.219065816328117
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,1,6.796060551756972,4.237219141159136
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,2,5.275180328145835,4.686529151666352
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,3,6.926325040225394,4.337644598139087
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,4,6.637635574320905,4.498424918024706
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,5,6.908601067924264,4.471981628642448
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,6,5.413384763626313,4.547274547440515
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,7,5.754277398743182,4.88381210389198
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,8,8.167934586842389,4.989807967682741
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,9,5.682712171119513,4.755223870449267
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,10,5.2039736814256585,4.598248450437876
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,11,5.808122398776474,4.793444318079257
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,12,5.46257912901905,4.274198484711564
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,13,5.36628058202936,4.215086926456113
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,14,6.136493539889457,4.792798803790819
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,15,5.362887716349548,4.420851799465221
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,16,5.422582111334175,4.231906971500807
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,17,6.930412217797133,4.221678850066612
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,18,6.782003894160027,4.354745210942026
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,19,5.6366214380446,4.196979750204932
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,20,5.172812546042754,4.7816196049705955
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,21,5.438961832428934,4.444007314329698
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,22,6.8387358962326985,4.151915764536395
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,23,7.012191399727852,4.3833380609877555
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,24,4.82443256340249,4.583517754799593
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,25,6.79885207507086,4.5411685808168185
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,26,6.325571716125236,3.9986739742950874
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,27,8.774379099010684,3.8494055080051504
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,28,7.26645563163874,4.374658022243173
+pH NN (RK4),phnn_mr,val,phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v,29,5.184264795901978,4.240131590721977
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,0,5.8396451369366105,5.172429299739163
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,1,6.61454350756071,6.12647145340194
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,2,7.802168051902055,4.952076005616803
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,3,6.3999814181727075,5.359919416750168
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,4,6.998065888438071,5.419343708743875
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,5,5.274346743404805,4.820648216740286
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,6,6.109702136165789,4.639321660952751
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,7,6.002733570307105,4.49568585944151
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,8,5.878004049627645,5.495387768393936
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,9,6.515447821206011,4.397678146075684
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,10,8.844355639050896,4.865241659003675
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,11,8.394092289898142,5.116891196224655
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,12,11.452595275577135,4.626401051679676
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,13,6.829867280089809,4.429641885565651
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,14,5.889707240791102,4.8127941692312355
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,15,7.721958713037423,5.94832526885199
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,16,6.315785674436348,4.754532420776106
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,17,7.917146867316489,8.228881861716616
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,18,6.778002562442456,4.294671238542914
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,19,4.998144111147176,4.088542385109179
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,20,6.658678907763829,4.848969042815761
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,21,7.81169784924558,4.743847392664724
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,22,6.624458408983097,5.007300978923053
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,23,7.292314405441196,5.025809166954832
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,24,9.659098491765892,4.348851238666396
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,25,6.369954195487309,4.902475913388768
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,26,5.310235582262608,4.363574030349138
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,27,6.267267894251892,4.7732562222234565
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,28,13.12373196327834,7.47304184693774
+pH NN (RK4),phnn_mr,test,phnn_port_n_x-3_width-10_dt-0.3_vzero_lr1e-03_E67v,29,7.661902199679191,5.864740398640806
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,0,5.737640563381293,3.9529137750527257
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,1,12.609722337038503,4.629833485989189
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,2,6.392547439329589,3.9147377143731927
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,3,6.9578656757256825,5.558107423138877
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,4,6.4934431929686935,3.8684315379673015
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,5,6.998809455466489,3.680235669078045
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,6,4.780320670522676,4.131178005113752
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,7,4.864552761567574,4.921816675679942
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,8,5.64731252329633,3.999731328610364
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,9,4.647512171229575,3.6313721926884925
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,10,7.6104914256997285,4.624591817574062
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,11,5.548978542209234,4.010871417293362
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,12,5.42467586943956,4.031528201160437
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,13,4.989075294142697,4.047641525678452
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,14,6.098570663096498,4.854219242509377
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,15,6.01287101224264,3.7561657284784618
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,16,5.223929049546821,4.970098424322073
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,17,4.8413079345987935,3.948091178223501
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,18,7.7422920334331575,4.016754690397341
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,19,5.673799749770578,4.6416710009626385
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,20,5.377165066389984,3.719051832667986
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,21,7.539921055040678,4.146169393352535
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,22,4.078666084106943,3.9146451827184845
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,23,5.40769471153642,4.072799728263674
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,24,7.058337985508795,4.186928505255514
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,25,5.033438606893467,3.681032122999927
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,26,5.5642547806593186,4.439702678156249
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,27,4.8403801814408745,4.1172855865925735
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,28,4.511707003329522,3.890653640259678
+pH NN (DG + corr.),phnn_dg_mr,val,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v,29,4.803034461139079,3.623793053836375
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,0,55.966434356138734,4.39796430126922
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,1,5.29582398427586,4.411735188427438
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,2,4.952901730284556,4.023993521981796
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,3,6.860843002627665,4.121221644964465
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,4,9.145593986292749,6.088648410674303
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,5,6.761191702086671,4.163720240747277
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,6,5.635251722845558,3.79302009511397
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,7,5.997360511091034,3.807089643444545
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,8,4.699431196034199,4.569523578390426
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,9,5.669221174153758,4.9997100961684575
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,10,5.691611359857508,3.9730711220651553
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,11,4.894572316122227,3.6446835485176403
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,12,4.8148623942194515,3.85977523522589
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,13,31.79044977028539,30.655280719697846
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,14,7.799163601265837,4.908237517403916
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,15,5.31990173431666,4.61439898631968
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,16,4.958686307178311,4.097434911980295
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,17,5.249457611770553,4.353149769201466
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,18,7.126288030490777,5.075962071917856
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,19,9.036435810870378,3.7111027176271767
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,20,5.740840099780964,3.88781113883787
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,21,5.720329036005361,4.616591093008138
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,22,7.797279128052734,4.078917380302812
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,23,5.846336695903328,5.084411959523798
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,24,6.530513686785091,4.389310507004999
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,25,5.243984058383198,4.295848426560021
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,26,6.727921240848711,3.5161368076014323
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,27,6.2708994905444415,4.304137157395652
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,28,6.5416763673912675,3.646473956992711
+pH NN (DG + corr.),phnn_dg_mr,test,phnn_dg_port_dg_iters-5_energy_fix-True_n_x-4_width-16_dt-1.0_vzero_lr3e-03_E67v,29,6.266082867974592,4.414341355791754
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,0,12.773062318849831,13.423051498292208
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,1,12.789753366504248,13.272164022782043
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,2,12.898226226264887,13.61788653715505
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,3,12.70709819163362,13.350412248963138
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,4,12.756723316382852,13.402097765255778
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,5,12.765853141097821,13.523271280039774
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,6,15.128012239605251,16.989580866042303
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,7,12.905123605121302,13.47833614473808
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,8,12.8500448253054,13.489470465236126
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,9,12.847708978047741,13.550560420435296
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,10,12.740838453500198,13.347790719394585
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,11,12.814609743934765,13.469156381465272
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,12,12.776620913800938,13.425857485326183
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,13,12.857901887069959,13.493239701794398
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,14,12.801830860537285,13.528396554435428
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,15,12.901984316832804,13.501966209443333
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,16,12.824982557338,13.469151243133258
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,17,12.761711565027849,13.371276834383076
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,18,12.7702730675675,13.415767668477306
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,19,12.877132853265435,13.486585435888202
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,20,12.865190512548535,13.603575271142928
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,21,12.801131013547527,13.433106301257904
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,22,13.631855909565733,13.50657385499045
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,23,12.875960242128565,13.463146572161792
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,24,13.39166070229298,13.325462975586435
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,25,15.457254437954273,17.48210261564602
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,26,12.809840396506244,13.530881215581765
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,27,12.791008495606723,13.381986708338195
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,28,12.760528354185206,13.446636713489504
+DMLP,dmlp,val,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v,29,15.061273984487636,16.681610458337506
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,0,12.510061888285138,13.470552438670445
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,1,12.545014849785108,13.436727904841211
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,2,12.59958776095577,13.665433964034463
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,3,12.835871051752648,13.964220008664494
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,4,12.54672696464827,13.422755133801802
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,5,12.562603428721882,13.430116996553995
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,6,13.090335109504066,13.528249546572756
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,7,12.649044287366277,13.563979658315933
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,8,12.606102906059306,13.581012674722038
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,9,12.649243174482486,13.641676244768652
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,10,12.480573810549835,13.35427439992898
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,11,12.554584949629142,13.73846297851646
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,12,12.559438176070639,13.554649324545844
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,13,12.779071115998688,13.845102489631373
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,14,12.590093461492645,13.568064590839631
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,15,12.531599567617295,13.474540625520895
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,16,12.64432068156956,13.46962992740395
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,17,12.823579953356633,14.022333976555924
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,18,12.5543016442211,13.433453362726487
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,19,12.532339595162473,13.62142503057472
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,20,12.642111873398962,13.548792809557067
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,21,12.618546426440927,13.613688909199634
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,22,12.625635141185056,13.66219417347127
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,23,12.648843709005298,13.630898169977696
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,24,12.58962960628105,13.594521040518673
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,25,12.643968847205501,13.64170953277583
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,26,12.600051952191412,13.597357882575658
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,27,12.491229630406465,13.643779564260344
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,28,12.697015519488799,13.52460454031431
+DMLP,dmlp,test,dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr3e-03_E67v,29,12.512038380870113,13.313786264049444
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,0,6.894944499414882,7.874859923408107
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,1,20.649280528752662,17.975907174731685
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,2,8.878964502281356,7.7484682580426565
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,3,7.0320864131541265,8.264571648268795
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,4,76.98619315414037,81.66891511271999
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,5,6.995928832969904,7.006145176281454
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,6,9.884555805948485,10.214202994595016
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,7,6.800838238794953,8.496333059456354
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,8,32.53355346418868,30.19588219674328
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,9,11.171882835477811,10.574004003194535
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,10,14.459186852040125,12.230111807044885
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,11,9.197015384366505,8.592706825115876
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,12,34.39883156739475,32.926104144938876
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,13,7.532469539818704,8.050227974844857
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,14,42.25874085805131,52.45343866342909
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,15,9.777741156967728,8.539493095109654
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,16,9.471760191224673,8.984211330870096
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,17,6.860747848048767,9.274600318585371
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,18,16.905796259460697,13.987869092170087
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,19,31.783057056982603,34.40471273661341
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,20,9.511353821309411,12.726924849875468
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,21,6.9495335745607605,7.504849144174779
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,22,42.84376179883138,56.60167083481325
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,23,15.824994090636375,15.29164339045234
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,24,6.175189656974642,6.4863247076962045
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,25,11.560685293409673,11.262639461393839
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,26,11.936877081375897,12.515618237817435
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,27,6.244361865295288,6.859684858220485
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,28,13.858724347397676,16.145172586519962
+Okamoto et al.,ddm,val,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v,29,9.54922036939248,9.880887904587103
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,0,7.56107339373076,7.582308166388236
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,1,12.088491761951445,15.198959365807278
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,2,10.955504446439084,10.374799861658067
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,3,12.425008881645683,12.511255558357805
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,4,28.013203837815702,25.59325296035019
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,5,8.960718035043849,11.604733049781428
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,6,16.567539307434604,16.122011995896614
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,7,12.614321277715668,11.659441670465748
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,8,24.364517598041978,18.1389608409828
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,9,13.341397414703525,8.630027592705554
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,10,14.85152307349537,10.510135590454887
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,11,12.298625452583545,12.339528833943683
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,12,9.749443509625374,9.725222407308149
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,13,32.760824684484426,30.802962498498776
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,14,12.557031054495317,12.76516587606411
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,15,13.689832122114945,11.80407530654552
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,16,8.893697898625266,7.24069085344755
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,17,11.628559333987829,9.853215248195326
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,18,15.307606669245283,13.057790341597721
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,19,12.21694243207993,10.151951191685674
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,20,46.29377539280537,47.41564495549602
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,21,10.693035560816448,12.002051520382922
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,22,139.91790891304885,164.92285129224982
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,23,39.65301107457975,33.27823107187831
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,24,9.60785223705113,6.55123347244284
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,25,57.348081881078436,63.66518983944012
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,26,12.443369151790861,13.533122449836288
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,27,9.030593365960616,11.285853864691932
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,28,7.205721536348851,6.734220062149927
+Okamoto et al.,ddm,test,ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.001_vzero_lr1e-02_E67v,29,18.949677618306257,23.298507403329022
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,0,8.189400502259009,6.58268213679925
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,1,8.446688706526947,6.455311250991843
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,2,8.227363072385474,6.551653532113215
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,3,8.35318537298484,6.6489872187996735
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,4,8.125210752757178,6.538176574690927
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,5,8.131682107136903,6.598061376851766
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,6,8.254498832455083,6.5785395422080155
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,7,8.29604637313685,6.341886916893523
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,8,8.29372803798198,6.331975277910088
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,9,8.332917309267392,6.376666065518327
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,10,8.380930614079327,6.674879889657118
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,11,8.342882508899965,6.521761968239445
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,12,8.238359716830097,6.676958855527845
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,13,8.144219006900384,6.332163178622107
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,14,8.432505013674135,6.317986043464152
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,15,8.052946695782232,6.494823430025647
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,16,8.41678274502889,6.617093700037034
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,17,8.218479621748129,6.655714105438769
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,18,8.47525190094786,6.393839877959743
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,19,8.020108667424763,6.533389094071086
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,20,8.458364245076739,6.3789175628519015
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,21,8.334959600231619,6.53002400835269
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,22,8.482281755003234,6.265002146802958
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,23,8.225381100084487,6.490776789047169
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,24,8.286879150124886,6.2703205980968315
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,25,8.284230868341746,6.259928253460042
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,26,8.24928294617475,6.489561693964651
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,27,8.432252300998655,6.335641132301108
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,28,8.317636240576228,6.701081961741727
+PI model (unconstrained),pi_mr,val,pi_port_n_ops-32_vzero_lr3e-02_E67v,29,8.175854916405733,6.5690316617190225
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,0,8.087878029352005,6.742261437838845
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,1,7.955432223024138,6.745081278039664
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,2,8.147154043473282,6.687422343695618
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,3,7.961180270333356,6.741530625874527
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,4,8.26931473825421,6.617789370183061
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,5,8.26760440459029,6.60735836352274
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,6,9.72026147037502,8.530795022015552
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,7,11.791170240446718,9.117701249787327
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,8,8.322828077103653,6.710667395878102
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,9,8.239505419078611,6.6798582038691645
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,10,7.967044851007169,6.534563333082477
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,11,8.391712527713723,6.7225151771024425
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,12,9.585621287270557,8.342773915912396
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,13,8.064887862818127,6.639692951925918
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,14,8.756558262214753,6.750134310587196
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,15,7.9912364980900294,6.756239699809544
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,16,8.038628954126233,6.630595231867023
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,17,8.787614681171215,6.540495455390313
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,18,8.241845266922583,6.684625092549129
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,19,8.302512185873631,6.704966156592048
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,20,8.210759815911858,6.584154468551032
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,21,10.079547084470693,8.690006143350326
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,22,10.890896077158196,8.345216994798566
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,23,8.042486838610118,6.774513440533586
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,24,8.037633841105393,6.797188846933919
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,25,9.149426955435153,8.90503575822817
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,26,8.391673241039642,6.642470769299233
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,27,8.065436529778138,6.623827849621065
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,28,10.422203753974648,8.694799907842421
+PI model (unconstrained),pi_mr,test,pi_port_n_ops-64_vzero_lr3e-03_E67v,29,8.227893199980002,6.460044616943932
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,0,17.72761431337566,8.987192747853124
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,1,21.6731088859235,11.295571277718945
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,2,21.800937373541668,11.315686921991654
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,3,21.735447421275616,11.308261291248549
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,4,21.56398577229687,11.292885817441949
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,5,21.8799609513404,11.28246132039187
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,6,21.891468117187088,11.297671614641779
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,7,21.761597975074885,11.275458714076958
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,8,19.203325017163277,9.311290316029861
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,9,21.720230803869544,11.307140859643045
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,10,21.795380677422617,11.258890470994993
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,11,21.775219605044814,11.28298950360839
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,12,21.84470078773413,11.289211323604938
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,13,21.666274686364044,11.302937184156033
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,14,17.16486516516555,8.691577852042524
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,15,21.871034787487925,11.302044721657605
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,16,21.697099948369196,11.274115904338151
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,17,21.749954182137085,11.299238286880529
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,18,17.599268065382333,8.779310054144124
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,19,21.569909819509004,11.266876780783466
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,20,21.65142796510201,11.296823006225662
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,21,21.633818379429815,11.266933729731903
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,22,21.720312106139662,11.272634305957654
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,23,21.65502596170405,11.309021561581186
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,24,21.71340864331501,11.301000280412362
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,25,21.807685928770663,11.268163091056547
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,26,18.451689425911734,12.72106450616224
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,27,21.6181882004181,11.302553531792325
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,28,21.794219057729432,11.267577441129887
+Preisach model,preisach_mr,val,preisach_port_n_levels-32_vmean_lr1e-03_E67v,29,21.811587864467203,11.310065381955145
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,0,17.99143153498605,12.50603334740639
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,1,17.974908755450652,12.480587155775918
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,2,17.80405387779318,12.599589651628536
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,3,18.938350717523356,12.577256056880772
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,4,17.9150182227611,12.448591560653902
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,5,17.87310646611068,12.602939622742591
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,6,18.05347432076708,12.382957881167956
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,7,17.91366066317169,12.408159543187168
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,8,19.74554243350662,9.134947216047832
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,9,17.982036689507925,12.462742734309842
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,10,17.955867229175567,12.597161770513498
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,11,17.939243307216397,12.415263514064609
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,12,18.022913091084252,12.452866216083951
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,13,18.70691044392786,12.63524192703588
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,14,16.667627354774996,8.7643560162347
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,15,17.81175139540759,12.701709926923465
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,16,18.950819924638722,12.589693570586185
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,17,17.929534500258818,12.490528514517928
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,18,18.962966504647444,12.562199224373908
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,19,18.06645973690145,12.455004898904496
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,20,17.865589745781733,12.479568527014221
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,21,18.007456884561257,12.438672496250783
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,22,17.88094894761581,12.555050548826133
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,23,17.98037129087482,12.385652254732646
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,24,18.04349053706929,12.508631203486894
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,25,18.268421386001524,12.54606568224131
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,26,18.050843489228306,12.390151437131518
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,27,18.94493441927982,12.560042247757691
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,28,17.892008266952697,12.40969607230576
+Preisach model,preisach_mr,test,preisach_port_n_levels-16_vmean_lr3e-03_E67v,29,17.925552911792558,12.388453200450622
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,0,4.57499780318268,3.550358467279056
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,1,4.1319378984666955,3.5634226911548894
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,2,5.829650054876274,4.109033913801305
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,3,4.488593755733419,3.769101227753856
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,4,4.799595945523112,3.643596454270788
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,5,6.369317247565179,3.629134447924896
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,6,4.8176007305919635,3.676266020373455
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,7,7.1344546058099425,3.728851723754913
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,8,4.9245629320395015,3.4682032785327332
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,9,5.183980770391455,3.328777427918831
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,10,4.8542587382020495,3.5903497737850656
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,11,4.963082693204869,3.5470082239270178
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,12,5.164835464196329,3.558847176575492
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,13,6.255107263918608,3.8360047421340213
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,14,4.9941594572385375,3.6028888557488337
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,15,6.426988367843584,3.4010805344613404
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,16,5.056118426122331,3.572227338625109
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,17,5.09274008378865,3.766764420614451
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,18,4.385586058669865,3.8329671880025344
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,19,4.7464362463566925,3.680912109323943
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,20,4.210986046965863,3.518333118676486
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,21,5.610417929585144,3.9211279142104845
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,22,4.479956176945941,3.5748684866560283
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,23,4.693950120480084,3.870005910601409
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,24,7.069287623091656,3.214759791703103
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,25,4.353619798697143,3.5299070996851416
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,26,5.083149379996889,3.7092249868437235
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,27,5.290884803425383,3.5899110794451823
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,28,5.121241251788803,3.563639129926401
+SUBNET (default),subnet_mr,val,subnet_deepsi_nx6_h32_na20_lr3e-03_E67v_lbfgs,29,6.267406498891108,3.4980981712435764
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,0,7.373506451663099,3.4972607741140553
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,1,4.598954904172811,3.43138390950923
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,2,4.383725034316127,3.577361777016347
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,3,5.706965790288027,3.5050817190063706
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,4,5.78597966875928,3.4420104798121556
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,5,3.999541553933996,3.524220226039511
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,6,6.09086789893905,3.7240840942297657
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,7,4.5229768881113515,3.8651617500811555
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,8,4.263083304517948,3.3906181322480324
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,9,4.566307310894924,3.8230908580905525
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,10,4.4600154542859265,3.8574036982942936
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,11,4.80871305778117,3.6839658114776745
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,12,4.47407551482734,3.717176776072837
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,13,4.913848227933166,3.655140837498005
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,14,7.778734448852956,3.585338889266473
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,15,4.096926602634691,3.256907872359567
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,16,3.9704410927354923,3.605149056698983
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,17,5.6845129821912135,3.5468843825760086
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,18,4.769155506858181,3.6664235515681307
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,19,5.455992664786274,3.562787224904051
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,20,6.369319261001675,3.755874921318905
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,21,6.338688418258661,3.3708051770862006
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,22,4.398161182031137,3.729251176665242
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,23,4.511524099735242,3.58252173491305
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,24,4.7735589208043105,3.5914451230897173
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,25,4.76168009193179,3.6166666864296575
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,26,6.453734341551543,3.561902618197443
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,27,5.67278918599441,3.7032990561523196
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,28,4.956148948973472,3.5543193303122638
+SUBNET (default),subnet_mr,test,subnet_deepsi_nx16_h128_na50_lr1e-03_E67v_lbfgs,29,5.725759809577166,3.790344076226386
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,0,4.318666574181714,3.2348652208266433
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,1,4.414363732384208,3.0267537576683066
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,2,4.8539908927098745,3.160860678191257
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,3,4.157882993315139,3.20390703218984
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,4,5.555344997518941,3.222042717168483
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,5,4.458837094733191,3.1137392331072618
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,6,5.8734413191320645,3.3826593116529957
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,7,4.722440142110158,3.416751819186429
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,8,4.546089137829683,3.3778824219007024
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,9,4.071582301347191,3.283912702508368
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,10,7.760998126782035,3.055764938089012
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,11,4.6658054871992105,2.960447187101163
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,12,4.3942831024591325,3.0553226240812883
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,13,4.811279981800898,3.4574896956005405
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,14,4.170379878838049,3.262797208951805
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,15,4.791110959757992,3.4174416706862902
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,16,4.905630031882568,3.162626189378318
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,17,5.539838572493307,3.2227266435420585
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,18,5.070121258206027,3.3096796886448843
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,19,4.756516836747489,3.0444167491642196
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,20,4.259714600061317,3.024562292375502
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,21,5.8971453719242835,3.219515617212939
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,22,4.954664004080615,2.936477080628375
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,23,3.6431757239870812,3.0234036086818543
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,24,5.016105273075983,3.512946000207756
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,25,4.304434143002228,3.136695700684669
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,26,4.95586483411883,3.3932619300552984
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,27,5.9559848329066645,3.3689001231680153
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,28,4.3345383212120545,3.413147786234766
+State-space NN,ssnn_mr,val,ssnn_n_x-6_width-64_lin_init-False_lr1e-02_E67v,29,4.236326164645776,3.039480997672268
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,0,5.038233642406499,3.1903081754178957
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,1,4.285386041516423,3.413540228078129
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,2,5.046607970535695,3.3184110541722407
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,3,4.8034913655312765,3.11411573991332
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,4,4.818776739443711,3.36900785225965
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,5,4.3263696596931505,3.0902754174564318
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,6,4.0948000766913015,3.1957754483990057
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,7,4.370881469399573,3.1311303447275196
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,8,4.141048190218877,3.0390373343349255
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,9,5.188060772532006,3.0847020855199565
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,10,5.344679839352387,3.515587882609194
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,11,4.011496254510096,2.9658197384616614
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,12,6.163589611306145,3.645999053131454
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,13,6.258792847420734,3.0271208081919605
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,14,4.868174168401442,3.151225349351971
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,15,4.2533940494282225,2.9877583660312763
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,16,7.568207376934749,3.0074662756927504
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,17,5.0797994302547,3.2198958304410477
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,18,4.746209927631395,3.203998242965004
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,19,4.593742139079848,3.409994403310829
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,20,4.40158400088147,3.2121938577723035
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,21,4.371373361346418,3.317854619742299
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,22,5.339008279903305,3.052302684820607
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,23,4.629093354518091,3.020811525740216
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,24,4.931638095851792,3.1644961615363583
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,25,4.41987004240959,3.3907411793268816
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,26,4.352691696437799,2.999311441390232
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,27,5.913398312978202,3.619598002777122
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,28,4.642648087782229,3.10456000552629
+State-space NN,ssnn_mr,test,ssnn_n_x-4_width-32_lin_init-False_lr1e-02_E67v,29,5.0938260514102796,3.0262114596997334
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,0,6.273327064853621,4.663445138670551
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,1,7.592159162274292,4.053220135571102
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,2,5.290868496191089,4.118815921517142
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,3,5.567757872076944,4.026337193008966
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,4,4.096747811602478,4.26740848647154
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,5,5.9652855774533435,5.140753255234908
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,6,4.874550763897714,4.096114988551468
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,7,5.298035149063991,4.130771009676856
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,8,5.3617103336550995,5.216614830702971
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,9,5.7310644630529275,4.4010370544190405
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,10,5.279255166936275,4.10223794369909
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,11,5.886870641799598,4.286374460716429
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,12,6.465528859094716,5.066246465327439
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,13,4.95685114617032,3.9923121767508105
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,14,5.152003141624127,3.8490283404780783
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,15,4.44422221653337,4.143884080589196
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,16,6.779551844545854,4.029330072389582
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,17,5.324891013209792,4.770738533152048
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,18,5.456657585226747,4.021744944844266
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,19,5.969734679821515,3.814228349378566
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,20,4.990956276152703,4.216279353461634
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,21,4.655018124342588,4.907565872732255
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,22,5.5373170852093105,4.636386955987383
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,23,4.526554597605885,4.629389278283199
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,24,4.977867672387047,4.199555061403601
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,25,5.466342769982312,4.3521524815143735
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,26,5.218100180108374,3.914953062685977
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,27,5.111283986145301,5.203484607606188
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,28,4.9636705884427395,4.614698042648061
+GRU,gru_mr,val,gru_n_h-16_lr1e-03_E67v,29,4.917228915788513,4.640774707313349
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,0,7.165264748784228,4.61820749381999
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,1,7.031504452209791,4.046843120875551
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,2,5.718448752252834,4.201404518846728
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,3,5.860636437793972,3.9696405119865688
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,4,4.384231280111323,4.555864808328713
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,5,5.8471049675592575,5.153322655376494
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,6,5.488281443569044,3.9522881298753947
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,7,5.421784225255326,4.338190828003593
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,8,5.4782525803477515,4.410330871026868
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,9,5.6524408033491795,4.6041511413808776
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,10,5.366979392199859,4.224657479187322
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,11,7.225216524896804,4.339164133699068
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,12,6.3778462146872394,5.132726101038219
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,13,4.662766819960426,4.06871558329188
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,14,5.194227207983542,3.8222175903478988
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,15,4.717686526850819,3.944519046349969
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,16,7.072185874202614,4.248782449930068
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,17,5.464575682532445,4.721089733724964
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,18,5.754541998484586,3.9822755117490116
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,19,5.742211097772003,4.968175287360647
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,20,4.429057487938363,4.218218268671195
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,21,5.25023569216703,4.679448206641103
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,22,6.041876750488832,4.68399004731667
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,23,4.936693555369267,4.855433709431962
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,24,5.087279659953421,4.304353672058716
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,25,5.281227188714648,4.538197045128549
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,26,5.273502453789373,3.9650360710789054
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,27,4.527447385432625,4.979669416506465
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,28,5.664450879211253,4.833843245313876
+GRU,gru_mr,test,gru_n_h-16_wd1e-02_lr1e-03_E67v,29,4.793271258851179,4.674461036683124
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,0,5.699717656460574,4.627963551968509
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,1,4.9991384915708545,4.580176708874878
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,2,6.661046335405506,4.346419192731976
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,3,5.368177925776483,4.545181965994306
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,4,4.74769147256208,4.479814751555473
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,5,5.496748526585221,4.619757528151299
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,6,3.8630403075647783,4.147048135880437
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,7,4.477776705902785,4.419771785794549
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,8,5.691980632599831,4.481966408062286
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,9,4.966350959698673,4.153940492238111
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,10,6.836236189389183,4.382711705084659
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,11,4.861927375180701,4.219156486507939
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,12,5.570914841184666,4.855686302704139
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,13,6.351623395793168,4.290055373130742
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,14,5.598198785070794,5.017514963406029
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,15,6.2194502073801345,4.899413797882456
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,16,5.308351920533588,4.261952500805247
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,17,5.698708081866534,4.482658185753983
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,18,5.084552501103016,4.2398030447996655
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,19,5.626062671066061,4.548088756608146
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,20,5.463767505483482,4.369211791993017
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,21,4.441101590849415,4.377618746104623
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,22,6.43355900307942,4.377095949578509
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,23,6.444981520006794,4.324198845782781
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,24,5.495169038174539,4.646103236038004
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,25,5.689177095946953,4.3654535775431125
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,26,5.643494274393639,4.87781709566165
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,27,4.455900356608975,4.278289996919167
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,28,4.782509020448146,4.503646338803843
+LSTM,lstm_mr,val,lstm_n_h-16_wd1e-02_lr3e-04_E67v,29,5.9274150601365205,4.318099460144394
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,0,4.950568210715399,4.367020305514386
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,1,5.69478625321862,4.5737834160976725
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,2,5.131113450947337,4.322664964893034
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,3,4.427437156243393,4.231761328213079
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,4,6.208142630519076,4.8608330069343175
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,5,5.2882275021393115,4.691449460971528
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,6,6.654930347384027,4.564000808202153
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,7,5.310359563467921,4.747722568247106
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,8,8.183029935003335,4.39641715675956
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,9,5.447003516191965,4.530537660462169
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,10,7.045910062422904,4.5412383995871295
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,11,5.959286742791403,4.944417003511375
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,12,5.878618578480987,4.62868985254912
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,13,5.300703417630723,4.862799955009749
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,14,5.575702481709564,4.8498988945628705
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,15,5.661370312230397,4.609275434281153
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,16,5.692198065762141,4.7573302140189035
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,17,5.7864905462367915,4.0534922580374575
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,18,5.0648598735829795,4.476681457362053
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,19,9.245823747745852,4.384909726444092
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,20,6.28429442288561,4.17983847459725
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,21,4.914436171864531,4.1092483734746885
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,22,5.770481063971613,4.413532127659287
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,23,5.375841392353849,4.62507491195671
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,24,5.687431872776221,4.161733033842056
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,25,6.081402420411707,4.7950681150631755
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,26,5.178446899034475,4.822384247429444
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,27,4.338900994332349,4.343696678163911
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,28,6.849959613691122,4.4434089588385195
+LSTM,lstm_mr,test,lstm_n_h-16_lr1e-03_E67v,29,6.357560291675734,4.76517233539544
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,0,5.574437991416107,3.510958540791444
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,1,5.831477547520544,3.6093928955214216
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,2,5.191195762886348,3.6105080650194394
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,3,5.171268816013484,3.575035843175302
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,4,5.450027039588771,3.498016617068957
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,5,6.033569304254402,3.5361210294694336
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,6,5.400888541797036,3.623282646388889
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,7,5.681652797909004,3.7702426574046637
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,8,5.7928600223286795,3.353589687280451
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,9,5.008711390839353,3.7491402593770355
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,10,5.625020266849728,3.702278630463267
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,11,5.148194211748946,3.379799398873878
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,12,5.706565458442754,3.433327626226666
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,13,5.2460006466698825,3.4988359350552622
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,14,5.680843737709312,3.7654558887103273
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,15,5.509888280603838,3.5338996682010193
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,16,5.277495136914583,3.444610832645472
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,17,5.535484255979863,3.4346959167381983
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,18,5.472818546290704,3.513473238356477
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,19,5.452481192801648,3.559575061308937
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,20,5.77434812316242,3.4825435304083934
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,21,5.684919817767746,3.372938374312044
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,22,5.468054697719907,3.566624426597283
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,23,5.910964364095785,3.7587859865864197
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,24,5.5941611566445255,3.6922670740154637
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,25,5.681205192345689,3.5015845354814177
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,26,5.755371381985337,3.5860811080770296
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,27,5.552750812106285,3.419209974192233
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,28,5.544736323527578,3.785083276109957
+NARX,narx_mr,val,narx_width-60_na-10_nb-10_lr3e-02_E67v,29,5.854431718207884,3.5395767353378376
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,0,5.259634830073352,3.726618988534418
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,1,5.131743444538372,3.7425286335639396
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,2,4.871507569994289,3.6334334745118517
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,3,5.262585737305461,3.4251120390611196
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,4,4.9999319362029695,3.704302408599928
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,5,4.921242484152149,3.7226451691519586
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,6,4.837758341454679,3.4028606581184926
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,7,4.676597569724125,3.4846714832571246
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,8,5.280573178066132,3.668528601712847
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,9,4.8918969840483495,3.729533579524605
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,10,4.977310873236496,3.7321051741714095
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,11,5.004658666997993,3.5354664238663904
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,12,5.117638232814377,3.6816800038616173
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,13,5.3020462342895,3.6047694099497583
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,14,4.905275852895361,3.6737634772681362
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,15,4.902593967240578,3.615808577715265
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,16,5.121333029542538,3.779362141995555
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,17,4.447450526362163,3.468492380521555
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,18,4.618790372353433,3.2141205117676166
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,19,5.734361761265803,3.7505006330320994
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,20,4.939454936313579,3.763287384310066
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,21,5.009554888110633,3.487613736838597
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,22,5.854037500302446,3.5856989335861718
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,23,5.229946741496668,3.5255592025999327
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,24,4.755093779597268,3.204571048691756
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,25,5.927667268649263,3.7111144463595163
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,26,5.006911223536864,3.508481007804164
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,27,4.969486736748726,3.7761872190578942
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,28,5.129172642266057,3.6773656124985097
+NARX,narx_mr,test,narx_width-5_na-10_nb-10_lr1e-02_E67v,29,5.791608699682875,3.8416400665914363
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,0,8.578790664426828,7.751033557623431
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,1,8.493386979492891,7.751426989374413
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,2,8.296554188926569,6.805118977341828
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,3,8.168116495342478,7.003511029969754
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,4,8.486256722676917,7.165039432072822
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,5,8.298632196507429,6.622058981142421
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,6,8.427698436755113,7.753236413190721
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,7,8.23958046466295,6.58935787872388
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,8,8.525818372947619,7.743721617585271
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,9,8.697966864152791,7.677896316437003
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,10,8.58807889772924,7.716847854421587
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,11,8.492400451853133,7.754366735683532
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,12,8.503608588895915,7.75104387095956
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,13,8.617384442753755,7.6714753114565175
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,14,8.636350815420974,7.705799709024578
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,15,8.632637878775148,7.672691403221118
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,16,8.522463548441294,7.725939214483214
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,17,8.517893752576718,7.710833054301137
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,18,8.492475954574799,7.7424054104665725
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,19,8.472939829508379,7.749467605270456
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,20,8.490302999527806,7.750680084561335
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,21,8.319558863848107,7.060465782437115
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,22,8.621219199399336,7.859953253098115
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,23,8.55198843363651,7.693846324524571
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,24,8.384845354236026,7.086543398230976
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,25,8.497909866603043,7.744103474593257
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,26,8.397501969028191,7.11998792813092
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,27,8.477765290951094,7.741913143715693
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,28,8.332480269532017,6.827468738159925
+PI (nonneg.),pinn_mr,val,pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v,29,8.29997432836073,6.867041379814941
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,0,4.074788670150557,2.958220158035673
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,1,3.812774713791974,2.929403680133235
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,2,5.776212340560519,3.0509033654568714
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,3,6.64008139912554,2.8579596227867294
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,4,4.326518108762977,2.896274668702333
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,5,3.7757537584906316,2.8916769911709506
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,6,5.067773753187874,2.9373497700080917
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,7,4.647411252785661,3.100798277460313
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,8,4.4128465854701355,2.841463044797162
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,9,4.921078310101505,2.8191092984826494
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,10,5.267534054818569,2.8875969172916105
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,11,4.261937462038123,3.0268203135409903
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,12,4.188703382149576,2.8334130892838516
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,13,3.9009172238115917,2.8307502984322546
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,14,4.237543017277525,2.9411805302074296
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,15,4.842048410079631,2.7937208055488294
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,16,4.2773387055680185,2.8977527474372256
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,17,5.247338193404644,3.131311306740975
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,18,6.2425443786373656,3.0769925699510305
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,19,7.0394126206357,3.1695346180961104
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,20,3.9501023666458774,2.916526814202944
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,21,4.953625832944847,2.716026069909049
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,22,4.506926265651855,2.916820012982171
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,23,5.041262213927151,2.6938141020488113
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,24,4.222614444816351,2.7311363050657302
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,25,3.604829623168352,2.706446037139011
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,26,3.816301879149444,2.8608653987890973
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,27,7.227755559721022,2.806860571119952
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,28,4.784747917476019,3.0713455740851625
+SUBNET (current input),subnet_ft,val,subnet_deepsi_nx10_h64_na20_lr3e-03_ft_E67v_lbfgs,29,4.3736986893997845,2.8323351700875588
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,0,9.164451645707047,8.873566099633832
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,1,8.418010872559904,7.2048864584284935
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,2,8.43974652300587,7.039166545824609
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,3,8.879857927289148,7.357515571738456
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,4,8.50369930857444,6.872056457876902
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,5,8.329552965196738,7.097567526936939
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,6,9.759592476652054,6.992035802762045
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,7,10.29890024324612,7.148721046254792
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,8,8.810628188671433,6.989535323072367
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,9,8.193236271264903,6.9389502313208675
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,10,8.986385292848281,7.295109806301982
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,11,8.340326009919028,6.9773722813734755
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,12,8.247522560180922,6.967923940561694
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,13,8.800179598199525,6.872464264619604
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,14,9.668153530689157,7.162352986649416
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,15,8.387400233510903,7.189366555045365
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,16,8.38668739510814,6.899932881256335
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,17,8.3354576735428,6.8455824729613335
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,18,8.34209069022615,6.819212939019612
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,19,8.424938587252855,6.960014561948576
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,20,9.634992762338491,6.771416544007717
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,21,13.30842604963891,8.417676086552154
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,22,10.000248366173693,8.111436682488984
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,23,8.268050106990602,6.904408692117391
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,24,8.214397516012422,6.96601851123376
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,25,8.688658067677922,6.853185312862934
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,26,8.163347558195907,6.913304607292129
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,27,8.399428903783955,7.309344859646172
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,28,9.565795813770094,6.931295042659771
+RemaNet (no relaxation),abl_none,val,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,29,8.341140773830885,7.024627014727356
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,0,4.561386763242861,3.4941684069585843
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,1,4.4773095194229775,3.5583955288182616
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,2,4.600731908854802,3.977612099316078
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,3,6.438272958337303,5.494827382272344
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,4,4.464913896051984,3.8598748089092756
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,5,4.650748922859411,3.606430732620973
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,6,4.447858996682809,3.73322196167023
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,7,4.670264757462252,3.459138004214805
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,8,4.6156640233971995,3.5757016794953778
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,9,6.124038930066199,5.032452818585004
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,10,4.565836392993491,3.5478729774786144
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,11,4.413242692105071,3.860489347034603
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,12,5.045392072225965,4.636167039851247
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,13,5.835245874973882,5.267628292623628
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,14,5.362339951469259,3.773578975928597
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,15,4.746425591038909,3.7207283539985725
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,16,4.681166160840858,3.89527778285526
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,17,4.755142931456337,3.4843547787957467
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,18,4.753592517135553,3.500166318195276
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,19,4.752318319253981,3.4539532694189035
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,20,4.668527354734755,3.3850988187093534
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,21,4.350349361758879,3.676926309471969
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,22,4.646008502841655,3.5859341987455027
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,23,4.8783898347763905,3.7229203192133062
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,24,4.723434179685833,3.4981396596282517
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,25,4.643166813914561,3.777593214941545
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,26,5.933809408806062,5.31098466941142
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,27,4.389542191526421,3.5501492992502532
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,28,4.406277345994309,3.640054415394325
+RemaNet (kappa_j > 0 at rest),abl_input,val,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl,29,4.339582640704513,3.7179970235948625
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,0,4.894250039720869,4.40586851961301
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,1,5.631611742257894,4.8245284008804195
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,2,4.997728632536513,4.503993374342833
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,3,6.3907583172713585,5.406798943816444
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,4,5.164131890883113,4.913614133820975
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,5,6.626873156017054,5.291188654062463
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,6,6.7375187767150955,5.365622792999506
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,7,5.702005266657181,5.267652432251155
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,8,5.471698566372901,4.8957669400168
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,9,5.707765535080884,5.273701079616738
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,10,4.628572636149584,3.6636103382696805
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,11,5.1088228129235045,5.0659318773998
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,12,5.886349542427955,5.3348338102888455
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,13,5.769584344709531,4.635438696057108
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,14,4.845846777299457,4.12991662653426
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,15,4.642687742743064,3.9737982371957306
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,16,5.458547475107381,5.281839123400404
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,17,4.623260889869789,3.9743296646323607
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,18,6.544313225612251,5.3692038908852995
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,19,6.599659023127097,5.379444820122751
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,20,5.2322114067987,3.8979309321070885
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,21,6.25289581247971,5.66779236926338
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,22,4.998790296527878,3.9685348087366283
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,23,6.471492927914447,4.862039141264251
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,24,5.254208250472451,4.707419114864311
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,25,5.395070990689705,5.034776765819213
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,26,4.725566601906112,3.5251135192324337
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,27,5.207897901286227,4.474293110519472
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,28,4.7871361500187515,3.778243328223363
+RemaNet (no slope constraint),abl_free,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl,29,6.375573849108731,5.2288784645799735
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,0,4.697240743271385,3.6545418865783614
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,1,4.57295131315395,3.6265358976529676
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,2,4.575256650752691,4.407403634310935
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,3,4.518520004335803,3.9251719484571623
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,4,4.500054317054907,4.303615561005232
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,5,4.361341154757907,3.9173729931349968
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,6,4.768877013547747,3.6813371771849033
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,7,4.611474560209147,4.624374982853903
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,8,4.661885935574174,3.703016957295606
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,9,4.5758156139535195,4.020239169893399
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,10,4.634165901735352,4.213564578307267
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,11,4.673589982045836,3.52834699472551
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,12,4.670000940213646,4.465640397285535
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,13,4.517239076603352,4.1976676928838375
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,14,4.794951604817364,3.7183051875480486
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,15,4.489685805391436,3.8871699294168827
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,16,4.663386599140563,3.840539574498443
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,17,4.748460027254543,3.9240258158170316
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,18,4.623385798564583,3.731898164897453
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,19,4.65481720406236,3.8100002786801954
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,20,4.786482302395953,4.606453332340332
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,21,4.496108230260491,4.42516084567296
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,22,4.73035073703645,4.377377794774126
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,23,4.507845091362726,4.53741498972601
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,24,4.474931810665325,3.9966841781340428
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,25,4.47225609038046,4.360507306828905
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,26,4.587815343351513,3.7897562269623117
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,27,4.8216485245147505,4.449373500826128
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,28,4.639142289845452,4.369347529556586
+RemaNet (quadratic storage),abl_quad,val,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl,29,4.621279140821513,4.457633008557225
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,0,6.149550615031167,5.716526627056386
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,1,6.560196395013999,5.864132711475696
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,2,7.981814068088551,6.746891645768121
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,3,7.687793329908842,6.978323588754773
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,4,7.935332032025846,6.751003988623484
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,5,6.065220420658906,5.839761815097688
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,6,6.6863739965654885,5.4674690510328
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,7,6.342098987363972,5.900759549714684
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,8,6.265166264905263,5.804969933096999
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,9,5.497932167501884,5.093281347987709
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,10,5.787461200084196,5.725153805455509
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,11,6.520429550970629,5.521221623088426
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,12,5.7216713663675565,5.30983109687576
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,13,5.899891690159867,6.039969319155615
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,14,8.135072259782682,6.09552368668242
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,15,6.373905070533165,5.993462669460126
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,16,6.003270281336175,5.204401313047893
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,17,6.139595184787648,5.615641722404789
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,18,5.5462339217031,5.009421481109413
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,19,6.949785006915231,5.93564593998488
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,20,7.677330234749195,6.666261269152912
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,21,6.5235450150732275,5.412737979180012
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,22,5.604634326733784,5.147429902789002
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,23,5.98030204809903,5.29954356855244
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,24,6.212839449294477,5.685728877702587
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,25,8.144893398436329,6.729721303061072
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,26,6.2866376851338455,5.7798542377675295
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,27,6.790151563982107,5.603622165483729
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,28,6.344899171750582,5.4708789190156395
+RemaNet (rho_j(|z|) only),abl_zpath,val,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl,29,7.7288294889631715,6.710839168589561
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,0,3.740619907978709,3.016664261843768
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,1,4.881123558357476,2.8511079763396427
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,2,3.202782513873641,2.84482211637234
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,3,4.343640045146126,2.8544161200746565
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,4,3.6294120764624602,2.9912636446395378
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,5,4.208785171811543,2.9747743460765985
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,6,3.8368393764931605,2.889105651865202
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,7,3.9309007771496276,2.9003016559801127
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,8,3.6288426029252436,2.950285634732061
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,9,4.594251728022243,2.837722045413308
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,10,4.351760124193672,2.8631607054784354
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,11,3.886769924464325,3.126875768313307
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,12,8.060325641999881,3.2474033967651628
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,13,4.7637148084532885,3.0112223468102295
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,14,4.452909674355138,3.003736839138781
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,15,4.775868604779442,2.77824256540065
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,16,3.750873123736037,2.999924208659836
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,17,8.327242063832639,3.23961499587888
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,18,3.658487575803931,2.958076308119972
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,19,3.573961562018324,2.83853418956735
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,20,4.574753962863981,2.9712130055081767
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,21,5.962889767916698,2.9755438184237435
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,22,4.53354379704034,3.161060218531303
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,23,3.969016081090903,3.022099343987395
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,24,5.082934341707293,2.9435442417480258
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,25,4.179116887601704,3.0882081502632106
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,26,4.689408414068226,2.8495956300916983
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,27,4.152278794670246,2.9762139273192307
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,28,4.340790690995436,2.92622533162817
+SUBNET (current input),subnet_ft,test,subnet_deepsi_nx16_h128_na50_lr1e-03_ft_E67v_lbfgs,29,5.315141221233889,2.870218007932991
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,0,9.214127354829225,8.400038847163565
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,1,10.399530865819775,8.276407815052956
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,2,9.294939440692774,7.0523660981015315
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,3,8.693764996456324,6.921119587348784
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,4,10.16198543250061,8.286463048941467
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,5,9.57860767676343,8.672298423848133
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,6,10.12975593485662,8.376026318453839
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,7,8.996204487884375,7.559807256796685
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,8,9.345897305930858,8.074713678307214
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,9,9.386131351128702,8.40804589250439
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,10,9.492763704134981,8.022897404875375
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,11,9.413345583271344,8.127185131089414
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,12,8.58207708530474,6.881564711310808
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,13,9.441945779058512,6.686275020479426
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,14,9.941623069856583,8.03980240822619
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,15,9.11845339807197,8.408687694798788
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,16,8.303511134952007,6.9032283358895885
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,17,9.282771568909748,8.586048410217103
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,18,10.300443412618849,7.95085752981597
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,19,9.174559116944538,8.360848538375723
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,20,9.443054431844832,8.060111460716026
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,21,8.56084031903951,7.027563274432573
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,22,12.33372816192387,7.129256128995355
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,23,10.470421948366294,6.8137244393589675
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,24,9.379317910272729,8.20600489243543
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,25,9.421539270170946,8.409207181828094
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,26,9.58559808767888,8.397761543265924
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,27,9.412079703759732,8.071092860166287
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,28,10.51759357735685,8.594295725847006
+RemaNet (no relaxation),abl_none,test,hystport_relax-none_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,29,9.44936573555847,7.881390327390642
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,0,4.455938070264027,3.6134639410953957
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,1,4.717837069523678,4.3035137774698535
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,2,4.682678568146573,3.955040947316566
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,3,4.859430655015289,3.7244084167676035
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,4,4.341607954497789,3.6930911214314572
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,5,4.343325219526173,3.7959804295519737
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,6,4.201838924914588,4.13369258973066
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,7,4.2942841508656,4.079058775777653
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,8,4.622359375140604,4.525011531331942
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,9,4.43653404903629,4.2237300493246375
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,10,4.731411388409304,3.5967362762241555
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,11,4.730044072710198,4.096625603521776
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,12,4.447167513592282,4.26529142913675
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,13,4.4821077557104685,3.9207186312934628
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,14,3.9644238242107535,3.509232270667229
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,15,5.139231618236748,3.836010378179647
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,16,4.579433221513256,3.603185617657306
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,17,4.230358972519308,3.820961951925208
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,18,4.55279490597065,3.567289283960886
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,19,4.677953387011521,3.9257438099983433
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,20,4.45078534423752,3.700957895356203
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,21,4.371382178771222,4.377517278645434
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,22,4.580883545044878,3.4626688865517488
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,23,4.497919735323273,3.415852821651435
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,24,4.494762638533275,4.568444456632704
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,25,4.948206295890955,4.462764339255634
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,26,4.988639740538434,4.614728313988082
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,27,4.5436136536800085,3.488077133632776
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,28,5.6023790572435095,4.095156751738517
+RemaNet (kappa_j > 0 at rest),abl_input,test,hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl,29,4.238201610276864,4.210947914986815
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,0,4.961101488268296,4.258986747063729
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,1,4.8598068265800505,3.9512507737879474
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,2,4.987104794863143,4.0858518979028
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,3,4.549816490025459,3.861060355905588
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,4,4.851678339458159,3.9148485031085714
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,5,5.335758381523843,3.9264018180639075
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,6,6.206905155006942,4.586227979887617
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,7,4.930613947910126,3.884471927050384
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,8,5.107529877138161,4.3317944866219795
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,9,5.014815983763247,4.497144006040885
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,10,5.297780383376981,4.038990216908273
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,11,4.935987290078168,4.026092455807324
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,12,5.654601705231495,4.633151025757153
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,13,4.321340881228495,3.8086235890561575
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,14,5.312393510735745,4.148949110495288
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,15,5.879754385336488,4.764830944123382
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,16,6.742784950051729,5.882805142653262
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,17,5.8118694154272745,4.770492540061612
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,18,5.520807025135687,4.569301328432952
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,19,5.199866652211637,3.8270845027775375
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,20,7.33304712206136,5.199687972962409
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,21,5.196802024219598,3.9834471919516985
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,22,6.1252038792894234,5.369900335746955
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,23,4.876508318637367,4.060644786775294
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,24,5.006947273637155,4.222087041787795
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,25,5.111511370010082,4.047077738366149
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,26,6.231145557084656,4.772465851554875
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,27,5.193824881420671,3.9334137823503994
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,28,11.990198347378882,4.190588006446918
+RemaNet (no slope constraint),abl_free,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_hyst-free_vzero_lr3e-03_E67abl,29,6.054871522199325,5.576338468559102
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,0,4.7259616326354275,4.623736315978682
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,1,4.733469353232168,3.861968027645808
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,2,4.928051524885038,4.088134123121065
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,3,4.878668339194565,4.431630722145695
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,4,5.095996715396605,4.154374996493017
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,5,4.789684093159067,4.020647877969049
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,6,5.000049107423844,4.775401571174196
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,7,4.659070575729181,3.7012641460205415
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,8,5.341072808684221,4.354234129904874
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,9,4.917541058047036,4.445529475442816
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,10,4.59700834238628,4.282239529406854
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,11,4.832541920404531,3.7216801688401397
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,12,4.737174491637288,3.9172260172988085
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,13,4.8091337993877294,4.3633699224531375
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,14,4.63415547591499,4.424607674584204
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,15,4.96750714893318,3.828192328327744
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,16,4.577743370910761,4.4039912140413255
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,17,4.963910740608529,4.059443010400878
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,18,5.059231502995362,4.206279517562603
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,19,4.934927354582199,4.28425293103581
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,20,4.722613791407596,4.6294907704195545
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,21,4.467630833177161,4.107120057579455
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,22,4.699685687268158,4.02412105670717
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,23,4.912952927896508,5.513155577973559
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,24,4.811339252225815,4.197117132069821
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,25,4.567752501121424,4.190280997168248
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,26,4.734868369337955,4.247548997203922
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,27,5.040790791931202,5.051122699132983
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,28,4.7661692917435365,4.28533391415147
+RemaNet (quadratic storage),abl_quad,test,hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_storage-quad_vzero_lr3e-03_E67abl,29,4.692303942720318,4.600637568050446
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,0,6.296785690348978,5.7172362192329125
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,1,6.857961954184854,5.805731649625535
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,2,5.517616340159898,4.996384334632396
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,3,5.912772203180162,5.652536518353418
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,4,5.582859361886242,5.525550639816799
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,5,5.173144946008736,4.7726637553984
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,6,6.3595327106285175,6.037368274346977
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,7,6.028391417597755,6.62104767083467
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,8,6.474992304869562,6.223695581240294
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,9,6.0752499431867975,5.052384585474755
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,10,5.023075682371868,4.978799745853821
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,11,6.035839720547759,6.078471324755272
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,12,6.270609968938877,6.954401116643772
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,13,5.841729679348635,5.897608072322267
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,14,5.488669069527327,5.50023993531646
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,15,5.001791999932367,4.811357031057014
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,16,6.039477052441217,5.326661284626498
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,17,6.610551446054766,5.8768791057886345
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,18,5.184470194777109,5.017486071999607
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,19,5.628918793750281,5.374041228130237
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,20,6.19622306468411,6.856465438101053
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,21,6.253999899911957,5.711475798445321
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,22,5.943429717742747,5.737256430878457
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,23,5.439294016152379,5.580851609925207
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,24,5.8696013037643215,6.26426342032553
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,25,6.09727153529948,6.511019088360759
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,26,6.612469124315272,6.515220647172824
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,27,6.170774273341837,5.498519965659781
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,28,5.8203469447504395,5.540130352278715
+RemaNet (rho_j(|z|) only),abl_zpath,test,hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67abl,29,5.365197894817588,5.887567471980563
+Spencer et al.,spencer,fixed,mr_spencer,0,14.26197977342817,11.620127636312876
+Spencer et al.,spencer,fixed,mr_spencer,1,11.250034261419172,9.787587598051646
+Spencer et al.,spencer,fixed,mr_spencer,2,10.924996305447914,9.62880444326978
+Spencer et al.,spencer,fixed,mr_spencer,3,10.555664452528159,9.784303914499343
+Spencer et al.,spencer,fixed,mr_spencer,4,11.237142421402986,9.809705451597964
+Spencer et al.,spencer,fixed,mr_spencer,5,14.247620861918648,11.61646770967948
+Spencer et al.,spencer,fixed,mr_spencer,6,9.037124769260458,8.876298382393308
+Spencer et al.,spencer,fixed,mr_spencer,7,11.61888451684055,9.303853543574375
+Spencer et al.,spencer,fixed,mr_spencer,8,11.590412379869035,9.295082800490846
+Spencer et al.,spencer,fixed,mr_spencer,9,11.389256957016423,9.931784479078718
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,0,11.16402338667874,9.35289514557453
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,1,10.070616102859756,9.365561716548148
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,2,9.262381717374948,8.900297651956565
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,3,9.720104569242748,9.388568543609658
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,4,10.22523904885384,9.025651981949533
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,5,10.6269271552538,9.480069363879561
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,6,10.558288301084534,9.579658918187985
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,7,12.19991783794168,9.901698300929322
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,8,10.70728882957502,9.23503136100803
+Bouc-Wen + viscous,bw,fixed,mr_boucwen,9,11.612908945116265,9.301360656846757
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,0,9.46189037834137,4.821144744300594
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,1,9.747896235973235,4.5881382048563495
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,2,9.06863305717663,5.02914259924247
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,3,8.368243115520213,4.665748760163226
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,4,10.665886203811016,4.35021197082524
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,5,8.272869041948566,4.963390809514752
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,6,10.588548267022269,4.445036598516213
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,7,9.869143923497592,4.646384374326488
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,8,12.3010360685097,4.555215444910836
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,9,9.560287840129847,4.869228004707861
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,10,8.792724736979993,5.227570412893323
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,11,9.852802604208504,5.0746721181762595
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,12,7.496897544002342,4.845565722987364
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,13,9.405320666205702,5.1175594625679
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,14,8.601026834793926,4.9359588698014
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,15,9.469140883565554,5.173382258700131
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,16,9.933309245681146,4.8213723403702815
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,17,8.412856616847744,5.261167519917614
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,18,10.362432543027174,4.872050777755988
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,19,9.068717647172523,4.784616619302478
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,20,10.895078490907467,4.5593371994476035
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,21,9.704616997170056,4.654309133975534
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,22,10.00037038209035,4.735691109406217
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,23,9.645374091719807,4.73684782216279
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,24,11.12719977970904,4.9429430602712925
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,25,11.441235329122126,4.7867200984475184
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,26,9.689301034915061,5.000297253711602
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,27,8.857959516361989,4.923262317069275
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,28,8.545808474647433,4.460999179376819
+Kirchgassner circuit,kirch_hyper,val,kirch_hyper_hidden-32_viscous-True_vzero_lr1e-02_E67v,29,8.246192328611379,4.867403913889877
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,0,8.489518091340402,7.37967022805007
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,1,8.484054124496206,7.379377907683852
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,2,8.493310946753232,7.384516695876454
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,3,8.635632564837762,7.364800083627947
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,4,8.495787724089428,7.386454211164946
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,5,8.48501735077093,7.381940415370337
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,6,8.492918672268633,7.391918807119022
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,7,8.729603528379988,7.171105930607615
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,8,8.496525547073869,7.377069151281465
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,9,8.811617180162216,7.233734593663748
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,10,8.493890753658995,7.3886734292887315
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,11,8.55883185647018,7.333748905303174
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,12,8.535601977686381,7.379676563631555
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,13,8.638879531363465,7.280676575355566
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,14,8.526094341767323,7.370067148471245
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,15,8.48678168752256,7.380999234031799
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,16,8.486195623085987,7.383622781128502
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,17,8.497835200192588,7.380473806130141
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,18,8.497790495590943,7.371308138215894
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,19,8.485476372355087,7.383866010212895
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,20,8.613964191386495,7.371716457995807
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,21,8.49216347048199,7.389515278952145
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,22,8.522193413315918,7.381160614838836
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,23,8.49575733245903,7.381281329484291
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,24,8.487895272117694,7.381528839417308
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,25,8.7158368511608,7.345445683609023
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,26,8.482357847286613,7.383236778923647
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,27,8.502631474753851,7.400161597584256
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,28,8.491158918596778,7.382397932488517
+Passive equivalent circuit,kirch_passive,val,kirch_passive_n_play-48_viscous-True_vzero_lr1e-02_E67v,29,8.49203492416518,7.386139705096785
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,0,11.649860323098771,7.68000200101704
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,1,10.538341538745899,7.406737125576676
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,2,10.773272916510232,7.53662038163297
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,3,10.793299072562375,7.453280158698992
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,4,10.788273902583896,7.460318736195256
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,5,10.622329112446113,7.5127746620552
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,6,10.650200990397753,7.308718482029786
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,7,10.564029915857823,7.388576112052351
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,8,10.62242829904874,7.4232724553481075
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,9,12.014051572672246,7.925375875532568
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,10,10.592453889005542,7.35683774573672
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,11,10.925674095322835,7.476080231752387
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,12,11.845546797850929,7.7324690608679045
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,13,11.512142349891507,7.6866835029128735
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,14,11.508423314481657,7.721482146354824
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,15,11.759665449898527,7.806207276149971
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,16,10.818407664148602,7.266781459663693
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,17,10.67878070783139,7.313006780939867
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,18,11.456163317292054,7.6075409052413265
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,19,11.182785104260313,7.530937092025994
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,20,11.902567198736694,8.776267151058477
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,21,11.19564202577826,7.586923988720343
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,22,10.642313378175464,7.341338486719883
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,23,12.301032492256475,7.952153898266737
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,24,12.344880710374648,7.983068653916594
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,25,11.313324831030807,7.630487862376411
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,26,10.537783054230125,7.353279527107168
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,27,10.92050818523998,7.316340879788958
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,28,10.719494635671332,7.391075843089171
+Classical equivalent circuit,kirch_classical,val,kirch_classical_n_play-12_viscous-True_vzero_lr3e-03_E67v,29,10.571404124872892,7.318738986442132

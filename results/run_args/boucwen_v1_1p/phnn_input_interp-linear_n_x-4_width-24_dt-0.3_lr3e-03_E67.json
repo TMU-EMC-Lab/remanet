@@ -1,0 +1,57 @@
+{
+ "run": "runs_e67/boucwen_v1_1p/phnn_input_interp-linear_n_x-4_width-24_dt-0.3_lr3e-03_E67/s0",
+ "args": {
+  "data": "boucwen_v1_1p",
+  "model": "phnn",
+  "model_kw": "{\"input_interp\":\"linear\",\"n_x\":4,\"width\":24,\"dt\":0.3}",
+  "n_x": 2,
+  "n_lag": 50,
+  "T": 100,
+  "batch": 128,
+  "device": "cpu",
+  "lr": 0.003,
+  "epochs": 100,
+  "iters_per_epoch": 100,
+  "seed": 0,
+  "out": null,
+  "tag": "",
+  "force": false,
+  "double": true,
+  "compile": false,
+  "chunks": 1,
+  "wd": 0.0,
+  "init": null,
+  "stacked": {
+   "n": 10,
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "lrs": [
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.003
+   ],
+   "device": "cuda:0",
+   "graph": true,
+   "device_name": "NVIDIA H200 NVL",
+   "fuse": true,
+   "var": null
+  }
+ }
+}

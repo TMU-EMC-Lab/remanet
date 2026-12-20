@@ -1,0 +1,34 @@
+{
+  "title": "Code and results for \"Discrete-Time Passive Neural Hysteresis Models With Rest-State Retention and Relaxation\"",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Code, data-generation scripts, per-trial verification records, hyperparameter selection logs, and aggregated results for \"Discrete-Time Passive Neural Hysteresis Models With Rest-State Retention and Relaxation\" by T. Sakai, R. Oshio, and Y. Suzuki (submitted to IEEE Access, 2026). See README.md for contents and usage.",
+  "creators": [
+    {
+      "name": "Sakai, Tomohiro",
+      "affiliation": "Graduate School of Systems Design, Tokyo Metropolitan University",
+      "orcid": "0009-0003-4552-0309"
+    },
+    {
+      "name": "Oshio, Reon",
+      "affiliation": "Graduate School of Systems Design, Tokyo Metropolitan University"
+    },
+    {
+      "name": "Suzuki, Yukihisa",
+      "affiliation": "Graduate School of Systems Design, Tokyo Metropolitan University"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "Bouc-Wen model",
+    "discrete gradient",
+    "hysteresis",
+    "magnetorheological damper",
+    "neural networks",
+    "passivity",
+    "port-Hamiltonian systems",
+    "system identification"
+  ],
+  "language": "eng"
+}
