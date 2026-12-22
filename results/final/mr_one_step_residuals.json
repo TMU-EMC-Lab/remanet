@@ -1,0 +1,319 @@
+{
+ "tol": 1e-06,
+ "n_configurations": 168,
+ "models": {
+  "remanet_val": {
+   "label": "RemaNet",
+   "condition": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 2.2149905584662477e-16,
+    "max_J": 1.7763568394002505e-15,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "cumulative": {
+    "max_over_Eref": -1.4514354624401252e-06,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "structure_excess_max_over_Eref": -3.5956442452193314e-06,
+   "rest_force_minus_F0_N": {
+    "min": 0.0,
+    "max": 0.0
+   },
+   "jump_handler": {
+    "n_steps": 0,
+    "one_step_max_over_Eref": null,
+    "one_step_max_J": null
+   }
+  },
+  "ren_val": {
+   "label": "Passive REN",
+   "condition": "ren_passive_n_x-16_n_v-64_act-tanh_lr3e-02_E67v",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 2.175755533241622e-16,
+    "max_J": 1.7763568394002505e-15,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "cumulative": {
+    "max_over_Eref": -6.285716518817247e-07,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "structure_excess_max_over_Eref": -3.832825130168802e-06,
+   "rest_force_minus_F0_N": {
+    "min": 0.0,
+    "max": 0.0
+   },
+   "jump_handler": {
+    "n_steps": 0,
+    "one_step_max_over_Eref": null,
+    "one_step_max_J": null
+   }
+  },
+  "dmlp_val": {
+   "label": "DMLP",
+   "condition": "dmlp_layers-2_n_x-4_width-32_x_scale-0.3_vzero_lr1e-02_E67v",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 1.9693377828156435e-16,
+    "max_J": 1.7763568394002505e-15,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "cumulative": {
+    "max_over_Eref": -1.2536709848265014e-06,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "structure_excess_max_over_Eref": -2.639758229644562e-06,
+   "rest_force_minus_F0_N": {
+    "min": 0.0,
+    "max": 0.0
+   },
+   "jump_handler": {
+    "n_steps": 0,
+    "one_step_max_over_Eref": null,
+    "one_step_max_J": null
+   }
+  },
+  "phnn_dg_val": {
+   "label": "pH NN (discrete gradient + correction)",
+   "condition": "phnn_dg_port_dg_iters-5_energy_fix-True_n_x-3_width-10_dt-0.3_vzero_lr1e-02_E67v",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 1.0374190105903836e-14,
+    "max_J": 8.881784197001252e-16,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "cumulative": {
+    "max_over_Eref": -1.0451354957397158e-06,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "structure_excess_max_over_Eref": 0.2266153180571702,
+   "rest_force_minus_F0_N": {
+    "min": -0.0028070100015504806,
+    "max": 19.705678839151695
+   },
+   "jump_handler": {
+    "n_steps": 3701,
+    "one_step_max_over_Eref": 3.846362857061803e-15,
+    "one_step_max_J": 4.440892098500626e-16
+   }
+  },
+  "pinn": {
+   "label": "PI model (nonnegative weights)",
+   "condition": "pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 2.1979216326067453e-16,
+    "max_J": 3.552713678800501e-15,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "cumulative": {
+    "max_over_Eref": -6.194388734785193e-12,
+    "n_trials_over_tol": 0,
+    "seeds_over_tol": []
+   },
+   "structure_excess_max_over_Eref": -1.4658683342819038e-05,
+   "rest_force_minus_F0_N": {
+    "min": 0.0,
+    "max": 0.0
+   },
+   "jump_handler": {
+    "n_steps": 0,
+    "one_step_max_over_Eref": null,
+    "one_step_max_J": null
+   }
+  },
+  "phnn_rk4_val": {
+   "label": "pH NN (RK4)",
+   "condition": "phnn_port_n_x-4_width-16_dt-0.3_vzero_lr1e-02_E67v",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 0.1632789085793618,
+    "max_J": 0.021290866773823303,
+    "n_trials_over_tol": 884,
+    "seeds_over_tol": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "cumulative": {
+    "max_over_Eref": 4.871488756966651,
+    "n_trials_over_tol": 182,
+    "seeds_over_tol": [
+     1,
+     3,
+     5,
+     6,
+     9
+    ]
+   },
+   "structure_excess_max_over_Eref": 3.65767335093416,
+   "rest_force_minus_F0_N": {
+    "min": -0.014068872908342911,
+    "max": 0.39666975030501384
+   },
+   "jump_handler": {
+    "n_steps": 0,
+    "one_step_max_over_Eref": null,
+    "one_step_max_J": null
+   }
+  },
+  "ddm_val": {
+   "label": "Okamoto et al.",
+   "condition": "ddm_port_dt-0.3_eps_P-1.0_n_x-2_width-16_reg-0.01_vzero_lr1e-02_E67v",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 105499417.37870272,
+    "max_J": 528676603.2127576,
+    "n_trials_over_tol": 1680,
+    "seeds_over_tol": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "cumulative": {
+    "max_over_Eref": 106381162.73883092,
+    "n_trials_over_tol": 1533,
+    "seeds_over_tol": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "structure_excess_max_over_Eref": 1353.370660054485,
+   "rest_force_minus_F0_N": {
+    "min": -65.39020765485706,
+    "max": 44.5313921913195
+   },
+   "jump_handler": {
+    "n_steps": 0,
+    "one_step_max_over_Eref": null,
+    "one_step_max_J": null
+   }
+  },
+  "vabl_free": {
+   "label": "RemaNet without the slope constraint",
+   "condition": "hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_hyst-free_vzero_lr3e-03_E67vabl",
+   "n_models": 10,
+   "n_trials": 1680,
+   "one_step": {
+    "max_over_Eref": 0.10347310401159847,
+    "max_J": 0.01925505277463646,
+    "n_trials_over_tol": 1629,
+    "seeds_over_tol": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "cumulative": {
+    "max_over_Eref": 12.391030162180009,
+    "n_trials_over_tol": 603,
+    "seeds_over_tol": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "structure_excess_max_over_Eref": 0.30214204201126243,
+   "rest_force_minus_F0_N": {
+    "min": 0.0,
+    "max": 0.0
+   },
+   "jump_handler": {
+    "n_steps": 7,
+    "one_step_max_over_Eref": -0.0014776455885779042,
+    "one_step_max_J": -0.02919772253801156
+   }
+  }
+ },
+ "physical_zero": {
+  "ren_val": {
+   "label": "Passive REN",
+   "one_step": {
+    "max_over_Eref": -1.2745149009467523e-09,
+    "n_trials_over_tol": 0
+   },
+   "cumulative": {
+    "max_over_Eref": -3.3459587825932966e-06,
+    "n_trials_over_tol": 0
+   },
+   "structure_excess_max_over_Eref": -8.746436227493886e-06
+  }
+ },
+ "earlier_run": {
+  "ddm_val": {
+   "n_trials_cumulative_over_tol": 1550,
+   "cumulative_max_over_Eref": 6689793.271842751,
+   "n_trials_structure_excess": 1208
+  },
+  "structure_excess_max_abs_difference": {
+   "remanet_val": 7.3e-16,
+   "ren_val": 1.8e-13,
+   "dmlp_val": 6.8e-16,
+   "phnn_dg_val": 2.37e-07,
+   "phnn_rk4_val": 8.2e-14,
+   "pinn": 1.1e-15,
+   "vabl_free": 1.5e-14
+  }
+ },
+ "ddm_rerun_n_trials_structure_excess": 1176,
+ "notes": [
+  "Provenance: these are the aggregated values of a recomputation of the closed-loop runs with the one-step residual recorded. The per-trial residuals are not bundled. `scripts/mr_closed_loop.py` now records the same quantities; on three trained models it gave identical per-trial values to the code used for this recomputation.",
+  "The recomputation reproduced the closed-loop results in `results/per_trial/` for every model except that of Okamoto et al. For that model some trials grow to 10^6–10^8 times E_ref and are sensitive to rounding: the cumulative count is 1,533 here (the value in the paper) and 1,550 in the earlier run, and the number of trials with structure-side excess is 1,176 here and 1,208 in the earlier run. The sets of trained models concerned are the same in both runs. Among the other models, the maximum structure-side excess of a trial differs by at most 2.4e-7 of E_ref between the two runs (discrete-gradient pH NN; at most 2e-13 for the rest). The jump handler of the discrete-gradient pH NN solved 3,701 samples here and 3,645 in the earlier run, which is the count quoted in the supplement.",
+  "The positive one-step maxima of RemaNet, passive REN, DMLP, the discrete-gradient pH NN, and the PI model with nonnegative weights (at most 1.0e-14 of E_ref, 3.6e-15 J) are rounding errors of the difference B_k − B_{k−1}.",
+  "PI model with nonnegative weights: storage S = Σ_j w_j z_j²/2 and C = 0.01 (r/g) σ_F σ_V Δt. `pi_nonneg_tables` and `kirch_mr_tables` were generated before this conversion was added to `scripts/mr_closed_loop.py` and therefore show no D_tot value for this model."
+ ]
+}

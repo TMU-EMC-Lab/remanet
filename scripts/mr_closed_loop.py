@@ -50,6 +50,10 @@
   成り立つよう選び（θ ∈ [0, 1]），次の状態は両側の状態 x⁻, x⁺ のうち蓄積 H の小さいほうにする。両側でそれぞれ
   s(y^± − F₀)Δq ≥ r(H(x^±) − H(x_k)) なので，凸結合の供給 ≥ r(θH(x⁻) + (1−θ)H(x⁺) − H(x_k)) ≥ r(min H(x^±) − H(x_k))。
   よって端子の不等式はこの標本でも成り立ち（Δq の差 1e-15 程度の丸めを除く），ループの残差は 0 になる。蓄積のないモデルは θ の大きい側の状態をとる
+モデル自身の 1 標本の残差の記録（既存の量は変えない）：累積の残差 B_k = C·(H(x_{k+1}) − H(x_0)) − Σ_{j≤k} C s(y_j − F₀)u_j に対して
+  b_k = B_k − B_{k−1} の最大（own_step_max_*）と，b_k，B_k が 1e-6·E_ref(k) を超えた標本の数。集計は scripts/e67_mr_one_step_residuals.py。
+  重みが非負の PI 型（PIPort，nonneg）にも蓄積 Σ w_j z_j²/2 と換算 C = 0.01·(r/g)·σ_F·σ_V·Δt を与える（HystPort と同じ形）。
+  results/final の pi_nonneg_tables と kirch_mr_tables は，この換算を入れる前の出力から作ったので，PI 型の D_tot は「–」のままである
 """
 from __future__ import annotations
 
@@ -183,7 +187,7 @@ class TorchWrap:
         self.dtype = torch.float64
         # 蓄積関数の換算（J）と F₀（正規化）
         self.C = None; self.y0 = None
-        if self.cls == "HystPort":
+        if self.cls == "HystPort" or (self.cls == "PIPort" and self.m.op.nonneg):   # 重みが非負の PI 型も同じ換算（蓄積は PIPort.energy）
             g, rr = float(torch.exp(self.m.log_g)), float(torch.exp(self.m.log_r))
             self.C = 0.01 * (rr / g) * st["ys"] * st["us"] * DT
             self.y0 = float(self.m.y0)
@@ -322,6 +326,10 @@ def simulate(W, cf, st, log=print):
     D_maxJ, DpM_maxJ, DpM_maxn, Dd_maxJ, Dd_maxn = ninf(), ninf(), ninf(), ninf(), ninf()
     S_own = torch.zeros(B, dtype=torch.float64)                     # モデル自身の端子の供給 Σ s(y − F₀)(u − u の 0) [J]
     B_maxJ, B_maxn = ninf(), ninf()
+    # 1 標本の残差 b_k = B_k − B_{k−1}（モデル自身の 1 標本の不等式。正なら破れ）。集計は scripts/e67_mr_one_step_residuals.py
+    B_prev = torch.zeros(B, dtype=torch.float64)
+    b_maxJ, b_maxn, b_incl_maxJ, b_incl_maxn = ninf(), ninf(), ninf(), ninf()
+    n_b_over, n_B_over, n_incl_cfg = (torch.zeros(B, dtype=torch.float64) for _ in range(3))
     c_sup = 0.01 * ys * us * DT                                     # 正規化した s(y − y₀)·u の和を J に直す係数
     fails = []                                                      # ニュートン法が収束しなかった求解（二分法に回した要素）
     n_incl = 0; n_nobracket = 0                                     # 包含の解（跳びを挟んだ）の数，区間が見つからなかった数
@@ -448,6 +456,14 @@ def simulate(W, cf, st, log=print):
                 S_own = S_own + torch.where(alive, torch.nan_to_num(sup, nan=0.0, posinf=0.0, neginf=0.0), zero_)
                 Bk = W.C * (Hk - H0) - S_own
                 B_maxJ, B_maxn = umax(B_maxJ, Bk), umax(B_maxn, Bk / Eref)
+                bk = torch.where(alive, torch.nan_to_num(Bk - B_prev, nan=0.0), zero_); B_prev = Bk
+                b_maxJ, b_maxn = umax(b_maxJ, bk), umax(b_maxn, bk / Eref)
+                n_b_over = n_b_over + (alive & (bk / Eref > TOL_D)).double(); n_B_over = n_B_over + (alive & (Bk / Eref > TOL_D)).double()
+                if incl:                                        # 跳びの処理を使った標本だけの最大
+                    im = torch.zeros(B, dtype=torch.bool); im[list(incl)] = True
+                    n_incl_cfg = n_incl_cfg + im.double()
+                    b_incl_maxJ = torch.where(im, umax(b_incl_maxJ, bk), b_incl_maxJ)
+                    b_incl_maxn = torch.where(im, umax(b_incl_maxn, bk / Eref), b_incl_maxn)
             if kk >= N_STEPS - 2 * win:
                 if kk < N_STEPS - win:
                     vsq_prev += vs**2
@@ -476,7 +492,10 @@ def simulate(W, cf, st, log=print):
             # 11-05 に足した列。_J はジュール，_norm はその時刻の E_ref(k) で割った値の，全標本での最大（最小）
             "Msig_max_J": Msig_maxJ, "Msig_min_J": Msig_minJ, "Msig_max_norm": Msig_maxn, "Msig_min_norm": Msig_minn,
             "Mabs_alive_J": mabs_alive, "D_max_J": D_maxJ, "DplusM_max_J": DpM_maxJ, "DplusM_max_norm": DpM_maxn,
-            "Ddamper_max_J": Dd_maxJ, "Ddamper_max_norm": Dd_maxn, "own_balance_max_J": B_maxJ, "own_balance_max_norm": B_maxn}
+            "Ddamper_max_J": Dd_maxJ, "Ddamper_max_norm": Dd_maxn, "own_balance_max_J": B_maxJ, "own_balance_max_norm": B_maxn,
+            # モデル自身の 1 標本の残差 b_k の最大と，b_k・B_k が TOL_D を超えた標本の数（蓄積関数の換算 C のないモデルでは None と 0）
+            "own_step_max_J": b_maxJ, "own_step_max_norm": b_maxn, "n_own_step_over": n_b_over, "n_own_balance_over": n_B_over,
+            "own_step_incl_max_J": b_incl_maxJ, "own_step_incl_max_norm": b_incl_maxn, "n_incl_steps": n_incl_cfg}
     vals = {kk_: L(v) for kk_, v in cols.items()}
     for i, c in enumerate(cf):
         r = dict(c)

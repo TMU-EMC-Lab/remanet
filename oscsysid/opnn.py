@@ -316,6 +316,14 @@ class PIPort(_OpPort):
         super().__init__(PIOp(n_ops, r_min, r_max, learn_r, nonneg), width=width, damping=damping, damp_layers=damp_layers,
                          spring=spring, sign=sign, g_init=g_init, n_path=n_path)
 
+    def energy(self, x):
+        """蓄積関数 S = Σ_j w_j z_j²/2（ばねがあれば ½k q² を足す）。重みが非負（nonneg）のときだけ定義する.
+        1 標本の不等式：r ΔS ≤ s(y_k − F₀)Δq_k，Δq_k = g u_k。正規化した供給 s(y − F₀)u の和と比べるときは r/g を掛ける（HystPort と同じ）."""
+        if not self.op.nonneg:
+            raise ValueError("重みの符号に制約のない PI 型には蓄積関数を定義しない")
+        S = self.op.storage(x[:, 1:])
+        return S if self.k_raw is None else S + 0.5 * F.softplus(self.k_raw) * x[:, :1]**2
+
 
 class PreisachPort(_OpPort):
     """preisach_port：粘性＋離散化した Preisach（n_levels 段）を，速度を積分した変位にかける."""
