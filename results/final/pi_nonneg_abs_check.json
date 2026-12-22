@@ -1,0 +1,51 @@
+{
+ "tol_rel": 1e-09,
+ "n_per": 200,
+ "rounding_scale": "2^-52 * |F0| * |dq|",
+ "summary": {
+  "port|n_path 1|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 10,
+   "viol_rel_max": 3.252549035758038e-05,
+   "viol_abs_at_rel_max": 1.420229513443282e-23,
+   "viol_abs_max": 5.237351837173968e-22,
+   "viol_abs_over_rounding_max": 0.49586049525828557,
+   "n_viol_direct_supply": 0,
+   "viol_rel_max_direct_supply": 0.0
+  },
+  "port|n_path 2|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 10,
+   "viol_rel_max": 3.252549035758038e-05,
+   "viol_abs_at_rel_max": 1.420229513443282e-23,
+   "viol_abs_max": 5.237351837173968e-22,
+   "viol_abs_over_rounding_max": 0.49586049525828557,
+   "n_viol_direct_supply": 0,
+   "viol_rel_max_direct_supply": 0.0
+  },
+  "port_spring|n_path 1|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 11,
+   "viol_rel_max": 1.0297458016424519e-05,
+   "viol_abs_at_rel_max": 4.426380450074153e-23,
+   "viol_abs_max": 1.3376702505364683e-21,
+   "viol_abs_over_rounding_max": 0.46362940244510337,
+   "n_viol_direct_supply": 0,
+   "viol_rel_max_direct_supply": 0.0
+  },
+  "port_spring|n_path 2|scale 10": {
+   "n_models": 200,
+   "n_models_viol": 2,
+   "n_viol": 11,
+   "viol_rel_max": 1.0297458016424519e-05,
+   "viol_abs_at_rel_max": 4.426380450074153e-23,
+   "viol_abs_max": 1.3376702505364683e-21,
+   "viol_abs_over_rounding_max": 0.46362940244510337,
+   "n_viol_direct_supply": 0,
+   "viol_rel_max_direct_supply": 0.0
+  }
+ }
+}

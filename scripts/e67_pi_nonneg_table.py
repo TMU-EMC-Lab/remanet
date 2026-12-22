@@ -138,7 +138,7 @@ def mr_rows(state):
     items = []
     if cur:
         c = P.cfg_of(m, cur["idx"])[3]
-        items.append(("今の PI 型（試験誤差で選んだ設定，原稿）", Path(P.dir_report(m, "mrdamper", "v", c, 0)).parent.name, "pi", "pi"))
+        items.append(("今の PI 型（試験誤差で選んだ設定，参考）", Path(P.dir_report(m, "mrdamper", "v", c, 0)).parent.name, "pi", "pi"))
     v = vs.get("pi_mr") or {}
     if v.get("report_cond"):
         items.append(("今の PI 型（検証誤差で選んだ設定）", v["report_cond"], v.get("closed_tag"), (v.get("closed_tag") or "") if v.get("changed") else "pi"))

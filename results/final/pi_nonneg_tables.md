@@ -31,6 +31,15 @@ scripts/e67_pi_nonneg.py（学習・選択・評価）と scripts/e67_pi_nonneg_
 | port_spring | n_path 2 | scale 3 | 200 | 0 | 0 | 1024000 | 0 | 0 |
 | port_spring | n_path 2 | scale 10 | 200 | 2 | 11 | 1024000 | 1.03e-05 | 0 |
 
+> **注記（公開にあたって追記）**：
+> - `osc_verlet` は，重みが**非負**の PI 型を，エネルギーの補正なしの陽的な Verlet 法で進めた版である。重みの符号に制約のない PI 型の結果ではない。破れは更新の式によるもので，同じ重みの条件でも離散勾配とエネルギーの補正を使う `osc_dg` では 0 件である。
+> - `port` と `port_spring`（速度入力）の相対の値は，v = r·ΔS − s(y − F₀)Δq を max(|r·ΔS|, |s(y − F₀)Δq|) で割ったものである。蓄積 S は分母に入れていない。
+> - 倍率 10 の 2/200 モデル（10〜11 刻み）の値は，浮動小数点の丸めである。確認の結果は `pi_nonneg_abs_check.json`（`python scripts/e67_pi_nonneg_check.py abs`）にある。
+>   - 相対の値が最大（3.25e-5）の刻みでの絶対値は 1.4e-23 である。破れとされた全刻みでの絶対値の最大は，`port` で 5.2e-22，`port_spring` で 1.3e-21 である。
+>   - 丸めは供給の y − F₀ の引き算で生じる。最大の刻みでは |F₀| ≈ 8 に対して |y − F₀| ≈ 3e-11 しかない。どの刻みの絶対値も，この引き算の丸めの目安 ε·|F₀|·|Δq|（ε = 2⁻⁵²）の 0.5 倍以下である。
+>   - F₀ を引かずに供給を r·f·Δq として直接計算すると，同じ 200 モデルで破れは 0 件になる。
+>   - この刻みでは S も r·ΔS と同じくらい小さいので，S を分母に加えても相対の値はほとんど変わらない（3.25e-5 が 3.0e-5 になる）。
+
 ## Bouc–Wen 1 周期
 
 重み非負の選択：1 段目の最良 pi_osc_nonneg-True_conservative-dg_dg_iters-2_energy_fix-True_input_interp-quadratic_n_ops-64_lr3e-03，延長 ['pi_osc_nonneg-True_conservative-dg_dg_iters-2_energy_fix-True_input_interp-quadratic_n_ops-128_lr3e-03', 'pi_osc_nonneg-True_conservative-dg_dg_iters-2_energy_fix-True_input_interp-quadratic_n_ops-64_lr1e-02']，上位 5 の 10 本の中央値（best_val_rmse）：n_ops-64_lr3e-03 0.0001067，n_ops-64_n_path-2_lr3e-03 0.0001065，n_ops-64_lr1e-02 0.0001067，n_ops-32_lr3e-03 0.0001064，n_ops-64_n_path-2_lr3e-04 0.0001065。選んだ設定 pi_osc_nonneg-True_conservative-dg_dg_iters-2_energy_fix-True_input_interp-quadratic_n_ops-32_lr3e-03（10 本の中央値 0.00010641756547529683）
@@ -61,7 +70,7 @@ scripts/e67_pi_nonneg.py（学習・選択・評価）と scripts/e67_pi_nonneg_
 
 | モデル | 設定（置き場） | パラメータ | 試験誤差 [N]（報告用） | 閉ループ 超過 / 持続 / 発散の seed（物理のゼロ） | 最大比 | 負の仕事 / 定常の数 | 仕事の最小（正規化） | 残る力 |
 |---|---|---|---|---|---|---|---|---|
-| 今の PI 型（試験誤差で選んだ設定，原稿） | pi_port_n_ops-64_vzero_lr3e-03_E67v | 469 | 8.25（7.96〜11.8）（30 本） | 0/0/0（10 seed） | <1 | 0 / 1120 | 0.712 | 1（1〜1） |
+| 今の PI 型（試験誤差で選んだ設定，参考） | pi_port_n_ops-64_vzero_lr3e-03_E67v | 469 | 8.25（7.96〜11.8）（30 本） | 0/0/0（10 seed） | <1 | 0 / 1120 | 0.712 | 1（1〜1） |
 | 今の PI 型（検証誤差で選んだ設定） | pi_port_n_ops-32_vzero_lr3e-02_E67v | 405 | 8.29（8.02〜8.48）（30 本） | 0/0/0（10 seed） | <1 | 0 / 1120 | 0.838 | 1（1〜1） |
 | PI 型（重み非負，速度の中心は物理の 0） | pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v | 469 | 8.49（8.17〜8.7）（30 本） | 0/0/0（10 seed） | <1 | 0 / 1120 | 0.728 | 1（1〜1） |
 

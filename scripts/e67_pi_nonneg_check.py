@@ -6,17 +6,24 @@
   random ：乱数のパラメータで 1 刻みの不等式の破れを数える（RemaNet の scripts/stress_random_params.py の random と同じ考え方）
     pi_osc（力 → 変位，conservative="dg"，dg_iters 2，energy_fix，input_interp quadratic，n_path 1・2）：
       v_k = E(x_{k+1}) − E(x_k) − 供給_k（E = ½p² + V(q) + Σ w z²/2，供給は step(return_supply=True)）。比べのため Verlet の版も
+      （osc_verlet：同じく重みが非負の PI 型を，エネルギーの補正なしの陽的な Verlet で進める版。重みの符号が自由な PI 型ではない）
     pi_port（速度 → 力，ばねあり・なし，n_path 1・2）：v_k = r(ΔS + Δ(½k q²)) − s(y_k − F₀)Δq_k
     重み：nn.Linear は既定の初期化の範囲 U(−b, b) を scale 倍に広げて引き直し，ほかのパラメータ（log_r，w_raw，B，log_g など）は
       既定の値に N(0, (0.5·scale)²) を足す（stress_random_params と同じ）。scale = 1, 3, 10
     入力：周期 256 点のランダムな位相の multisine（正規化，102 成分，RMS 3 と 10），静止（全状態 0）から 10 周期
-    破れ：v_k > 1e-9 × max(|E_k|, |E_{k+1}|, |供給_k|, 1e-300)（RemaNet の試験と同じ相対のしきい値）
+    破れ：pi_osc は v_k > 1e-9 × max(|E_k|, |E_{k+1}|, |供給_k|, 1e-300)（RemaNet の試験と同じ相対のしきい値）。
+      pi_port は v_k > 1e-9 × max(|r·ΔS|, |供給_k|, 1e-300)（分母に蓄積そのものを入れない，より厳しい尺度）
+  abs    ：random の pi_port で scale = 10 のとき 2/200 モデルに出る相対の値（最大 3.25e-5）が丸めであることの確認。同じモデルと入力で
+    回し直し，破れとされた刻みの絶対値と，供給の y − F₀ の引き算の丸めの目安 ε·|F₀|·|Δq|（ε = 2⁻⁵²）を比べる。さらに，F₀ だけを 0 に
+    した同じモデル（状態の動きは同じ）で供給を r·f·Δq として直接計算し，破れが消えることを見る
   python scripts/e67_pi_nonneg_check.py repro --orig <書き換え前の opnn.py>
   python scripts/e67_pi_nonneg_check.py random [--n 200] [-P 16] --out runs_e67/_pi_nonneg/random_check.json
+  python scripts/e67_pi_nonneg_check.py abs [--n 200] [-P 16] --out runs_e67/_pi_nonneg/abs_check.json      # 約 2 分（5 プロセス）
 """
 from __future__ import annotations
 
 import argparse
+import copy
 import importlib.util
 import json
 import math
@@ -143,6 +150,67 @@ def cmd_random(a):
         print(k, d, flush=True)
 
 
+def one_abs(job):
+    """pi_port，scale = 10：random と同じモデルと入力で，破れとされた刻みの絶対値と丸めの目安を返す."""
+    n_path, extra, idx = job
+    torch.set_num_threads(1)
+    torch.set_default_dtype(torch.float64)
+    import oscsysid.models  # noqa: F401
+    from oscsysid.opnn import PIPort
+    scale, eps = 10, 2.0**-52
+    U = torch.as_tensor(np.stack([multisine(256, 1 / 256, 0.4, r, 10, 7) for r in (3.0, 10.0)], 1))
+    out = {"n_viol": 0, "rel_max": -math.inf, "abs_max": -math.inf, "abs_at_rel_max": None, "abs_over_rounding_max": -math.inf,
+           "n_viol_direct": 0, "rel_max_direct": -math.inf}
+    with torch.no_grad():
+        model = PIPort(1, 1, n_ops=16, nonneg=True, n_path=n_path, spring=(extra == "spring")).double()
+        randomize(model, scale, 2_000_003 * SCALES.index(scale) + idx)
+        r_, F0 = float(torch.exp(model.log_r)), float(model.y0)
+        direct = copy.deepcopy(model); direct.y0.zero_()          # 出力が s·r·f そのものになる（状態の更新は y0 によらない）
+        x = torch.zeros(2, model.n_x, dtype=torch.float64)
+        for k in range(U.shape[0]):
+            u = U[k][:, None]
+            y, y_d, x1 = model.output(x, u), direct.output(x, u), model._parts(x, u)[1]
+            dq = x1[:, :1] - x[:, :1]
+            dS = model.op.storage(x1[:, 1:]) - model.op.storage(x[:, 1:])
+            if model.k_raw is not None:
+                dS = dS + 0.5 * float(nn.functional.softplus(model.k_raw)) * (x1[:, :1]**2 - x[:, :1]**2)
+            for sup, dst in ((model.sign * (y - F0) * dq, ""), (model.sign * y_d * dq, "_direct")):
+                v = r_ * dS - sup
+                rel = v / torch.maximum((r_ * dS).abs(), sup.abs()).clamp_min(1e-300)
+                hit = rel > TOL_REL
+                out["n_viol" + dst] += int(hit.sum()); out["rel_max" + dst] = max(out["rel_max" + dst], float(rel.max()))
+                if dst == "" and bool(hit.any()):
+                    j = int(rel.argmax())
+                    if out["abs_at_rel_max"] is None or float(rel[j]) >= out["rel_max"]:
+                        out["abs_at_rel_max"] = float(v[j])
+                    out["abs_max"] = max(out["abs_max"], float(v[hit].max()))
+                    out["abs_over_rounding_max"] = max(out["abs_over_rounding_max"], float((v[hit] / (eps * abs(F0) * dq[hit].abs())).max()))
+            x = x1
+    return {"n_path": n_path, "extra": extra, "idx": idx, **out}
+
+
+def cmd_abs(a):
+    jobs = [(npth, extra, i) for extra in ("", "spring") for npth in (1, 2) for i in range(a.n)]
+    with Pool(a.P) as pool:
+        res = pool.map(one_abs, jobs, chunksize=4)
+    S = {}
+    for extra in ("", "spring"):
+        for npth in (1, 2):
+            rs = [r for r in res if r["extra"] == extra and r["n_path"] == npth]
+            hit = [r for r in rs if r["n_viol"]]
+            top = max(hit, key=lambda r: r["rel_max"]) if hit else None
+            S[f"port{'_spring' if extra else ''}|n_path {npth}|scale 10"] = {
+                "n_models": len(rs), "n_models_viol": len(hit), "n_viol": sum(r["n_viol"] for r in rs),
+                "viol_rel_max": max(r["rel_max"] for r in rs), "viol_abs_at_rel_max": top and top["abs_at_rel_max"],
+                "viol_abs_max": max((r["abs_max"] for r in hit), default=None),
+                "viol_abs_over_rounding_max": max((r["abs_over_rounding_max"] for r in hit), default=None),
+                "n_viol_direct_supply": sum(r["n_viol_direct"] for r in rs), "viol_rel_max_direct_supply": max(r["rel_max_direct"] for r in rs)}
+    out = Path(a.out); out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"tol_rel": TOL_REL, "n_per": a.n, "rounding_scale": "2^-52 * |F0| * |dq|", "summary": S}, indent=1) + "\n")
+    for k, d in S.items():
+        print(k, d, flush=True)
+
+
 def cmd_repro(a):
     torch.set_num_threads(1)
     spec = importlib.util.spec_from_file_location("oscsysid.opnn_orig", a.orig)
@@ -188,10 +256,10 @@ def cmd_repro(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["repro", "random"])
+    ap.add_argument("cmd", choices=["repro", "random", "abs"])
     ap.add_argument("--orig", default=None)
     ap.add_argument("--n", type=int, default=200)
     ap.add_argument("-P", type=int, default=16)
     ap.add_argument("--out", default="runs_e67/_pi_nonneg/random_check.json")
     a = ap.parse_args()
-    {"repro": cmd_repro, "random": cmd_random}[a.cmd](a)
+    {"repro": cmd_repro, "random": cmd_random, "abs": cmd_abs}[a.cmd](a)

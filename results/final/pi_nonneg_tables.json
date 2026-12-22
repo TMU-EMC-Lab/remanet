@@ -3234,7 +3234,7 @@
  ],
  "mr": [
   {
-   "model": "今の PI 型（試験誤差で選んだ設定，原稿）",
+   "model": "今の PI 型（試験誤差で選んだ設定，参考）",
    "cond": "pi_port_n_ops-64_vzero_lr3e-03_E67v",
    "n_params": 469,
    "test_rmse": [
