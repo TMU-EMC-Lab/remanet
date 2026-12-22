@@ -4,7 +4,7 @@
 scripts/e67_paper_aggregates.py の main から sec6(L, J) を呼ぶ。中身：
   6.1 選ばれた設定（3 節の chosen と同じ形。規模・学習率・項目・10 本の検証誤差の中央値・パラメータ数）。非負の PI 型も
   6.2 RemaNet（検証誤差で選んだ設定）のパラメータの内訳
-  6.3 RemaNet の不等式 (mr-passive) の残差の最大（基準エネルギーに対する比）と代数ループの処理の回数
+  6.3 RemaNet の構造の側のエネルギーの超過 D_max_norm の最大（基準エネルギーに対する比）と代数ループの処理の回数
   6.4 周期入力の試験で集計から外した実行の数（モデルごと，理由別）
   6.5 速度の中心化と，物理的なゼロで接続したときの超過・持続・発散の seed 数と最大比
   6.6 離散勾配の pH NN の跳びの処理（包含の解）を使った標本の数と，超過が起きた条件で使われたか
@@ -164,11 +164,11 @@ def closed_summary(tag):
 
 def s63(L, J):
     V = rj(VALSEL) or {}
-    L += ["### 6.3 RemaNet の不等式 (mr-passive) の残差と代数ループの処理（閉ループ，seed 0〜9，168 配置 × 2 通りのゼロ）", "",
-          "残差は D_max_norm（max_k [E_s(k) − E_s(0) − W_ext(k) − C(H(k) − H(0)) + …] を基準エネルギー E_ref(k) で割った値）の全行・全標本での最大。"
-          "正なら不等式が破れている。", ""]
+    L += ["### 6.3 RemaNet の構造の側のエネルギーの超過（D_max_norm）と代数ループの処理（閉ループ，seed 0〜9，168 配置 × 2 通りのゼロ）", "",
+          "超過は D_max_norm（max_k [E_s(k) − E_s(0) − W_ext(k)] を基準エネルギー E_ref(k) で割った値）の全行・全標本での最大。"
+          "正なら構造のエネルギーが上限を超えている。", ""]
     o = {}
-    for lab, tag in (("検証誤差で選んだ設定（主）", (V.get("rema_mr_sq_e001") or {}).get("closed_tag")), ("テスト誤差で選んだ設定（前の原稿）", "remanet")):
+    for lab, tag in (("検証誤差で選んだ設定（主）", (V.get("rema_mr_sq_e001") or {}).get("closed_tag")), ("テスト誤差で選んだ設定（参考）", "remanet")):
         c = closed_summary(tag)
         if c is None:
             L.append(f"- {lab}：結果がない"); continue
@@ -298,7 +298,7 @@ def s68(L, J):
     for pk, ja in (("rema_mr_sq_e001", "提案"), ("pi_mr", "PI 型")):
         rep = (S.get(f"mrdamper|{pk}|v") or {}).get("report") or {}
         if rep.get("dirs"):
-            lab.setdefault(Path(rep["dirs"][0]).parent.name, f"{ja}（テスト誤差で選んだ設定，前の原稿）")
+            lab.setdefault(Path(rep["dirs"][0]).parent.name, f"{ja}（テスト誤差で選んだ設定，参考）")
     conds = sorted({f.name[len("small_mr_"):].rsplit("_s", 1)[0] for f in (R67 / "_mr_hold").glob("small_mr_*_s*.json")})
     L += ["### 6.8 残る力（速度 0 で 1000 s 保持したあと，seed 0〜9）", "",
           "値は seed ごとの |F(1000 s) − F₀| / |F_stop − F₀| の中央値（止めたときの力が F₀ から 1 N 以上離れた条件だけ）の，seed の中央値（最小〜最大）。"
@@ -317,7 +317,7 @@ def s68(L, J):
 
 
 def sec6(L, J):
-    L += ["## 6. MR ダンパ：検証誤差で選んだ設定（原稿の主）の値（scripts/e67_paper_aggregates_valsel.py）", ""]
+    L += ["## 6. MR ダンパ：検証誤差で選んだ設定（論文で報告する設定）の値（scripts/e67_paper_aggregates_valsel.py）", ""]
     J6 = {}
     for f in (s61, s62, s63, s64, s65, s66, s67, s68):
         try:

@@ -161,7 +161,7 @@ def cmd_status():
 
 
 def cmd_table():
-    """主と 5 つの型を，選び直した設定（主）と今の原稿の設定（テスト誤差で選んだもの，*_E67abl）で並べる
+    """主と 5 つの型を，選び直した設定（主）とテスト誤差で選んだ設定（参考，*_E67abl）で並べる
     （runs_e67/_final/mr_ablation_valsel.md と .json）。試験誤差は 30 seed，閉ループ・負の仕事・残る力は seed 0〜9."""
     import os
     import statistics as st_
@@ -204,10 +204,10 @@ def cmd_table():
         R["val"][v] = one(cond, f"vabl_{v}", f"vabl_{v}")
         R["test"][v] = one(old[v], f"abl_{v}", f"abl_{v}")
     L = ["# MR ダンパ：設計要素を外した型（自動生成：scripts/e67_valsel_ablation.py table）", "",
-         f"主の設定を検証誤差で選び直した RemaNet（{cmain}）にして学習し直したもの（主）と，今の原稿の主（テスト誤差で選んだ {o['test_rule_choice']}）の"
-         "もの（補足）。試験誤差と検証誤差は 30 seed の中央値（最小〜最大）[N]。閉ループと負の仕事は seed 0〜9（scripts/e67_mr_closed_table.py と同じ定義）。"
+         f"主の設定を検証誤差で選び直した RemaNet（{cmain}）にして学習し直したもの（論文で報告する設定）と，テスト誤差で選んだ設定（{o['test_rule_choice']}）の"
+         "もの（選び方への感度を見るための参考）。試験誤差と検証誤差は 30 seed の中央値（最小〜最大）[N]。閉ループと負の仕事は seed 0〜9（scripts/e67_mr_closed_table.py と同じ定義）。"
          "残る力は速度 0 で 1000 s 保持したあとの力の残り（scripts/e55_ablation.py の mr_hold と同じ：seed ごとの中央値，その seed の中央値（最小〜最大））。", ""]
-    for which, title in (("val", "主の設定を検証誤差で選んだもの（主）"), ("test", "今の原稿の主（テスト誤差で選んだもの，補足）")):
+    for which, title in (("val", "主の設定を検証誤差で選んだもの（論文で報告する設定）"), ("test", "主の設定をテスト誤差で選んだもの（参考）")):
         L += [f"## {title}", "", "| 型 | 条件 | パラメータ数 | seed | 試験誤差 [N] | 検証誤差 [N] | 超過 | 持続 | 発散 | 最大比 | 負の仕事 | 残る力（seed） |",
               "|---|---|---|---|---|---|---|---|---|---|---|---|"]
         for v in ["main"] + list(C):

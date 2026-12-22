@@ -1,8 +1,8 @@
 # MR ダンパ：設計要素を外した型（自動生成：scripts/e67_valsel_ablation.py table）
 
-主の設定を検証誤差で選び直した RemaNet（hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v）にして学習し直したもの（主）と，今の原稿の主（テスト誤差で選んだ hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03）のもの（補足）。試験誤差と検証誤差は 30 seed の中央値（最小〜最大）[N]。閉ループと負の仕事は seed 0〜9（scripts/e67_mr_closed_table.py と同じ定義）。残る力は速度 0 で 1000 s 保持したあとの力の残り（scripts/e55_ablation.py の mr_hold と同じ：seed ごとの中央値，その seed の中央値（最小〜最大））。
+主の設定を検証誤差で選び直した RemaNet（hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v）にして学習し直したもの（論文で報告する設定）と，テスト誤差で選んだ設定（hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03）のもの（選び方への感度を見るための参考）。試験誤差と検証誤差は 30 seed の中央値（最小〜最大）[N]。閉ループと負の仕事は seed 0〜9（scripts/e67_mr_closed_table.py と同じ定義）。残る力は速度 0 で 1000 s 保持したあとの力の残り（scripts/e55_ablation.py の mr_hold と同じ：seed ごとの中央値，その seed の中央値（最小〜最大））。
 
-## 主の設定を検証誤差で選んだもの（主）
+## 主の設定を検証誤差で選んだもの（論文で報告する設定）
 
 | 型 | 条件 | パラメータ数 | seed | 試験誤差 [N] | 検証誤差 [N] | 超過 | 持続 | 発散 | 最大比 | 負の仕事 | 残る力（seed） |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 2 次の蓄積関数 | hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_storage-quad_vzero_lr3e-03_E67vabl | 575 | 30 | 4.62（4.36〜4.82） | 4.01（3.53〜4.62） | 0 | 0 | 0 | <1 | 0/1120 | 1（1〜1）（10） |
 | |z| だけの緩和 | hystport_relax-zpath_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67vabl | 592 | 30 | 6.34（5.5〜8.14） | 5.75（5.01〜6.98） | 0 | 0 | 0 | <1 | 0/1107 | 1（1〜1）（10） |
 
-## 今の原稿の主（テスト誤差で選んだもの，補足）
+## 主の設定をテスト誤差で選んだもの（参考）
 
 | 型 | 条件 | パラメータ数 | seed | 試験誤差 [N] | 検証誤差 [N] | 超過 | 持続 | 発散 | 最大比 | 負の仕事 | 残る力（seed） |
 |---|---|---|---|---|---|---|---|---|---|---|---|

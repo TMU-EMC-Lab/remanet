@@ -1,4 +1,9 @@
-# E67：原稿の書き直し用の集計（自動生成：scripts/e67_paper_aggregates.py）
+# E67：論文用の集計（自動生成：scripts/e67_paper_aggregates.py）
+
+> **注記（公開にあたって追記）**：この集計には，論文の報告値とは条件が違う途中の結果も含まれる。数値は記録のまま残してある。
+> - 1.1 節と 1.2 節の「サンプルで接続」は，2 次補間で学習したモデルを **2 次補間**のままつないだ試験である（RemaNet は静止 40/60）。論文の Table 7 と Table S10 のサンプル接続は **1 次補間**の結果で（RemaNet は静止 60/60），`sample_linear_tables.md` にある。5.3 節の閉ループのサンプル接続の列も 2 次補間の値である。
+> - 3 節の `mrdamper` の探索の表は，**テスト誤差**で設定を選んだときの記録で，選び方への感度を見るための参考である。5.4 節には両方の選び方の行があり，名前に `_val` か `vabl_` が付く行と `pinn` が検証誤差で選んだ設定である。論文の MR ダンパの設定は**検証誤差**で選んだもので，6 節，`mr_valsel_tables.md`，`results/selection/mr_valsel.json` にある。Bouc–Wen 系と記憶の系は，3 節の表のまま（検証誤差で選択）である。
+> - 6.3 節の「残差」は，構造の側のエネルギーの超過（D_max_norm）である。モデル自身の受動性の不等式の残差（1 ステップと累積）は `mr_one_step_residuals.md` にある。
 
 ## 1. 記憶の系：単体と接続（seed 0〜9，仕上げのあと）
 
@@ -32,7 +37,7 @@
 
 本文の文に入る値（サンプルの接続）：
 - 柔らかい 2 つの構造：静止 40/40，比 0.97〜1，超過の seed 0（構造ごとの和）
-- 硬い構造 (3, 3)：自励 10/10 seed，残る振動の中央値 200 µm（真の系 0.0012 µm），上界に対する超過の最大 67.3（原稿の「16 倍」と同じ数え方），比 0.033〜0.24，発散 0
+- 硬い構造 (3, 3)：自励 10/10 seed，残る振動の中央値 200 µm（真の系 0.0012 µm），上界に対する超過の最大 67.3，比 0.033〜0.24，発散 0
 
 ### 1.2 比較モデル（tab:bw-memory の単体の行，tab:supp-bw-memory の接続の行）
 
@@ -1807,7 +1812,7 @@ PI 型（pi_port_n_ops-64_vzero_lr3e-03_E67v）の作用素の重み op.w の負
 
 前の値（E55）：最大 0.0056 µm（同じ台本，打ち切らない）。
 
-## 6. MR ダンパ：検証誤差で選んだ設定（原稿の主）の値（scripts/e67_paper_aggregates_valsel.py）
+## 6. MR ダンパ：検証誤差で選んだ設定（論文で報告する設定）の値（scripts/e67_paper_aggregates_valsel.py）
 
 ### 6.1 選ばれた設定（検証誤差，3 節の chosen と同じ形）
 
@@ -1843,12 +1848,12 @@ PI 型（pi_port_n_ops-64_vzero_lr3e-03_E67v）の作用素の重み op.w の負
 | その他（log_g 1，log_r 1，log_w 2，y0 1，c_raw 1） | 6 |
 | 合計 | 593 |
 
-### 6.3 RemaNet の不等式 (mr-passive) の残差と代数ループの処理（閉ループ，seed 0〜9，168 配置 × 2 通りのゼロ）
+### 6.3 RemaNet の構造の側のエネルギーの超過（D_max_norm）と代数ループの処理（閉ループ，seed 0〜9，168 配置 × 2 通りのゼロ）
 
-残差は D_max_norm（max_k [E_s(k) − E_s(0) − W_ext(k) − C(H(k) − H(0)) + …] を基準エネルギー E_ref(k) で割った値）の全行・全標本での最大。正なら不等式が破れている。
+超過は D_max_norm（max_k [E_s(k) − E_s(0) − W_ext(k)] を基準エネルギー E_ref(k) で割った値）の全行・全標本での最大。正なら構造のエネルギーが上限を超えている。
 
 - 検証誤差で選んだ設定（主）（remanet_val，hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v）：残差の最大 物理のゼロ -3.6e-06，学習のゼロ -3.6e-06；二分法 0 回，跳びの処理 0 回，括れない 0 回（3360 行 × 4000 刻み）；ループの残差の最大 1e-13 m/s
-- テスト誤差で選んだ設定（前の原稿）（remanet，hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v）：残差の最大 物理のゼロ -3.1e-06，学習のゼロ -3.1e-06；二分法 0 回，跳びの処理 0 回，括れない 0 回（3360 行 × 4000 刻み）；ループの残差の最大 1e-13 m/s
+- テスト誤差で選んだ設定（参考）（remanet，hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v）：残差の最大 物理のゼロ -3.1e-06，学習のゼロ -3.1e-06；二分法 0 回，跳びの処理 0 回，括れない 0 回（3360 行 × 4000 刻み）；ループの残差の最大 1e-13 m/s
 
 ### 6.4 周期入力の試験で集計から外した実行（112 入力 × 10 seed，検証誤差で選んだ設定）
 
@@ -1920,9 +1925,9 @@ seed ごと：s0 5，s1 11，s2 4，s3 4，s4 4，s5 5，s6 4，s7 5，s8 5，s9
 | モデル | 条件 | seed 数 | 残る力の比 | 1 − 比（seed の中央値，最大） |
 |---|---|---|---|---|
 | 提案（検証誤差で選んだ設定） | hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-2_g_max-100_vzero_lr3e-03_E67v | 10 | 1（1〜1） | -7.8e-16，2.1e-15 |
-| 提案（テスト誤差で選んだ設定，前の原稿） | hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v | 10 | 1（1〜1） | 6.7e-16，2.1e-15 |
+| 提案（テスト誤差で選んだ設定，参考） | hystport_relax-path_switch-sq_switch_eps-0.01_n_hyst-4_g_max-10_vzero_lr3e-03_E67v | 10 | 1（1〜1） | 6.7e-16，2.1e-15 |
 | PI 型（検証誤差で選んだ設定） | pi_port_n_ops-32_vzero_lr3e-02_E67v | 10 | 1（1〜1） | -6.7e-16，2.6e-15 |
-| PI 型（テスト誤差で選んだ設定，前の原稿） | pi_port_n_ops-64_vzero_lr3e-03_E67v | 10 | 1（1〜1） | -8.9e-16，-2.2e-16 |
+| PI 型（テスト誤差で選んだ設定，参考） | pi_port_n_ops-64_vzero_lr3e-03_E67v | 10 | 1（1〜1） | -8.9e-16，-2.2e-16 |
 | PI 型（重み非負）（検証誤差で選んだ設定） | pi_port_nonneg-True_n_ops-64_vzero_lr1e-02_E67v | 10 | 1（1〜1） | -1.1e-16，2.3e-15 |
 | アブレーション | hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-2_vzero_lr3e-03_E67vabl | 10 | 0.5253（0.2047〜0.6689） | 0.47，0.8 |
 | アブレーション | hystport_relax-input_switch-sq_switch_eps-0.01_n_hyst-4_vzero_lr3e-03_E67abl | 10 | 0.5273（0.3939〜0.6261） | 0.47，0.61 |

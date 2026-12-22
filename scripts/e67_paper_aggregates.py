@@ -184,7 +184,7 @@ def sec1(PR, L, J):
           f"- 柔らかい 2 つの構造：静止 {s['by_struct']['0.1,30']['n_rested'] + s['by_struct']['1,10']['n_rested']}/40，比 {rng(two, 2)}，"
           f"超過の seed {sum(s['by_struct'][k]['n_exc_seeds'] for k in ('0.1,30', '1,10'))}（構造ごとの和）",
           f"- 硬い構造 (3, 3)：自励 {hs['n_osc_seeds']}/{s['n_seeds']} seed，残る振動の中央値 {st.median(hs['rest_std_pred_um']):.3g} µm（真の系 {st.median(hs['rest_std_true_um']):.2g} µm），"
-          f"上界に対する超過の最大 {hs['max_exc']:.3g}（原稿の「16 倍」と同じ数え方），比 {rng(hs['ratio'], 2)}，発散 {hs['n_div']}", ""]
+          f"上界に対する超過の最大 {hs['max_exc']:.3g}，比 {rng(hs['ratio'], 2)}，発散 {hs['n_div']}", ""]
     # --- 比較モデル
     L += ["### 1.2 比較モデル（tab:bw-memory の単体の行，tab:supp-bw-memory の接続の行）", "",
           "単体（_rest）は本文の表の定義，単体（_memconn）は補足資料の表の「Alone」の定義。接続は，受動 REN は陰的でエネルギーの整合した接続（coupled_mid，表では port），ほかはサンプルの接続。",
@@ -580,7 +580,7 @@ def main():
     ap.add_argument("--out", default=str(R67 / "_final" / "e67_paper_aggregates"))
     a = ap.parse_args()
     PR = T.pairs()
-    L = ["# E67：原稿の書き直し用の集計（自動生成：scripts/e67_paper_aggregates.py）", ""]
+    L = ["# E67：論文用の集計（自動生成：scripts/e67_paper_aggregates.py）", ""]
     J = {}
     sec1(PR, L, J)
     sec2(PR, L, J)

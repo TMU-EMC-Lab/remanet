@@ -18,6 +18,8 @@
 
 ## 推論時間（serverA の 1 コア，scripts/e67_timing_b.py と同じ測り方，seed 0）
 
+> **注記（公開にあたって追記）**：論文の Table 9 と Table S12 の SUBNET (current input) は，e67v_subnet_ft の行（109.8 µs）である。ほかのモデルの論文の値は `mr_timing_valsel.md` にある。
+
 | 鍵 | 最も速い形 | 時間 [µs/刻み] | 測った形と時間 |
 |---|---|---|---|
 | e67v_rema | compile | 81.4 | old_eager 2411.3，eager 1264.3，compile 81.4 |
