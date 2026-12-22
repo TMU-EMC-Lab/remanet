@@ -6,9 +6,10 @@ No datasets are included in this repository. Each preparation script writes `dat
 |---|---|---|
 | `boucwen_v1` | Bouc–Wen benchmark source set | `python scripts/make_boucwen.py v1 --src "<benchmark folder>/Test signals/Validation signals"` |
 | `boucwen_v1_1p` | Bouc–Wen benchmark, 1 training period (main text) | `python scripts/make_subset.py --src boucwen_v1 --name boucwen_v1_1p --n-train 1 --len 8192 --val-len 8192` |
-| `boucwen_v1_5p` | Bouc–Wen benchmark, 5 training periods (supplement) | `python scripts/make_boucwen_5p.py` |
 | `boucwen_mem_v1` | Memory system (linear stiffness reduced to 1/10) | `python scripts/make_boucwen.py mem` |
 | `mrdamper` | Measured magnetorheological (MR) damper | `python -I scripts/make_mrdamper.py <path/to/mrdamper.mat>` |
+
+`scripts/make_boucwen_5p.py` creates an optional auxiliary set, `boucwen_v1_5p` (5 training periods). It is not used in the paper or the supplement; a few records in `results/` still refer to it.
 
 Models that use linear initialization also require `data/<name>/linear_init_n<n_x>.json`, generated via:
 

@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Recompute and verify Tables V and VI of the paper directly from per-trial CSVs.
+"""Recompute and verify Tables 5 and 6 of the paper directly from per-trial CSVs.
 
 Usage (from repository root):
     python scripts/e67_per_trial_check.py [results/per_trial]
 
 Uses only the Python standard library. Transparently reads .csv or .csv.gz.
 Verifies:
-  - Table V  (Bouc-Wen benchmark, 1 training period, after L-BFGS):
+  - Table 5  (Bouc-Wen benchmark, 1 training period, after L-BFGS):
       all 12 rows (11 learned models + identified Bouc-Wen reference),
       8 open/closed-loop accuracy columns + 2 failure-count columns (70 configs).
-  - Table VI (MR damper):
+  - Table 6 (MR damper):
       all 15 rows (14 learned models + Spencer et al.),
       open-loop median RMSE (30 models; 10 for Spencer et al.) +
       closed-loop Exc., Osc., Div., Peak energy ratio (seeds 0..9 across 168 configs).
@@ -27,10 +27,10 @@ from pathlib import Path
 DEFAULT_DIR = Path(__file__).resolve().parents[1] / "results" / "per_trial"
 DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_DIR
 
-# Table V (tab:closed-acc):
+# Table 5 (tab:closed-acc):
 # model_key -> (Multisine [um], Swept sine [um], Forced S [%], Forced P [%],
 #               Stiff S [%], Stiff P [%], Pulse S [%], Pulse P [%], Failures S, Failures P)
-PAPER_TABLE_V = {
+PAPER_TABLE_5 = {
     "rema_sq_e001": ("2.32", "2.98", "7.1", "0.96", "45", "5.0", "0.55", "0.49", 0, 0),
     "phnn":         ("3.99", "6.25", "17",  "--",   "45", "--",  "43",   "--",   0, None),
     "phnn_dg":      ("6.52", "6.83", "24",  "--",   "20", "--",  "21",   "--",   74, None),
@@ -44,16 +44,16 @@ PAPER_TABLE_V = {
     "narx":         ("10.8", "6.75", "30",  "--",   "46", "--",  "26",   "--",   7, None),
     "phys":         ("2.26", "2.80", "8.0", "0.52", "44", "3.05", "0.40", "0.37", 4, 0),
 }
-COLS_V = [
+COLS_5 = [
     ("open", "multisine"), ("open", "sinesweep"),
     ("sample", "forced"), ("port", "forced"),
     ("sample", "forced_k3"), ("port", "forced_k3"),
     ("sample", "pulse"), ("port", "pulse"),
 ]
 
-# Table VI (tab:mr-closed):
+# Table 6 (tab:mr-closed):
 # (model_key, selection) -> (Open-loop RMSE [N], n_open_models, Exc., Osc., Div., Peak energy ratio)
-PAPER_TABLE_VI = {
+PAPER_TABLE_6 = {
     ("rema_mr_sq_e001", "val"): ("4.65", 30, 0,  0, 0, "<1"),
     ("ren_p_mr",        "val"): ("5.13", 30, 0,  0, 0, "<1"),
     ("phnn_dg_mr",      "val"): ("5.56", 30, 2,  0, 0, "1.03"),
@@ -95,7 +95,7 @@ def fmt_ratio(v: float | None) -> str:
     return str(int(round(r))) if r >= 100 else f"{v:.3g}"
 
 
-def verify_table_v() -> int:
+def verify_table_5() -> int:
     op: dict[tuple[str, str], list[float]] = defaultdict(list)
     for r in read_table("bw_open_trials.csv"):
         if r["data"] == "boucwen_v1_1p" and r["rmse_um"] != "":
@@ -117,12 +117,12 @@ def verify_table_v() -> int:
             fails[(k, conn)] += 1
 
     n_bad = 0
-    print("Table V (Bouc-Wen benchmark, 1 training period, after L-BFGS):")
-    for k, spec in PAPER_TABLE_V.items():
+    print("Table 5 (Bouc-Wen benchmark, 1 training period, after L-BFGS):")
+    for k, spec in PAPER_TABLE_5.items():
         acc_spec = spec[:8]
         fail_s_spec, fail_p_spec = spec[8], spec[9]
         cells = []
-        for (kind, test), p in zip(COLS_V, acc_spec):
+        for (kind, test), p in zip(COLS_5, acc_spec):
             if kind == "open":
                 v = st.median(op[(k, test)]) if op[(k, test)] else None
             else:
@@ -143,7 +143,7 @@ def verify_table_v() -> int:
     return n_bad
 
 
-def verify_table_vi() -> int:
+def verify_table_6() -> int:
     open_rmse: dict[tuple[str, str], list[float]] = defaultdict(list)
     for r in read_table("mr_open_trials.csv"):
         if r["test_rmse_N"] != "":
@@ -176,8 +176,8 @@ def verify_table_vi() -> int:
             a["ratio"] = max(a["ratio"] or -math.inf, 1.0 + D)
 
     n_bad = 0
-    print("\nTable VI (MR damper open-loop RMSE and closed-loop passivity):")
-    for key, (p_rmse, n_open_exp, p_exc, p_osc, p_div, p_ratio) in PAPER_TABLE_VI.items():
+    print("\nTable 6 (MR damper open-loop RMSE and closed-loop passivity):")
+    for key, (p_rmse, n_open_exp, p_exc, p_osc, p_div, p_ratio) in PAPER_TABLE_6.items():
         vals = open_rmse[key]
         med_rmse = st.median(vals) if vals else None
         ok_rmse = (
@@ -198,6 +198,6 @@ def verify_table_vi() -> int:
 
 
 if __name__ == "__main__":
-    bad = verify_table_v() + verify_table_vi()
+    bad = verify_table_5() + verify_table_6()
     print(f"\nMismatched cells: {bad}")
     sys.exit(1 if bad else 0)
