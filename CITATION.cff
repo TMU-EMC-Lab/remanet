@@ -3,6 +3,7 @@ message: "If you use this code or results, please cite the article in preferred-
 title: "Code and results for \"Discrete-Time Passive Neural Hysteresis Models With Rest-State Retention and Relaxation\""
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25511713"
 date-released: "2026-12-22"
 authors:
   - family-names: Sakai
