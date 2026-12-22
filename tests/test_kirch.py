@@ -390,15 +390,15 @@ def test_hyper_schedule_changes_output_and_grad_flows():
 KWS = {"kirch_passive": {"n_play": 6, "viscous": True}, "kirch_classical": {"n_play": 6, "viscous": False}, "kirch_hyper": {"hidden": 8, "viscous": False}}
 
 
-def _syn_data(tmp_path):
+def _syn_data(tmp_path, name="mrsyn"):
     rng = np.random.default_rng(1)
     t = np.arange(2300) * 0.005
     V = 10 * np.sin(2 * np.pi * 2.5 * t) * (1 + 0.3 * np.sin(2 * np.pi * 0.2 * t)) + rng.normal(0, 0.2, t.shape)
     F = -(30 * V + 400 * np.tanh(V / 2)) + rng.normal(0, 5, t.shape)
-    d = tmp_path / "data" / "mrsyn"
+    d = tmp_path / "data" / name
     d.mkdir(parents=True)
     np.savez(d / "data.npz", V=V, F=F)
-    (d / "config.json").write_text(json.dumps({"mean_FV_train": float(np.mean(F[:2000] * V[:2000]))}))
+    (d / "config.json").write_text(json.dumps({"mean_FV_train": float(np.mean(F[:2000] * V[:2000])), "Ts": 0.005}))
     return V, F
 
 
@@ -463,6 +463,15 @@ def test_closed_loop_wrap(tmp_path):
     CL = W.CL
     assert getattr(CL.TorchWrap.__init__, "_kirch", False)
     runs, _ = _train(tmp_path, list(KWS))
+    _syn_data(tmp_path, "mrdamper")                                  # mr_closed_loop は data/mrdamper を読む。実測のデータは同梱しないので，形だけのデータを使う
+    old_root = CL.ROOT; CL.ROOT = tmp_path
+    try:
+        _closed_loop_wrap(CL, runs)
+    finally:
+        CL.ROOT = old_root
+
+
+def _closed_loop_wrap(CL, runs):
     st = CL.mr_stats(); st = {**st, "um_data": st["um"], "um": 0.0}
     cf = [c for c in CL.configs(st) if c["zero"] == "phys" and c["f"] in (3.0, 26.0) and c["R"] == 40.0
           and (c["v0_frac"] in (0.1, 1.0) or (c["kind"] == "exc" and c["P0"] == 40.0))]

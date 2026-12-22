@@ -1,7 +1,6 @@
 """学習済みのモデルを，評価の台本から同じ形で回すための入口（E58，11-17）.
 
-比較相手には，train.py で学習するモデル（状態空間の形）のほかに，公式のコードやほかのパッケージで学習するモデル
-（dynoNet，PNLSS，jax-sysid の RNN など）が入る。開ループ・閉ループ・静止の試験は，どのモデルも次の Sim だけを通して回す。
+比較相手には，train.py で学習するモデル（状態空間の形）のほかに，公式のコードで学習するモデル（deepSI の SUBNET）が入る。開ループ・閉ループ・静止の試験は，どのモデルも次の Sim だけを通して回す。
 
   sim = load_sim(run_dir)                 # run_dir/result.json の args.model で振り分ける
   s = sim.init(u_hist, y_hist)            # 元の単位。u_hist: (B, n_lag, n_u)，y_hist: (B, n_lag, 1)。静止から始めるなら 0 を渡す
@@ -28,7 +27,7 @@ import numpy as np
 import torch
 
 ROOT = Path(__file__).resolve().parents[1]
-SIM_MODULES: list[str] = ["oscsysid.ext_dynonet", "oscsysid.ext_pnlss", "oscsysid.ext_jaxrnn", "oscsysid.ext_subnet"]          # Sim を登録するモジュール。足したら 1 つずつ書く
+SIM_MODULES: list[str] = ["oscsysid.ext_subnet"]          # Sim を登録するモジュール。足したら 1 つずつ書く
 _REG: dict = {}
 
 
@@ -117,7 +116,11 @@ def run_model_name(res: dict):
 def load_sim(run_dir) -> Sim:
     run_dir = Path(run_dir)
     for m in SIM_MODULES:
-        importlib.import_module(m)
+        try:
+            importlib.import_module(m)
+        except ModuleNotFoundError as e:
+            if e.name != m:                                       # そのモジュール自体が無いときだけ飛ばす（中の import の失敗は隠さない）
+                raise
     name = run_model_name(json.loads((run_dir / "result.json").read_text()))
     if name in _REG:
         return _REG[name](run_dir)
